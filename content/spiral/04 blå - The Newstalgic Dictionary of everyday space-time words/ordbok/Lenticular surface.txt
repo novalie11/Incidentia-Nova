@@ -1,0 +1,12 @@
+tittel: Lenticular surface
+title: Lenticular surface
+norsk: Lentikulær overflate
+ordklasse: substantiv
+class: noun
+kapittel: 6.2
+type: ord
+
+En overflate av små linser som viser ulike bilder fra ulike vinkler, som et vippekort. Bildet forandrer seg når du beveger deg.
+
+--- EN ---
+A surface of tiny lenses that shows different images from different angles, like a flip card. The picture changes as you move.

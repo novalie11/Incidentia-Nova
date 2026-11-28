@@ -1,0 +1,12 @@
+tittel: Recalcitrance
+title: Recalcitrance
+norsk: Gjenstridighet
+ordklasse: substantiv
+class: noun
+kapittel: 5.3
+type: ord
+
+Materialets motstand mot å bli formet, kontrollert eller forstått – rust som bryter gjennom lakken, røtter som løfter asfalten. Tingenes egen vilje.
+
+--- EN ---
+The resistance of material to being shaped, controlled or understood – rust breaking through paint, roots lifting asphalt. The will of things.

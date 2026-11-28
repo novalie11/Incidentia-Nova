@@ -1,0 +1,4 @@
+tittel: Observer / observed
+title: Observer / observed
+
+

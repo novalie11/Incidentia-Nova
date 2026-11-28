@@ -1,0 +1,12 @@
+tittel: Shadows
+title: Shadows
+norsk: Skygger
+ordklasse: substantiv
+class: noun
+kapittel: 6.2
+type: ord
+
+Områder lyset ikke når fordi noe står i veien. Skygger viser tiden på døgnet, solens posisjon og tingenes form – en tegning som tegner seg selv.
+
+--- EN ---
+Areas the light cannot reach because something stands in the way. Shadows show the time of day, the sun's position and the shape of things – a drawing that draws itself.

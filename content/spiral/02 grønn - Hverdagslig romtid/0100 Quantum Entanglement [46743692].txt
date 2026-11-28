@@ -1,0 +1,12 @@
+tittel: Entanglement
+title: Entanglement
+norsk: Sammenfiltring
+ordklasse: substantiv
+class: noun
+type: ord
+samme_som: Entanglement
+
+Kvantesammenfiltring: to partikler som henger sammen slik at det å måle den ene straks sier noe om den andre, uansett avstand. Også ting, mennesker og steder som ikke kan forstås hver for seg.
+
+--- EN ---
+Quantum entanglement: two particles linked so that measuring one instantly tells you about the other, at any distance. Also things, people and places that cannot be understood apart.

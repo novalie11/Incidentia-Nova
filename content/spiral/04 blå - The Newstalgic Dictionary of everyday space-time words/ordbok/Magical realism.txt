@@ -1,0 +1,12 @@
+tittel: Magical realism
+title: Magical realism
+norsk: Magisk realisme
+ordklasse: substantiv
+class: noun
+kapittel: 8.2
+type: ord
+
+En fortellemåte der det magiske skildres som en selvfølgelig del av hverdagen. Her: blikket som finner hverdagsmagi i en sølepytt på fortauet.
+
+--- EN ---
+A mode of storytelling in which the magical is presented as a natural part of everyday life. Here: the gaze that finds everyday magic in a puddle on the pavement.

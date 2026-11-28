@@ -1,0 +1,12 @@
+tittel: Exposure
+title: Exposure
+norsk: Eksponering
+ordklasse: substantiv
+class: noun
+kapittel: 6.2
+type: ord
+
+Tiden et lysfølsomt materiale utsettes for lys – og tiden en overflate utsettes for vær, blikk og bruk. Alt som står ute, blir eksponert; alt som eksponeres, forandres.
+
+--- EN ---
+The time a light-sensitive material is exposed to light – and the time a surface is exposed to weather, gazes and use. Everything left outside is exposed; everything exposed is changed.

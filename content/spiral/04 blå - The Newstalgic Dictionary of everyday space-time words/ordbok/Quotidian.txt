@@ -1,0 +1,12 @@
+tittel: Quotidian
+title: Quotidian
+norsk: Kvotidian
+ordklasse: adjektiv
+class: adjective
+kapittel: 2.4
+type: ord
+
+Daglig, hverdagslig. Det som skjer hver dag og derfor sjelden blir sett.
+
+--- EN ---
+Of every day; ordinary. What happens daily and is therefore rarely seen.

@@ -1,0 +1,12 @@
+tittel: Phallogocentrism
+title: Phallogocentrism
+norsk: Fallogosentrisme
+ordklasse: substantiv
+class: noun
+ordbok: Phallogocentrism
+lenke: https://en.wikipedia.org/wiki/Phallogocentrism
+
+Derridas sammenslåing av fallosentrisme og logosentrisme: kritikken av en tenkning der både det mannlige og ordet står i sentrum.
+
+--- EN ---
+Derrida's fusion of phallocentrism and logocentrism: a critique of thinking that places both the masculine and the word at its centre.

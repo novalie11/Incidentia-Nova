@@ -1,0 +1,162 @@
+NOVA COSMOGRAFIA — SLIK LEGGER DU INN ARKIVET DITT
+====================================================
+
+Alt innhold på spiralen hentes automatisk fra denne mappen (content).
+Du trenger aldri å røre koden for å legge til, flytte eller fjerne et element.
+
+
+1. MAPPENE
+----------
+
+content/
+  landing/                               ← landingsgrafikken (det første bildet her brukes)
+  spiral/
+    01 rosa - Strålende skygger/          ← ett fargebånd = én mappe
+    02 grønn - Hverdagslig romtid/
+    03 svart - Materielt minne/
+
+• Navnet på en bånd-mappe er:  nummer  farge  -  navn på norsk
+  Fargeord som virker: rosa, grønn, svart, blå, rød  (eller pink, green, black, blue, red)
+  Nummeret bestemmer rekkefølgen langs spiralen.
+• Vil du ha et nytt bånd: lag en ny mappe, f.eks.  "04 blå - Nattlige kart"
+• _band.txt i hver mappe gir båndet et engelsk navn:   name: Radiant Shadows
+
+
+2. ET ELEMENT = EN FIL (+ EN TEKSTFIL)
+--------------------------------------
+
+Legg bildet i riktig bånd-mappe, og en tekstfil med NØYAKTIG SAMME NAVN ved siden av:
+
+    010 etterglod.jpg
+    010 etterglod.txt
+
+• Tallet foran (010, 020, 030 …) bestemmer rekkefølgen i båndet.
+  Bruk tiere, så kan du skyte inn 015 senere uten å endre navn på alt.
+• Tekstfilen er valgfri. Uten den brukes filnavnet som tittel.
+• En .txt UTEN bilde blir et TEKSTFRAGMENT på spiralen (sitat, dikt, definisjon).
+  Linjeskift beholdes.
+• Filer som starter med _ (understrek) vises ikke. Bruk det til notater og maler.
+
+
+3. TEKSTFILEN
+-------------
+
+Kopier "_MAL tekstfil.txt", gi den samme navn som bildet, og fyll inn:
+
+    tittel: Etterglød, Karl Johans gate
+    title: Afterglow, Karl Johans gate
+    år: 2024
+    sted: Oslo
+    størrelse: L
+
+    Norsk beskrivelse. Flere avsnitt skilles med en tom linje.
+
+    --- EN ---
+    English description.
+
+• Alle linjene øverst er valgfrie. Skriv dem først, uten tomme linjer mellom,
+  og la det være én tom linje før selve teksten.
+• størrelse: XXS, XS, S, M, L, XL eller XXL — overstyrer den automatiske størrelsen
+  på spiralen. (Uten den får hvert element en fast, tilfeldig størrelse.)
+• type: skjermbilde — merker bildet som skjermbilde (ellers gjettes det:
+  .gif = GIF/loop, .mp4 = video, filnavn med "skjermbilde"/"screenshot" = skjermbilde).
+• Lagre som ren tekst (TextEdit: Format → Lag ren tekst), UTF-8.
+
+
+4. FILFORMATER OG STØRRELSE
+---------------------------
+
+• Bilder: JPG, PNG, WebP, GIF, SVG.
+  iPhone-bilder (HEIC) vises IKKE i nettlesere — eksporter dem som JPG.
+• Video: MP4 (H.264). .mov virker i Safari, men ikke alltid i Chrome.
+• PDF vises ikke direkte. Claude lager et JPG-bilde av siden med samme navn ved siden av
+  PDF-en (f.eks. "THE RUIN1.jpg" ved "THE RUIN1.pdf") — det er bildet som vises.
+  Du kan også eksportere JPG/PNG selv fra Photoshop.
+• PNG med gjennomsiktighet beholder den på spiralen (ingen ramme rundt bildene).
+• Eksporter bilder til maks ca. 2500 px på lengste side. Originaler på 20–50 MB
+  gjør nettstedet tregt; de ser ikke bedre ut på skjerm.
+• Bokstaver i filnavn: æ, ø, å og mellomrom går fint.
+
+
+5. SE RESULTATET
+----------------
+
+• Enklest: si fra til Claude («jeg har lagt inn nye filer»), så bygges en ny visning i
+  mappen  _se-nettstedet  — dobbeltklikk på  _se-nettstedet/index.html.
+• Selv (krever Node.js fra nodejs.org): åpne Terminal i prosjektmappen og kjør
+      npm install        (bare første gang)
+      npm run dev        (levende forhåndsvisning som oppdateres når du lagrer filer)
+      npm run se         (bygger _se-nettstedet/index.html)
+
+
+6. RESTEN AV NETTSTEDET
+-----------------------
+
+Tekstene på Informasjon, Den Nystalgiske Ordboken, Memorabilia og Blogg ligger foreløpig i
+src/data/siteContent.js. Knapper og menyord ligger i src/i18n.js.
+Farger og skrift: src/styles.css (øverst). Spiralens form og tetthet: src/components/Spiral.jsx (øverst).
+
+7. KAPITLENE (NYTT)
+-------------------
+Spiralen fortelles nå i åtte kapitler med underkapitler. De står i  content/kapitler.txt.
+• Der kan du endre titler, innledninger (norsk og engelsk), underkapitler og nøkkelord.
+• Hvilket underkapittel hvert element hører til, står i  content/kapittel-plassering.txt
+  (én linje per element, f.eks.  2.4 | 01 rosa - Visuellt Bevis/kumlokk ). Endre nummeret for å flytte det.
+• Nye elementer som ikke står i lista, plasseres etter nøkkelordene i kapitler.txt, ellers etter mappen.
+• Du kan også skrive  kapittel: 2.1  øverst i tekstfilen ved siden av et bilde — det går foran lista.
+• Inne i hvert underkapittel blandes fargene tilfeldig (men likt hver gang), så mappene møter hverandre.
+• Hvert kapittel starter med et svart kapittelkort. Klikk på det for å lese innledningen.
+
+
+8. ORDBOKEN (NYTT)
+------------------
+Ordene ligger i  content/spiral/04 blå - The Newstalgic Dictionary of everyday space-time words/ordbok/
+Ett ord = én tekstfil, f.eks.  Glamour.txt :
+
+    tittel: Glamour
+    title: Glamour
+    norsk: Glamour
+    ordklasse: substantiv
+    class: noun
+    kapittel: 6.1
+    type: ord
+
+    Norsk definisjon.
+
+    --- EN ---
+    English definition.
+
+• Ordet vises som det er på spiralen. Definisjonen kommer når man klikker,
+  og alle ordene står også på siden «The Newstalgic Dictionary».
+
+
+9. MEMORABILIA (NYTT)
+---------------------
+Bilder og tekster i  content/memorabilia/  vises på Memorabilia-siden (innholdet fra Are.na-kanalen gratitude).
+Samme regler som i spiralen: bilde + tekstfil med samme navn, eller bare en tekstfil.
+
+
+10. BLOGGEN (NYTT)
+------------------
+Bilder, tekster og drømmerapporter i  content/blog/  vises i Blogg-vinduet, ikke på spiralen.
+Samme regler: bilde + tekstfil med samme navn, eller bare en tekstfil.
+Tekstfiler som begynner med «drøm» i filnavnet vises som drømmerapporter.
+
+
+11. LANDINGSSIDEN (NYTT)
+------------------------
+Ligger det en video (MP4) i  content/landing/, spilles den på hele skjermen når man kommer inn,
+og toner over i spiralen når den er ferdig (man kan også klikke for å hoppe over).
+Uten video brukes det første bildet i mappen, som før.
+
+
+12. STED OG KOORDINATER (NYTT)
+------------------------------
+Skriv koordinatene øverst i tekstfilen ved siden av bildet, så kan de besøkende åpne stedet i kart-appen sin:
+
+    sted: Grünerløkka, Oslo
+    koordinater: 59.9226, 10.7590
+
+• Koordinatene finner du i Apple Kart / Google Maps (høyreklikk eller hold inne på et punkt).
+• 65 bilder har allerede fått koordinater fra GPS-dataene i fotografiene dine.
+• Fungerer også i content/blog/ og content/memorabilia/.

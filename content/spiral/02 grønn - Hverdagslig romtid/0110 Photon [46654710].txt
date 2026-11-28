@@ -1,0 +1,12 @@
+tittel: Photon
+title: Photon
+norsk: Foton
+ordklasse: substantiv
+class: noun
+ordbok: Photon
+lenke: https://en.wikipedia.org/wiki/Photon
+
+Lysets minste del: en partikkel uten masse som også oppfører seg som en bølge.
+
+--- EN ---
+The smallest unit of light: a massless particle that also behaves as a wave.

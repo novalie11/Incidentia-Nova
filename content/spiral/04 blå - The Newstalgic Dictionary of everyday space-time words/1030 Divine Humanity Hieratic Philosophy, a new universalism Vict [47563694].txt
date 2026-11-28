@@ -1,0 +1,11 @@
+tittel: Theophany
+title: Theophany
+norsk: Teofani
+ordklasse: substantiv
+class: noun
+type: ord
+
+En guds tilsynekomst; øyeblikket det guddommelige viser seg.
+
+--- EN ---
+The appearance of a god: a revelatory moment in which the divine shows itself.

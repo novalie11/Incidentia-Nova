@@ -1,0 +1,12 @@
+tittel: Utopia
+title: Utopia
+norsk: Utopi
+ordklasse: substantiv
+class: noun
+kapittel: 8.2
+type: ord
+
+Thomas Mores ordspill på ou-topos, «intet sted», og eu-topos, «det gode stedet». Et ideal som ikke finnes – ennå.
+
+--- EN ---
+Thomas More's pun on ou-topos, 'no place', and eu-topos, 'good place'. An ideal that does not exist – yet.

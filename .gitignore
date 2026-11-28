@@ -1,0 +1,20 @@
+# Installeres på nytt med «npm install» på hver maskin
+node_modules
+
+# Bygges på nytt med «npm run se» – trengs ikke i GitHub
+_se-nettstedet
+dist
+dist-single
+
+# Hele PDF-er holdes utenfor (store, og opphavsrett hvis repoet blir offentlig).
+# Forsidebildene ved siden av PDF-ene blir med.
+*.pdf
+*.PDF
+
+# Mac-filer
+.DS_Store
+
+# Gammel tom repo-mappe fra første forsøk – kan slettes
+Nova Cosmografia 3/
+Incidentia Nova/
+Claude outputs/

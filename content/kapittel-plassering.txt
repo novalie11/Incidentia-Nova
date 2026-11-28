@@ -1,0 +1,328 @@
+PLASSERING AV ELEMENTER I KAPITLENE
+===================================
+Her står hvilket underkapittel hvert element hører til. Én linje per element:
+    underkapittel | mappe/filnavn (uten .jpg/.txt)
+Flytt et element ved å endre nummeret foran. Elementer som ikke står her,
+plasseres etter nøkkelordene i kapitler.txt, ellers etter «standard» for mappen.
+En linje  kapittel: 2.1  i elementets egen tekstfil går foran denne lista.
+Linjer som starter med # leses ikke.
+
+
+# 1.1
+1.1 | 01 rosa - Visuellt Bevis/IMG_8598
+1.1 | 01 rosa - Visuellt Bevis/IMG_8661
+1.1 | 01 rosa - Visuellt Bevis/asfalt krakelering4
+1.1 | 01 rosa - Visuellt Bevis/asfalt_krakelering
+1.1 | 01 rosa - Visuellt Bevis/asfalt_krakelering2
+1.1 | 01 rosa - Visuellt Bevis/asfalt_krakelering3
+1.1 | 01 rosa - Visuellt Bevis/krakelering
+1.1 | 01 rosa - Visuellt Bevis/spor2
+1.1 | 01 rosa - Visuellt Bevis/sprekk
+1.1 | 05 rød - Design/c
+1.1 | 05 rød - Design/y_4
+
+# 1.2
+1.2 | 01 rosa - Visuellt Bevis/grafittifjerner
+1.2 | 01 rosa - Visuellt Bevis/grafittifjerner2
+1.2 | 01 rosa - Visuellt Bevis/lapp
+1.2 | 01 rosa - Visuellt Bevis/trekant
+
+# 1.3
+1.3 | 01 rosa - Visuellt Bevis/flekk
+1.3 | 01 rosa - Visuellt Bevis/fugleæsj
+1.3 | 05 rød - Design/merke
+
+# 1.5
+1.5 | 01 rosa - Visuellt Bevis/,ønster2
+1.5 | 02 grønn - Hverdagslig romtid/0210 Curated decay [47996689]
+1.5 | 03 svart - Tekstlig bevis/0630 Page 54 + 55 [51390005]
+1.5 | 03 svart - Tekstlig bevis/0640 Page 80 + 81 [51389935]
+1.5 | 03 svart - Tekstlig bevis/Graphic events1
+1.5 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0210 derelict [25070804]
+
+# 2.1
+2.1 | 05 rød - Design/nova drew2
+
+# 2.2
+2.2 | 03 svart - Tekstlig bevis/0170 For the eye has this strange property i [21330318]
+2.2 | 03 svart - Tekstlig bevis/0180 Virginia Woolf [26406626]
+2.2 | 03 svart - Tekstlig bevis/0190 Virginia Woolf [20065712]
+2.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0690 (7) The Recorded Voice Of Virginia Woolf - YouTube [46303232]
+
+# 2.3
+2.3 | 01 rosa - Visuellt Bevis/svingen2
+2.3 | 01 rosa - Visuellt Bevis/svingen3
+2.3 | 03 svart - Tekstlig bevis/0160 Virginia Woolf – Street Haunting (1927) [21330355]
+2.3 | 05 rød - Design/du er her
+
+# 2.4
+2.4 | 01 rosa - Visuellt Bevis/IMG_8660
+2.4 | 01 rosa - Visuellt Bevis/hus
+2.4 | 01 rosa - Visuellt Bevis/klistremerker
+2.4 | 01 rosa - Visuellt Bevis/kumlokk
+2.4 | 01 rosa - Visuellt Bevis/kumlokk copy
+2.4 | 01 rosa - Visuellt Bevis/plakater2
+2.4 | 01 rosa - Visuellt Bevis/tøyenstasjon1
+2.4 | 01 rosa - Visuellt Bevis/tøyenstasjon2
+2.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0280 ordbok [50731373]
+2.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0730 Rubbernecking [19179051]
+2.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0760 ordbok [24970667]
+2.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0960 Extraordinary [49846351]
+2.4 | 05 rød - Design/Artboard 9@2x-8
+
+# 3.1
+3.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0710 The Dictionary of Obscure Sorrows Words for Deep Emotions [40818378]
+3.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0820 Historiens magi. Hvordan objekter gjenst [50767498]
+
+# 3.2
+3.2 | 03 svart - Tekstlig bevis/0460 chronotope [49879028]
+3.2 | 03 svart - Tekstlig bevis/GardenOfForkingPaths-1
+3.2 | 03 svart - Tekstlig bevis/GardenOfForkingPaths-2
+3.2 | 03 svart - Tekstlig bevis/GardenOfForkingPaths-3
+3.2 | 03 svart - Tekstlig bevis/GardenOfForkingPaths-4
+3.2 | 03 svart - Tekstlig bevis/GardenOfForkingPaths-5
+3.2 | 03 svart - Tekstlig bevis/GardenOfForkingPaths-6
+3.2 | 03 svart - Tekstlig bevis/GardenOfForkingPaths-7
+3.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0470 Temporality [28243604]
+3.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0570 Kontrafaktisk historie – Wikipedia [51139692]
+3.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0940 chronotope [49879028]
+
+# 3.3
+3.3 | 03 svart - Tekstlig bevis/0470 Hauntology - Department of Information [36912824]
+3.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0880 Hauntology - Department of Information [36912824]
+3.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0890 Hauntology [1020730]
+3.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1040 The Angel of History Goes to the Front - Journal nr 163 [47835357]
+
+# 3.4
+3.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0640 transience ˈtranzɪəns,ˈtrɑːnzɪəns noun [23301519]
+
+# 4.1
+4.1 | 02 grønn - Hverdagslig romtid/0100 Quantum Entanglement [46743692]
+4.1 | 02 grønn - Hverdagslig romtid/0110 Photon [46654710]
+4.1 | 02 grønn - Hverdagslig romtid/0120 The observer by the act of observing, de [29978010]
+4.1 | 02 grønn - Hverdagslig romtid/0130 quantum entanglement [42760726]
+4.1 | 02 grønn - Hverdagslig romtid/0140 Pauli og Jung – notater [45726452]
+4.1 | 03 svart - Tekstlig bevis/0330 referanse [44164494]
+4.1 | 03 svart - Tekstlig bevis/0350 referanse [44164507]
+4.1 | 03 svart - Tekstlig bevis/0510 Humanity's Greatest Inheritance [17114123]
+4.1 | 03 svart - Tekstlig bevis/0530 doubleslitexperiment [51389982]
+4.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0160 ordbok [44164494]
+4.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0370 ordbok [44164513]
+4.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0500 ordbok [44164507]
+4.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0840 noumenon and phenomenon [50656359]
+4.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1070 process-and-reality-gifford-lectures-delivered-in-the-whiteh [44240124]
+
+# 4.2
+4.2 | 01 rosa - Visuellt Bevis/A
+4.2 | 01 rosa - Visuellt Bevis/IMG_8658 2
+4.2 | 01 rosa - Visuellt Bevis/Stjerner på nedoddferja
+4.2 | 01 rosa - Visuellt Bevis/fjellhus closeuo
+4.2 | 01 rosa - Visuellt Bevis/fjellhus2
+4.2 | 01 rosa - Visuellt Bevis/stjerne2
+4.2 | 01 rosa - Visuellt Bevis/stjerner
+4.2 | 03 svart - Tekstlig bevis/0340 referanse [44164499]
+4.2 | 03 svart - Tekstlig bevis/0360 referanse [44164498]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0100 ordbok [44164526]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0200 ordbok [44164506]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0250 Anaretic [42245589]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0270 SN 1572 [41010376]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0340 Light curve [46417518]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0510 Quintessential [26048930]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0560 ordbok [44164533]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0600 ordbok [44164498]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0770 ordbok [44164503]
+4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1110 ordbok [20188874]
+4.2 | 05 rød - Design/A Multilayered Diorama
+4.2 | 05 rød - Design/Moon@2x
+
+# 4.3
+4.3 | 02 grønn - Hverdagslig romtid/0220 Rolf Jacobsen leser Mere fjell (nrk) [47994899]
+
+# 5.1
+5.1 | 01 rosa - Visuellt Bevis/0720 decay decor packing-exploding [24970676]
+5.1 | 01 rosa - Visuellt Bevis/IMG_7892
+5.1 | 01 rosa - Visuellt Bevis/regn på fliser
+5.1 | 01 rosa - Visuellt Bevis/regndråeper2
+5.1 | 01 rosa - Visuellt Bevis/regndråper
+5.1 | 01 rosa - Visuellt Bevis/snø på kumlokk
+5.1 | 03 svart - Tekstlig bevis/0600 The Agency of Fire Burning Aesthetics - Journal nr 98 [26307942]
+5.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0680 Thermoglyphs [24139760]
+5.1 | 05 rød - Design/puddle
+
+# 5.2
+5.2 | 01 rosa - Visuellt Bevis/arboglyph
+5.2 | 01 rosa - Visuellt Bevis/arboglyps2
+5.2 | 01 rosa - Visuellt Bevis/hagløfs
+5.2 | 03 svart - Tekstlig bevis/0440 Man Ray, Dead Leaf, 1926 [17916664]
+5.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0150 Natura artis magistra, nature is the tea [13451432]
+5.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0420 Geoglyph [24968210]
+5.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0610 Plant metabolism is defined as the compl [18917712]
+5.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0670 Autopoesis and crystaliztion of beauty a [51415565]
+
+# 5.3
+5.3 | 01 rosa - Visuellt Bevis/piler
+5.3 | 01 rosa - Visuellt Bevis/rust
+5.3 | 01 rosa - Visuellt Bevis/tekstur
+5.3 | 03 svart - Tekstlig bevis/0100 Fuller og Goriunova – Bleak Joys Aesthetics of Ecology and Im [6991009]
+5.3 | 03 svart - Tekstlig bevis/0150 Georg Simmel – The Ruin [22828977]
+5.3 | 03 svart - Tekstlig bevis/0220 Recalcitrant Aesthetics - Objects, Affect, and Materiality [51460306]
+5.3 | 03 svart - Tekstlig bevis/0280 ARC22015FU1 (WIT Press) [26389993]
+5.3 | 03 svart - Tekstlig bevis/0610 Bruno Latour – We Have Never Been Modern [19419845]
+5.3 | 03 svart - Tekstlig bevis/Screenshot 2026-11-26 at 12.40.52
+5.3 | 03 svart - Tekstlig bevis/Screenshot 2026-11-26 at 20.25.31
+5.3 | 03 svart - Tekstlig bevis/Screenshot 2026-11-26 at 20.25.34
+5.3 | 03 svart - Tekstlig bevis/THE RUIN1
+5.3 | 03 svart - Tekstlig bevis/THE RUIN2
+5.3 | 03 svart - Tekstlig bevis/THE RUIN3
+5.3 | 03 svart - Tekstlig bevis/THE RUIN4
+5.3 | 03 svart - Tekstlig bevis/THE RUIN5
+5.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0360 object oriented ontology [26594579]
+5.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0440 visual ecology [20282628]
+5.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0780 ordbok [44164524]
+5.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0850 Ecosophy [18304642]
+
+# 6.1
+6.1 | 03 svart - Tekstlig bevis/0300 referanse [43821791]
+6.1 | 03 svart - Tekstlig bevis/0310 referanse [44164516]
+6.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0410 ordbok [44164516]
+6.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0920 incandescent [49879266]
+6.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1210 ordbok [24186989]
+6.1 | 05 rød - Design/nova_lie-novalie
+
+# 6.2
+6.2 | 01 rosa - Visuellt Bevis/Screenshot 2026-10-15 at 13.16.23
+6.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0140 ordbok [44164510]
+6.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0260 superficial (adj.) late 14c., in anatomi [17812452]
+6.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0330 ordbok [43821792]
+6.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0480 Topoglogy - manipulation of surface. Rhi [13451666]
+6.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0490 Visual artifact [45608127]
+6.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0620 ordbok [44164520]
+6.2 | 05 rød - Design/i
+
+# 6.3
+6.3 | 01 rosa - Visuellt Bevis/Screenshot 2026-10-15 at 13.16.19
+6.3 | 03 svart - Tekstlig bevis/0140 Sianne Ngai – Our Aesthetic Categories Zany, Cute, Interesti [3973763]
+6.3 | 03 svart - Tekstlig bevis/0450 poptimism [39298843]
+6.3 | 03 svart - Tekstlig bevis/0570 Susan Sontag – Notes on Camp [36739268]
+6.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1050 poptimism [39298843]
+6.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1290 ordbok [20188945]
+
+# 7.1
+7.1 | 03 svart - Tekstlig bevis/0260 Copy. Relating it as a form giving pheno [51435697]
+7.1 | 03 svart - Tekstlig bevis/0430 referanse [46693814]
+7.1 | 03 svart - Tekstlig bevis/0620 My COPY of GraphicEvents [51336282]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0120 Autofiksjon [52713014]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0430 polytonic [21540050]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0530 mimesis , basic theoretical principle [18917694]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0720 Metonym [47833880]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0910 gobbledegook [50356284]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0970 The Screenshot Aesthetic [1390014]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0990 ordbok [49709745]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1060 mise en abyme [47335755]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1080 Home - Use og Modify [18666512]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1090 ordbok [19591400]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1100 ordbok [19591407]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1120 dennis-studies-in-pen-art 0036.jp2-id=dennisstudiesinpenart- [20545993]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1190 Maxitype Eurocat [19288447]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1220 ordbok [21261080]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1240 romanee [454996]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1260 japanese-designer-fonts-4 [4812786]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1300 international association of master penmen- engrossers and t [20395599]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1320 screen-shot-2020-11-29-at-12.04.10-am [9699115]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1340 Editorial Layout [10630236]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1400 The Origin of the Pilcrow, aka the Strange Paragraph Symbol [41405534]
+7.1 | 04 blå - The Newstalgic Dictionary of everyday space-time words/Neologism
+7.1 | 05 rød - Design/IMG_8659
+7.1 | 05 rød - Design/landingpage
+7.1 | 05 rød - Design/nova drew
+
+# 7.2
+7.2 | 03 svart - Tekstlig bevis/0490 The Carrier Bag Theory of Fiction - Ursula K. Le Guin [11555421]
+7.2 | 03 svart - Tekstlig bevis/0520 norsk etymologisk ordbok [51336361]
+7.2 | 03 svart - Tekstlig bevis/0560 Research, material library. More of a re [51336394]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0110 ordbok [44164528]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0130 Kakofoni [52780364]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0190 ordbok [44164512]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0240 marginalia [41819563]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0290 tentativt [33833847]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0300 ordbok [44164492]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0390 ordbok [44164491]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0450 Why fashion needs a research library according to creative d [38916020]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0630 ordbok [44164531]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0700 Dictionary (PDF) [41649232]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0800 Nova 25 definitions (all chapters) [13749711]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0810 ordbok [41918862]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0830 ordbok [17848268]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1010 the-describer-s-dictionary -a-treasury-of-terms-literary-dav [37486982]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1280 ordbok [19990274]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1310 ordbok [11926794]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1330 ￼ Well, now. hadn’t that plenty to say f [33032072]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1360 Online Etymology Dictionary [45413593]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1380 Critical Dictionary of Film [13847216]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1390 Dictionary of Fine Distinctions [41798574]
+7.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/Screenshot 2026-10-14 at 16.20.16
+
+# 7.3
+7.3 | 03 svart - Tekstlig bevis/0110 Commentary on Approximations to the Object - Set Margins' [46463161]
+7.3 | 03 svart - Tekstlig bevis/0120 authors preface [51390128]
+7.3 | 03 svart - Tekstlig bevis/0130 Commentary on Approximations to the Object - Set Margins' [51335783]
+7.3 | 03 svart - Tekstlig bevis/0210 referanse [43920671]
+7.3 | 03 svart - Tekstlig bevis/0230 Sarah Ann Banks [51455040]
+7.3 | 03 svart - Tekstlig bevis/0240 CESTAINSI [51431905]
+7.3 | 03 svart - Tekstlig bevis/0250 CHARLOTTE RUTHERFORD [51537895]
+7.3 | 03 svart - Tekstlig bevis/0270 As a boundary object, something that cro [51435653]
+7.3 | 03 svart - Tekstlig bevis/0290 referanse [51431882]
+7.3 | 03 svart - Tekstlig bevis/0410 article large-287 [25712806]
+7.3 | 03 svart - Tekstlig bevis/0500 tpo kild333er [41367310]
+7.3 | 03 svart - Tekstlig bevis/0580 DETAILS OF A REFERENTIAL FRAMEWORK Wh [51336385]
+7.3 | 03 svart - Tekstlig bevis/0590 What Design Can't Do – essays (2023) [26674877]
+7.3 | 03 svart - Tekstlig bevis/Screenshot 2026-10-15 at 11.12.54
+7.3 | 03 svart - Tekstlig bevis/Screenshot 2026-10-15 at 11.13.10
+7.3 | 03 svart - Tekstlig bevis/Screenshot 2026-10-15 at 11.13.23
+7.3 | 03 svart - Tekstlig bevis/Screenshot 2026-10-15 at 11.13.32
+7.3 | 03 svart - Tekstlig bevis/Screenshot 2026-10-15 at 11.13.46
+7.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0460 ordbok [17810819]
+7.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0590 moral dumbfounding [18862251]
+7.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0650 Kirsebærplukking – Wikipedia [41642326]
+7.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0870 Phallogocentrism [12963475]
+7.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0930 phallocentrism [49879039]
+7.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0950 logocentrism [49879011]
+
+# 8.1
+8.1 | 02 grønn - Hverdagslig romtid/0230 Dream Underworld [39633242]
+
+# 8.2
+8.2 | 03 svart - Tekstlig bevis/0200 Compromised by Magic - Tekstallmenningen [46351650]
+8.2 | 03 svart - Tekstlig bevis/0370 Symphilosophie 1 (2019) – Cahen-Maurel [44266803]
+8.2 | 03 svart - Tekstlig bevis/0380 referanse [44699363]
+8.2 | 03 svart - Tekstlig bevis/0390 referanse [44699367]
+8.2 | 03 svart - Tekstlig bevis/0400 referanse [51300518]
+8.2 | 03 svart - Tekstlig bevis/0420 referanse [51431876]
+8.2 | 03 svart - Tekstlig bevis/0480 referanse [43920675]
+8.2 | 03 svart - Tekstlig bevis/0540 NOVA AND THE BIRD By Emilie Korneliussen [51349764]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0170 ordbok [44164536]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0180 Gramarye noun necromancy, magic, encha [43884026]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0220 spell-check [46873483]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0230 ordbok [44164532]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0310 ordbok [44164489]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0350 ordbok [44164501]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0380 Enchantment [46569584]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0400 ordbok [44164527]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0520 ordbok [44164487]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0550 ordbok [43473150]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0580 ordbok [44164495]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0660 ordbok [44164505]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0790 Phantasmagoria Chimera [53306150]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0860 Synchromysticism Synchromysticism, a por [2490659]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0900 Synchromysticism [4641479]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0980 ordbok [49709746]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1030 Divine Humanity Hieratic Philosophy, a new universalism Vict [47563694]
+8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1370 A Dictionary of Angels [40055628]
+8.2 | 05 rød - Design/logo_nøkkelhull
+
+# 8.3
+8.3 | 03 svart - Tekstlig bevis/0320 referanse [44164519]
+8.3 | 03 svart - Tekstlig bevis/0550 Serendipitous experiences. How they happ [51339110]
+8.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0320 ordbok [44164519]
+8.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0540 ordbok [44164493]
+8.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1020 ordbok [48244579]

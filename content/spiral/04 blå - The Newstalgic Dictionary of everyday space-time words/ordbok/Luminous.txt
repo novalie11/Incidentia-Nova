@@ -1,0 +1,12 @@
+tittel: Luminous
+title: Luminous
+norsk: Lysende
+ordklasse: adjektiv
+class: adjective
+kapittel: 6.2
+type: ord
+
+Som gir fra seg eller kaster tilbake lys. Også klar, opplyst og lett å forstå.
+
+--- EN ---
+Giving off or reflecting light. Also clear, enlightened and easy to understand.
