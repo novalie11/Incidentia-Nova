@@ -1,0 +1,4 @@
+tittel: gohome2
+title: gohome2
+
+Kilde: kabk.github.io/go-theses-24-nova-lie

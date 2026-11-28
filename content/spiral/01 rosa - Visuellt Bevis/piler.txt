@@ -1,0 +1,2 @@
+koordinater: 52.103314, 4.289231
+sted: Den Haag

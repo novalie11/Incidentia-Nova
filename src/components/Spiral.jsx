@@ -1,0 +1,556 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { BANDS } from '../data/archiveItems.js';
+import { t, tx } from '../i18n.js';
+import { readStore, useStars, useViewport, writeStore } from '../lib/hooks.js';
+import AssetView from './AssetView.jsx';
+import StoryNav from './StoryNav.jsx';
+import DraftingGrid from './DraftingGrid.jsx';
+
+/**
+ * Golden spiral  r = s · e^(bθ),  b = ln φ / (π/2)  → the radius grows ×φ (1.618…) every quarter turn.
+ *
+ * The curve is FIXED and fitted to the screen like a golden rectangle: its outermost turn touches
+ * the edges of the page and its eye sits off to the side. Items travel along it: slot k sits at
+ * t = k·step + φ (t ≤ 0, the outer end is t = 0). Scrolling changes φ, so items glide in from the
+ * outer end and shrink toward the eye (or back out) — endlessly, as items repeat (k mod N).
+ * Items that would stick out past the page edge are pushed back inside.
+ *
+ * Moving:   scrolling (mouse wheel / trackpad, or swiping on touch screens) is the only way to travel.
+ * Dragging: drop an item on another place on the stroke to move it there in the sequence.
+ */
+const PHI_G = (1 + Math.sqrt(5)) / 2;
+
+export const SPIRAL = {
+  b: Math.log(PHI_G) / (Math.PI / 2), // golden spiral: ×φ per quarter turn (≈0.306)
+  step: Math.PI / 20, // (fallback) angle between slots — items are now spaced by their own size, see `gap`
+  gap: 0.8, // space between neighbours, as a multiple of what they need to just touch — raise to spread out, lower to pack
+  sizeRatio: 0.32, // average item size relative to its distance from the eye
+  sizeMin: 0.2, // automatic size variation: smallest …
+  sizeMax: 2.1, // … and largest, as a multiple of the average (per item, stable)
+  maxSizeVw: 14, // largest average size on desktop (vw) before variation
+  maxSizePx: 420, // no item is ever wider than this (px)
+  fadeIn: 0.7, // items fade in over this stretch (rad) at the outer end of the curve
+  maxSizeVwNarrow: 24, // … on phones
+  minSize: 5, // items smaller than this (px) are not drawn
+  hoverSize: 260, // on hover an item grows to about this size (px) …
+  hoverScaleMin: 1.2, // … but always at least this much …
+  hoverScaleMax: 5, // … and at most this much
+  margin: 28, // free space (px) kept between the spiral and the page edge
+  navWidth: 250, // the story column on the left (chapters); the spiral is fitted to the space beside it
+  navMinWidth: 900, // below this page width the story shows as a slim bar instead
+  eyeSide: 'right', // 'right' or 'left' — which side of the page the eye sits on
+  strokeMin: 0.333, // stroke width at the eye (0.25 pt) …
+  strokeMax: 1.2, // … growing to this at the outer end (px)
+  bandStrokeMax: 2.6, // coloured band segments under the items, at the outer end (px)
+  wheelSpeed: 0.0016, // φ per wheel pixel
+  swipeSpeed: 0.006, // φ per swiped pixel (touch)
+  ease: 0.14, // smoothing toward the target φ
+  friction: 0.93, // inertia decay after a swipe
+  initialPhi: -0.8, // start with chapter I in full view at the outer end
+  longPressMs: 320, // touch: hold this long on an item to pick it up
+};
+
+const STORY_KEY = 'nova-cosmografia:storyHidden';
+
+const COLORS = { stroke: '#000000', target: '#0013FF', marker: '#FF0000' };
+
+/** Stable pseudo-random size factor per item (same item → same size), unless the item sets its own `scale`. */
+function sizeFactor(item) {
+  if (item.scale) return item.scale;
+  let h = 2166136261;
+  for (let i = 0; i < item.id.length; i++) h = Math.imul(h ^ item.id.charCodeAt(i), 16777619);
+  const u = ((h >>> 0) % 10007) / 10007; // 0…1
+  const curved = u ** 2.2; // many small pieces, some medium, a few large ones
+  return SPIRAL.sizeMin + (SPIRAL.sizeMax - SPIRAL.sizeMin) * curved;
+}
+
+const mod = (k, n) => ((k % n) + n) % n;
+/** Which item sits in slot k: the list starts at the outer end and continues inward toward the eye,
+ *  so scrolling reads the story forward (chapter I first). */
+const slotIndex = (k, n) => mod(k, n);
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const FOOTER_H = 52;
+
+/**
+ * Fit the golden spiral into the page: try rotations, keep the one whose bounding box best matches
+ * the page's proportions with the eye on the chosen side, then scale it to touch the edges.
+ */
+const fitCache = new Map();
+function fitSpiral(w, h, inspectorOpen, navHidden = false) {
+  const W = inspectorOpen && w > 760 ? w / 2 : w;
+  const key = `${W}x${h}x${w >= SPIRAL.navMinWidth ? 1 : 0}x${navHidden ? 1 : 0}`;
+  if (fitCache.has(key)) return fitCache.get(key);
+  const m = SPIRAL.margin;
+  const nav = navHidden ? 0 : w >= SPIRAL.navMinWidth ? SPIRAL.navWidth : 0;
+  const top = navHidden || w >= SPIRAL.navMinWidth ? 0 : 44; // room for the slim story bar on narrow screens
+  const area = { x0: m + nav, y0: m + top, x1: W - m, y1: h - FOOTER_H - m };
+  const aw = area.x1 - area.x0;
+  const ah = area.y1 - area.y0;
+  const { b } = SPIRAL;
+  let best = null;
+  for (let i = 0; i < 144; i++) {
+    const al = (i / 144) * 2 * Math.PI;
+    let minX = 0, maxX = 0, minY = 0, maxY = 0;
+    for (let t = -4 * Math.PI; t <= 0; t += 0.01) {
+      const r = Math.exp(b * t);
+      const x = r * Math.cos(t + al);
+      const y = r * Math.sin(t + al);
+      if (x < minX) minX = x; if (x > maxX) maxX = x;
+      if (y < minY) minY = y; if (y > maxY) maxY = y;
+    }
+    const bw = maxX - minX;
+    const bh = maxY - minY;
+    const s = Math.min(aw / bw, ah / bh);
+    const eyeFrac = -minX / bw;
+    const sidePenalty = SPIRAL.eyeSide === 'left' ? (eyeFrac > 0.5 ? 1 : 0) : eyeFrac < 0.5 ? 1 : 0;
+    const score = -s / Math.min(aw, ah) + sidePenalty; // biggest spiral that fits, eye on the right side
+    if (!best || score < best.score) {
+      const ox = area.x0 + (aw - bw * s) / 2;
+      const oy = area.y0 + (ah - bh * s) / 2;
+      best = { score, ex: ox - minX * s, ey: oy - minY * s, s, al, area };
+    }
+  }
+  fitCache.set(key, best);
+  return best;
+}
+
+/** Point on the spiral at parameter t (t = 0 is the outer end). */
+function spiralPoint(f, t) {
+  const r = f.s * Math.exp(SPIRAL.b * t);
+  return { x: f.ex + r * Math.cos(t + f.al), y: f.ey + r * Math.sin(t + f.al), r };
+}
+
+/** A filled ribbon along the spiral whose width tapers toward the eye. */
+function ribbon(f, t0, t1, widthAt, dt = 0.04) {
+  const left = [];
+  const right = [];
+  const n = Math.max(2, Math.ceil((t1 - t0) / dt));
+  for (let i = 0; i <= n; i++) {
+    const t = t0 + ((t1 - t0) * i) / n;
+    const p = spiralPoint(f, t);
+    const q = spiralPoint(f, t + 0.001);
+    const len = Math.hypot(q.x - p.x, q.y - p.y) || 1;
+    const nx = -(q.y - p.y) / len;
+    const ny = (q.x - p.x) / len;
+    const hw = widthAt(p.r) / 2;
+    left.push(`${(p.x + nx * hw).toFixed(2)} ${(p.y + ny * hw).toFixed(2)}`);
+    right.push(`${(p.x - nx * hw).toFixed(2)} ${(p.y - ny * hw).toFixed(2)}`);
+  }
+  return `M${left.join('L')}L${right.reverse().join('L')}Z`;
+}
+
+export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null }) {
+  const N = items.length;
+  const vp = useViewport();
+  const stars = useStars();
+  const stageRef = useRef(null);
+  // the story column (or the star panel) can be hidden; the choice is remembered
+  const [navHidden, setNavHiddenState] = useState(() => readStore(STORY_KEY, false));
+  const setNavHidden = (v) => { setNavHiddenState(v); writeStore(STORY_KEY, v); };
+  const live = useRef(null);
+  if (!live.current) {
+    const f = fitSpiral(vp.w, vp.h, inspectorOpen, readStore(STORY_KEY, false));
+    live.current = { phi: SPIRAL.initialPhi, target: SPIRAL.initialPhi, vel: 0, fit: { ...f }, swipe: null };
+  }
+  const opts = useRef({});
+  opts.current = { vp, inspectorOpen, bounds: null, navHidden };
+
+  const [frame, setFrame] = useState(() => ({ phi: live.current.phi, fit: { ...live.current.fit } }));
+
+  /* ── Items are spaced along the curve by their own size, so neighbours don't hide each other ── */
+  const layout = useMemo(() => {
+    const f = items.map(sizeFactor);
+    const along = Math.sqrt(1 + SPIRAL.b ** 2); // arc length per radian, relative to the radius
+    const gapK = repeat ? SPIRAL.gap : SPIRAL.gap * 1.6; // a few stars get more room
+    const gaps = f.map((fi, i) => (gapK * SPIRAL.sizeRatio * (fi + f[(i + 1) % f.length])) / 2 / along);
+    const start = [];
+    let acc = 0;
+    gaps.forEach((g) => { start.push(acc); acc += g; });
+    return { gaps, start, total: acc || 1 };
+  }, [items, repeat]);
+
+  /** Travel along the spiral so that item i sits at the outer end, in full view. */
+  const goTo = (i) => {
+    const s = live.current;
+    const { start, total } = layout;
+    const m = Math.round((s.target + 0.8 - start[i]) / total);
+    s.vel = 0;
+    s.target = repeat ? m * total + start[i] - 0.8 : start[i] - 0.8;
+  };
+  // Without repetition (e.g. the star spiral) you can't scroll past the first or the last item
+  if (!repeat) opts.current.bounds = [-0.8, Math.max(-0.8, (layout.start[N - 1] || 0) - 0.8)];
+
+  /* ── The spiral follows the side panel: opening an element, or pressing next/previous, travels to it ── */
+  const goToRef = useRef(goTo);
+  goToRef.current = goTo;
+  useEffect(() => {
+    if (!selectedId) return;
+    const i = items.findIndex((it) => it.id === selectedId);
+    if (i >= 0) goToRef.current(i);
+  }, [selectedId, items]);
+  const [drag, setDrag] = useState(null); // { id, k, size, x, y, dx, dy }
+  const dragRef = useRef(null);
+  const dropTargetRef = useRef(null);
+  const suppressClick = useRef(false);
+  const [settling, setSettling] = useState(false);
+
+  /* ── Animation loop: ease φ toward its target, apply inertia, glide the centre ── */
+  useEffect(() => {
+    if (!active) return undefined;
+    let raf;
+    const tick = () => {
+      const s = live.current;
+      const { vp: v, inspectorOpen: open } = opts.current;
+      const target = fitSpiral(v.w, v.h, open, opts.current.navHidden);
+      if (!s.swipe) {
+        if (Math.abs(s.vel) > 0.00005) {
+          s.target += s.vel;
+          s.vel *= SPIRAL.friction;
+        } else s.vel = 0;
+      }
+      if (opts.current.bounds) s.target = clamp(s.target, opts.current.bounds[0], opts.current.bounds[1]);
+      s.phi += (s.target - s.phi) * SPIRAL.ease;
+      // glide the spiral to its new fit (e.g. when the sidebar opens)
+      const f = s.fit;
+      let dal = target.al - f.al;
+      dal = Math.atan2(Math.sin(dal), Math.cos(dal));
+      const moving = Math.abs(target.ex - f.ex) > 0.05 || Math.abs(target.ey - f.ey) > 0.05 || Math.abs(target.s - f.s) > 0.05 || Math.abs(dal) > 1e-4;
+      if (moving) {
+        f.ex += (target.ex - f.ex) * 0.1;
+        f.ey += (target.ey - f.ey) * 0.1;
+        f.s += (target.s - f.s) * 0.1;
+        f.al += dal * 0.1;
+      }
+      f.area = target.area;
+      setFrame((fr) => (Math.abs(fr.phi - s.phi) < 1e-5 && !moving ? fr : { phi: s.phi, fit: { ...f } }));
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [active]);
+
+  /* ── Mouse wheel / trackpad — the way to travel (non-passive so the page never scrolls) ── */
+  useEffect(() => {
+    const el = stageRef.current;
+    if (!el || !active) return undefined;
+    const onWheel = (e) => {
+      e.preventDefault();
+      const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? opts.current.vp.h : 1;
+      const d = (Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX) * unit;
+      const s = live.current;
+      s.vel = 0;
+      s.target += clamp(d, -240, 240) * SPIRAL.wheelSpeed;
+    };
+    el.addEventListener('wheel', onWheel, { passive: false });
+    return () => el.removeEventListener('wheel', onWheel);
+  }, [active]);
+
+  /* ── Touch screens: a swipe is the phone's version of scrolling ── */
+  const startSwipe = (e) => {
+    const s = live.current;
+    s.swipe = { y: e.clientY, x: e.clientX, t: performance.now() };
+    s.vel = 0;
+    const move = (ev) => {
+      const sw = s.swipe;
+      if (!sw) return;
+      const dy = ev.clientY - sw.y;
+      const dx = ev.clientX - sw.x;
+      const d = -(Math.abs(dy) >= Math.abs(dx) ? dy : dx) * SPIRAL.swipeSpeed;
+      s.target += d;
+      const now = performance.now();
+      s.vel = 0.7 * ((d / Math.max(8, now - sw.t)) * 16) + 0.3 * s.vel;
+      sw.x = ev.clientX;
+      sw.y = ev.clientY;
+      sw.t = now;
+    };
+    const up = () => {
+      if (s.swipe && performance.now() - s.swipe.t > 90) s.vel = 0;
+      s.vel = clamp(s.vel, -0.12, 0.12);
+      s.swipe = null;
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      window.removeEventListener('pointercancel', up);
+    };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', up);
+  };
+
+  const onStagePointerDown = (e) => {
+    if (e.pointerType === 'mouse') return; // mouse: the wheel is the only way to move
+    startSwipe(e);
+  };
+
+  /* ── Dragging an item to a new place on the stroke ── */
+  const onItemPointerDown = (e, node) => {
+    if (e.button !== 0) return;
+    e.stopPropagation();
+    const isTouch = e.pointerType !== 'mouse';
+    const x0 = e.clientX;
+    const y0 = e.clientY;
+    const grab = { dx: x0 - node.x, dy: y0 - node.y };
+    let started = false;
+    let cancelled = false;
+    let timer = null;
+
+    const begin = (x, y) => {
+      started = true;
+      suppressClick.current = true;
+      const d = { id: node.item.id, k: node.k, size: node.size, x: x - grab.dx, y: y - grab.dy, ...grab };
+      dragRef.current = d;
+      setDrag(d);
+      stageRef.current?.classList.add('is-dragging');
+      if (isTouch && navigator.vibrate) navigator.vibrate(12);
+    };
+
+    // Touch: hold to pick up; moving before that is a normal swipe-scroll
+    if (isTouch) {
+      timer = window.setTimeout(() => !cancelled && begin(x0, y0), SPIRAL.longPressMs);
+    }
+
+    const move = (ev) => {
+      if (!started) {
+        if (Math.hypot(ev.clientX - x0, ev.clientY - y0) < 6) return;
+        if (isTouch) {
+          cancelled = true;
+          window.clearTimeout(timer);
+          cleanup();
+          startSwipe(ev);
+          return;
+        }
+        begin(ev.clientX, ev.clientY);
+      }
+      const d = { ...dragRef.current, x: ev.clientX - grab.dx, y: ev.clientY - grab.dy };
+      dragRef.current = d;
+      setDrag(d);
+    };
+
+    const up = () => {
+      window.clearTimeout(timer);
+      cleanup();
+      if (!started) return; // a plain click — handled by onClick
+      const d = dragRef.current;
+      const target = dropTargetRef.current;
+      if (d && target != null && target !== d.k) {
+        onMove(slotIndex(d.k, N), slotIndex(target, N));
+      }
+      dragRef.current = null;
+      setDrag(null);
+      setSettling(true);
+      window.setTimeout(() => setSettling(false), 480);
+      stageRef.current?.classList.remove('is-dragging');
+      window.setTimeout(() => { suppressClick.current = false; }, 0);
+    };
+
+    function cleanup() {
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      window.removeEventListener('pointercancel', up);
+    }
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', up);
+  };
+
+  const handleSelect = (id) => {
+    if (suppressClick.current) return; // it was a drag, not a click
+    onSelect(id);
+  };
+
+  /* ── Geometry for this frame ── */
+  const { phi, fit } = frame;
+  const { w, h } = vp;
+  const { b, step, sizeRatio, minSize } = SPIRAL;
+  const cap = ((w < 640 ? SPIRAL.maxSizeVwNarrow : SPIRAL.maxSizeVw) / 100) * w;
+  const rMin = minSize / (sizeRatio * SPIRAL.sizeMax);
+  const tMin = Math.log(rMin / fit.s) / b;
+  const { area } = fit;
+  const strokeAt = (max) => (r) => SPIRAL.strokeMin + (max - SPIRAL.strokeMin) * clamp(r / fit.s, 0, 1);
+
+  // First item of each colour cluster (for the band labels) — follows the visitor's order
+  const clusterStart = items.map((it, i) => it.band !== items[mod(i - 1, N)].band);
+  // With chapters (content/kapitler.txt) the labels follow the story: a label where each sub-chapter begins
+  const hasChapters = items.some((it) => it.chapter);
+  const subStart = items.map((it, i) => Boolean(it.sub) && !it.isChapter && it.sub.key !== items[mod(i - 1, N)].sub?.key);
+
+  const nodes = [];
+  const bandArcs = Object.fromEntries(Object.keys(BANDS).map((key) => [key, '']));
+  const bandWidth = strokeAt(SPIRAL.bandStrokeMax);
+  // Item i (in loop m) sits at s = m·total + start[i] along the curve, i.e. at t = φ − s.
+  const mFrom = repeat ? Math.floor(phi / layout.total) - 1 : 0;
+  const mTo = repeat ? Math.floor((phi - tMin) / layout.total) + 1 : 0;
+  for (let m = mFrom; m <= mTo; m++) {
+    for (let idx = 0; idx < N; idx++) {
+      const sPos = m * layout.total + layout.start[idx];
+      const t = phi - sPos;
+      if (t > 0 || t < tMin) continue;
+      const k = m * N + idx;
+      const item = items[idx];
+      const p = spiralPoint(fit, t);
+
+      // coloured band segment of the spiral under this slot
+      if (p.r > 1.5 && t < -SPIRAL.fadeIn / 2) {
+        bandArcs[item.band] += ribbon(fit, t - layout.gaps[idx] / 2, Math.min(0, t + layout.gaps[mod(idx - 1, N)] / 2), bandWidth, 0.03);
+      }
+
+      const base = Math.min(cap, p.r * sizeRatio);
+      const size = Math.min(SPIRAL.maxSizePx, base * sizeFactor(item));
+      if (size < minSize) continue;
+      // keep the whole item on the page: squeeze it back inside the edges
+      const x = clamp(p.x, area.x0 + size / 2, Math.max(area.x0 + size / 2, area.x1 - size / 2));
+      const y = clamp(p.y, area.y0 + size / 2, Math.max(area.y0 + size / 2, area.y1 - size / 2));
+      nodes.push({ k, th: t + fit.al, r: p.r, base, size, x, y, item, idx, fade: clamp(-t / SPIRAL.fadeIn, 0, 1), key: `${m}:${item.id}` });
+    }
+  }
+
+  // Where are we in the story? The item just inside the outer end.
+  let currentIdx = 0;
+  {
+    const focus = phi + 1.1;
+    const rem = focus - Math.floor(focus / layout.total) * layout.total;
+    for (let i = 0; i < N; i++) if (layout.start[i] <= rem) currentIdx = i;
+  }
+
+  // While dragging: lift the dragged item out of its slot and find the nearest free slot
+  let dropTarget = null;
+  let rendered = nodes;
+  if (drag) {
+    let best = Infinity;
+    for (const n of nodes) {
+      if (n.k === drag.k) continue;
+      const dist = Math.hypot(n.x - drag.x, n.y - drag.y);
+      if (dist < best && dist < n.size * 0.75 + 36) {
+        best = dist;
+        dropTarget = n;
+      }
+    }
+    const own = items[slotIndex(drag.k, N)];
+    rendered = nodes.filter((n) => n.k !== drag.k);
+    rendered.push({
+      k: drag.k, th: 0, size: drag.size, x: drag.x, y: drag.y, item: own, idx: slotIndex(drag.k, N),
+      key: `${Math.floor(drag.k / N)}:${own.id}`, dragging: true,
+    });
+  }
+  dropTargetRef.current = dropTarget ? dropTarget.k : null;
+
+  const tStart = Math.log(0.6 / fit.s) / b;
+  const mainPath = ribbon(fit, tStart, 0, strokeAt(SPIRAL.strokeMax), 0.03);
+
+  return (
+    <div
+      className={`spiral-stage ${active ? '' : 'is-hidden'} ${settling ? 'is-settling' : ''}`}
+      ref={stageRef}
+      onPointerDown={onStagePointerDown}
+    >
+      <DraftingGrid variant="spiral" />
+
+      <svg className="spiral-guides" width={w} height={h} viewBox={`0 0 ${w} ${h}`} aria-hidden="true">
+        <path d={mainPath} fill={COLORS.stroke} fillOpacity="0.75" />
+        {Object.entries(bandArcs).map(([band, d]) => (
+          <path key={band} d={d} fill={BANDS[band].color} fillOpacity="0.9" />
+        ))}
+        <path d={`M${fit.ex - 6} ${fit.ey}H${fit.ex + 6}M${fit.ex} ${fit.ey - 6}V${fit.ey + 6}`} stroke={COLORS.stroke} strokeWidth="0.333" />
+        {dropTarget && (
+          <g>
+            <rect
+              x={dropTarget.x - dropTarget.size / 2 - 6}
+              y={dropTarget.y - dropTarget.size / 2 - 6}
+              width={dropTarget.size + 12}
+              height={dropTarget.size + 12}
+              fill="none"
+              stroke={COLORS.target}
+              strokeWidth="1.5"
+              strokeDasharray="5 4"
+            />
+            <path
+              d={`M${dropTarget.x - 8} ${dropTarget.y}H${dropTarget.x + 8}M${dropTarget.x} ${dropTarget.y - 8}V${dropTarget.y + 8}`}
+              stroke={COLORS.marker}
+              strokeWidth="1.5"
+            />
+          </g>
+        )}
+      </svg>
+
+      <div className="spiral-items">
+        {rendered.map((node) => {
+          const { key, size, base = size, x, y, item, idx, th, dragging, fade = 1 } = node;
+          const labelText = hasChapters
+            ? subStart[idx] ? `${item.sub.key} ${tx(item.sub.title, lang)}` : null
+            : clusterStart[idx] ? tx(BANDS[item.band].label, lang) : null;
+          const showLabel = repeat && !dragging && labelText && (hasChapters ? base > 28 : size > 90);
+          const opacity = dragging ? 0.92 : clamp((base - 10) / 18, 0, 1) * fade;
+          const hoverScale = clamp(SPIRAL.hoverSize / size, SPIRAL.hoverScaleMin, SPIRAL.hoverScaleMax);
+          const selected = item.id === selectedId;
+          return (
+            <div
+              key={key}
+              className={`spiral-item ${dragging ? 'is-lifted' : ''}`}
+              style={{
+                width: size,
+                height: size,
+                transform: `translate3d(${(x - size / 2).toFixed(1)}px, ${(y - size / 2).toFixed(1)}px, 0)`,
+                zIndex: dragging ? 200000 : Math.round(size),
+                opacity,
+                '--band': BANDS[item.band].color,
+                '--hover-scale': hoverScale.toFixed(2),
+              }}
+            >
+              <button
+                type="button"
+                className={`asset band-${item.band} ${selected ? 'is-selected' : ''} type-${item.type}`}
+                onPointerDown={(e) => onItemPointerDown(e, node)}
+                onClick={() => handleSelect(item.id)}
+                aria-label={tx(item.title, lang)}
+                title={tx(item.title, lang)}
+              >
+                <AssetView item={item} lang={lang} size={size} />
+                {stars.has(item.id) && <span className="asset__star" aria-label="★">★</span>}
+                {size > 80 && item.type !== 'image' && item.type !== 'text' && (
+                  <span className="asset__badge mono">{item.type === 'gif' ? 'GIF' : 'SCR'}</span>
+                )}
+              </button>
+              {showLabel && (
+                <span
+                  className="cluster-label mono"
+                  style={{
+                    left: size / 2 + Math.cos(th) * (size * 0.5 + 12),
+                    top: size / 2 + Math.sin(th) * (size * 0.5 + 12),
+                  }}
+                >
+                  ◆ {labelText}
+                </span>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      {onResetOrder && (
+        <button type="button" className="btn btn--small reset-order reset-order--float" onClick={onResetOrder} onPointerDown={(e) => e.stopPropagation()}>
+          {t('resetOrder', lang)}
+        </button>
+      )}
+
+      {!navHidden && (side || <StoryNav items={items} current={currentIdx} lang={lang} onGo={goTo} compact={w < SPIRAL.navMinWidth} />)}
+      <button
+        type="button"
+        className={`story-toggle mono ${navHidden ? 'is-hidden' : ''} ${w < SPIRAL.navMinWidth ? 'is-compact' : ''}`}
+        onClick={() => setNavHidden(!navHidden)}
+        onPointerDown={(e) => e.stopPropagation()}
+        aria-pressed={!navHidden}
+      >
+        {navHidden
+          ? `▸ ${side ? (lang === 'no' ? 'Vis stjernene' : 'Show stars') : lang === 'no' ? 'Vis fortellingen' : 'Show the story'}`
+          : `◂ ${lang === 'no' ? 'Skjul' : 'Hide'}`}
+      </button>
+
+      <aside className="hud hud--readout mono">
+        <span>r = s·e<sup>bθ</sup></span>
+        <span>b = ln φ / ½π = {b.toFixed(4)}</span>
+        <span>×φ = 1.618 per ¼ turn</span>
+        <span>θ = {phi.toFixed(3)} rad</span>
+        <span>turn {(phi / (2 * Math.PI)).toFixed(2)}</span>
+      </aside>
+    </div>
+  );
+}

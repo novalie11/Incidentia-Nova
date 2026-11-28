@@ -1,0 +1,12 @@
+tittel: Star
+title: Star
+norsk: Stjerne
+ordklasse: substantiv
+class: noun
+kapittel: 4.2
+type: ord
+
+En glødende kule av plasma holdt sammen av sin egen tyngdekraft. Lyset vi ser, forlot den for lenge siden, så hver stjerne er et bilde fra fortiden. Også en form som går igjen i indeksen: på ferjer, fliser og ballonger.
+
+--- EN ---
+A luminous sphere of plasma held together by its own gravity. The light we see left it long ago, so every star is an image of the past. Also a shape that recurs through the index: on ferries, tiles and balloons.

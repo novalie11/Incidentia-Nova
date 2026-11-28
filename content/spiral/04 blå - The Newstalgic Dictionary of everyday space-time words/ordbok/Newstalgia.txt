@@ -1,0 +1,12 @@
+tittel: Newstalgia
+title: Newstalgia
+norsk: Nystalgi
+ordklasse: substantiv
+class: noun
+kapittel: 3.1
+type: ord
+
+Lengsel etter nåtiden mens den fortsatt skjer; hjemlengsel etter et øyeblikk man står midt i. Også det nye som allerede ser gammelt ut.
+
+--- EN ---
+A longing for the present while it is still happening; homesickness for a moment you are standing inside. Also the new that already looks old.

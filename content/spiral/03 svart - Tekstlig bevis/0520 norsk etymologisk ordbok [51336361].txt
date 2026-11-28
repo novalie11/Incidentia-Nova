@@ -1,0 +1,4 @@
+tittel: norsk etymologisk ordbok
+title: norsk etymologisk ordbok
+
+Kilde: google.com/search

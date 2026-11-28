@@ -1,0 +1,147 @@
+NOVA COSMOGRAFIA — ÅTTE KAPITLER
+================================
+Denne filen bestemmer fortellingen langs spiralen: åtte kapitler, hvert med underkapitler.
+Spiralen går kapittel for kapittel. Inne i hvert underkapittel blandes fargebåndene,
+så elementene fra de ulike mappene møter hverandre.
+
+Slik havner et element i et underkapittel (første regel som passer, vinner):
+  1. Linjen  kapittel: 2.1  i elementets tekstfil (sterkest — bruk den for å flytte noe).
+  2. Et ord fra  nøkkelord:  finnes i filnavnet, tittelen eller teksten.
+     Et ord som slutter med * matcher alt som begynner slik (sprekk* = sprekk, sprekker …).
+  0. Lista i  content/kapittel-plassering.txt  (der står de fleste elementene allerede).
+  3. Ellers: mappen står i  standard:  (f.eks.  standard: 01  for resten av «01 rosa»).
+
+Format:
+  # nummer | norsk tittel | engelsk tittel      ← kapittel, med innledning under
+  ## nummer | norsk tittel | engelsk tittel     ← underkapittel
+  nøkkelord: …    standard: …
+Linjer før første # (som disse) leses ikke.
+
+# 1 | Visuelt bevis | Visual Evidence
+Forfall blir dekor. Her samles bevisene: sprekker, flekker, lapper og rust – små hendelser der menneskeskapte overflater møter naturens langsomme redesign. Jeg kaller dem graphic events, og jeg finner det sublime i detaljene ingen legger merke til.
+--- EN ---
+Decay becomes decor. Here the evidence is gathered: cracks, stains, patches and rust – small events where human-made surfaces meet nature's slow redesign. I call them graphic events, and I find the sublime in the details no one notices.
+
+## 1.1 | Sprekker | Cracking
+nøkkelord: cracking, crack*, sprekk*, krakeler*, knust*, smashed, broken glass
+
+## 1.2 | Pakket inn | Packing
+nøkkelord: packing, pakket, innpakk*, wrapped, tape
+
+## 1.3 | Eksplosjoner | Exploding
+nøkkelord: exploding, eksplo*, splash*, splatter, sprut*, flekk*, stain*
+
+## 1.4 | Slyngninger | Meandering
+nøkkelord: meandering, slyng*, meander*
+
+## 1.5 | Det uklassifiserte | The Unclassified
+nøkkelord: don't know, decay decor, forfall*, debris
+standard: 01
+
+# 2 | Å gå | Walking
+Metoden er å gå. Som flâneuse leser jeg byen som en bok: fortauets semiotikk, klistremerkene, stiene og skiltene. Virginia Woolf gikk ut en vinterkveld for å kjøpe en blyant og kalte det street haunting – å gå for å se.
+--- EN ---
+The method is walking. As a flâneuse I read the city like a book: the semiotics of the pavement, the stickers, the paths and the signs. Virginia Woolf went out one winter evening to buy a pencil and called it street haunting – walking in order to see.
+
+## 2.1 | Flâneuse | Flâneuse
+nøkkelord: flâneuse, flaneuse, flâneur, flaneur, baudelaire, chronoflâneuse, kronoflâneuse
+
+## 2.2 | Woolf | Woolf
+nøkkelord: woolf
+
+## 2.3 | Street Haunting | Street Haunting
+nøkkelord: street haunting, walk*, vandr*, sti, stien, stier, path*, desire path*, herstårdu, du er her
+
+## 2.4 | Byen som bok | The City as a Book
+nøkkelord: oslo, byen, city, fortau*, sidewalk, pavement, asfalt, kumlokk*, klistremerk*, sticker*, graff*, grafitti*, plakat*, poster*, skilt*, benk*, bench*, tøyen*, piler, lapp, gate, gater, quotidian, extraordinary, superfunction, fraheleoslo
+
+# 3 | Nystalgi | Newstalgia
+Lengsel etter nåtiden mens den fortsatt skjer. Jeg samler fordi jeg er redd for å la øyeblikk passere uten å bli registrert. Byen blir en kollektiv stamfar, og indeksen et brev til ettertiden.
+--- EN ---
+A longing for the present while it is still happening. I collect because I fear letting moments pass unrecorded. The city becomes a collective ancestor, and the index a letter to posterity.
+
+## 3.1 | Nystalgi | Newstalgia
+nøkkelord: nystalgi*, newstalgi*, nostalgi*, minne*, memory, memoria, ancest*, besteforeld*, bestefar
+
+## 3.2 | Kronotop | Chronotope
+nøkkelord: chronotope, kronotop, diakron*, forking paths, temporal*, timescape, parallelism
+
+## 3.3 | Hauntologi | Hauntology
+nøkkelord: hauntology, hauntologi, ghost*, spøkels*, angel of history, benjamin
+
+## 3.4 | Efemera | Ephemera
+nøkkelord: ephemera, efemer*, flyktig*, øyeblikk*, posterity, ettertid*, epochal moment
+
+# 4 | Hverdagslig romtid | Everyday Space-Time
+Observatøren bestemmer materien ved å observere. Å se nøye på en overflate er å forandre den. Her møter kvantefysikk, stjerner og stein hverandre – romtiden slik den viser seg i hverdagen.
+--- EN ---
+The observer, by the act of observing, determines matter. To look closely at a surface is to alter it. Here quantum physics, stars and stone meet – space-time as it appears in everyday life.
+
+## 4.1 | Kvante | Quantum
+nøkkelord: quantum, kvante*, entanglement, photon, observer, observing, double slit, doubleslit*, pauli, wave-particle, space-time, metaphysics
+
+## 4.2 | Stjerner og planeter | Stars and Planets
+nøkkelord: star, stars, stjern*, planet*, moon, måne*, galax*, nebula*, cosmo*, kosmo*, zodiac, astrolog*, horoscope, sn 1572, senit, zenith
+
+## 4.3 | Stein og kosmos | Stone and Cosmos
+nøkkelord: stone, stein, rock, fjell*, kohei, big book, mosayebi
+standard: 02
+
+# 5 | Naturens redesign | Nature's Redesign
+Mose, frost og rust er medforfattere. Naturen tegner om det vi har designet, i sykluser vi ikke kontrollerer. Materialet gjør motstand – og i den motstanden finner jeg en egen skjønnhet.
+--- EN ---
+Moss, frost and rust are co-authors. Nature redraws what we have designed, in cycles we do not control. The material resists – and in that resistance I find a beauty of its own.
+
+## 5.1 | Vær og elementer | Weather and Elements
+nøkkelord: regn*, rain*, snø*, snow*, ice, frost*, fog, tåke*, water, vann, fire, ild, air, earth, wind, storm*, dråpe*, droplet*, puddle*, sølepytt*, sky, skyer, cloud*, weather*
+
+## 5.2 | Sykluser | Cycles
+nøkkelord: cycle*, syklus*, sykluser, season*, årstid*, leaf, leaves, blad, blader, eikefrø*, tree*, beech, bøk, flower*, blomst*, seed*, frø, arboglyph*, arboglyps*, moss*, mose, lichen, eføy, ivy, villvin
+
+## 5.3 | Materiell gjenstridighet | Material Recalcitrance
+nøkkelord: recalcitran*, gjenstridig*, material*, rust*, patina, tekstur*, texture*, ruin*, simmel, latour, bleak joys, ecology, økologi*, ecosophy, anthropocene, haraway, design can't do, vitalism, agency
+
+# 6 | Glamour og overflate | Glamour and Surface
+Glamour betydde opprinnelig magi: en fortryllelse som forandrer hvordan noe ser ut. Jeg er ikke redd for å virke overfladisk. Overflaten er der tiden setter sine spor, og glitter er dekor i sin reneste form.
+--- EN ---
+Glamour originally meant magic: an enchantment that changes how something appears. I am not afraid of seeming superficial. The surface is where time leaves its marks, and glitter is decoration in its purest form.
+
+## 6.1 | Glitter | Glitter
+nøkkelord: glitter*, sparkle*, glimmer*, shine, glans, glamour, incandescent, glød*
+
+## 6.2 | Overflate og lys | Surface and Light
+nøkkelord: surface*, overflate*, reflect*, refleks*, speil*, mirror*, lenticular, light, lys, lyset, shadow*, skygge*, penumbra, luminous, exposure, eksponer*, spectrum, counter-illumination
+
+## 6.3 | Ornament og camp | Ornament and Camp
+nøkkelord: ornament*, camp, sontag, ngai, poptimism, fashion*, mote, pearl*, perle*, rouge, chanel, vanguard, avantgard*
+
+# 7 | Kopi og arkiv | Copy and Archive
+Å kopiere er å ta noe og sette det inn i en ny temporalitet. Jeg lager arkiver igjen og igjen, fordi det å sette ting sammen skaper nye utfall – som en alkymi. Ethvert faktum blir viktig når det kobles til et annet.
+--- EN ---
+To copy is to take something and place it in a new temporality. I keep making archives, because putting things together creates new outcomes – like an alchemy. Any fact becomes important when it is connected to another.
+
+## 7.1 | Kopi | Copy
+nøkkelord: copy, kopi*, replica*, duplicat*, mimesis, imitat*, simulacr*, skeuomorph*, compendium, neologism
+standard: 05
+
+## 7.2 | Arkiv og samling | Archive and Collection
+nøkkelord: archive*, arkiv*, collect*, samling*, atlas, librar*, bibliotek*, index, carrier bag, le guin
+standard: 04
+
+## 7.3 | Referanseramme | Referential Framework
+nøkkelord: referanse*, reference*, logocentrism, designer positivism
+standard: 03
+
+# 8 | Magi og drøm | Magic and Dream
+Hverdagsmagi: en rosa stjerneformet ballong som lander i et tre. Drømmer skrevet ned om morgenen, sammentreff som føles perfekt timet. Her blir indeksen magisk realisme – halvt fiksjon, halvt fakta.
+--- EN ---
+Everyday magic: a pink star-shaped balloon landing in a tree. Dreams written down in the morning, coincidences that feel perfectly timed. Here the index becomes magical realism – half fiction, half fact.
+
+## 8.1 | Drømmer | Dreams
+nøkkelord: drømmerapport*, dream*, drøm*
+
+## 8.2 | Magisk realisme | Magical Realism
+nøkkelord: magic*, magi, magisk*, enchant*, phantasmagoria, chimera, angel, engel*, spirit*, tarot, crystal*, krystall*, synchron*, syncron*, synchromysticism, amulett*, lotus, fabulation, utopia
+
+## 8.3 | Lykke | Luck
+nøkkelord: luck*, lykke*, flaks, kløver*, clover*, gratitude, takknemlig*, blessed

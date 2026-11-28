@@ -1,0 +1,11 @@
+tittel: Mise en abyme
+title: Mise en abyme
+norsk: Mise en abyme
+ordklasse: uttrykk
+class: phrase
+type: ord
+
+Et bilde i bildet i bildet: når et verk inneholder en mindre kopi av seg selv, som to speil mot hverandre.
+
+--- EN ---
+A picture within a picture within a picture: when a work contains a smaller copy of itself, like two facing mirrors.

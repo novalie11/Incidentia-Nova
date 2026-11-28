@@ -1,0 +1,27 @@
+import { t, tx } from '../i18n.js';
+import DraftingGrid from './DraftingGrid.jsx';
+
+/** Interface 4 — shared scrollable layout for the four sub-pages. */
+export default function SubPage({ content, lang, wide = false, children }) {
+  return (
+    <div className="subpage">
+      <div className="subpage__grid" aria-hidden="true">
+        <DraftingGrid variant="page" />
+      </div>
+      <div className={`subpage__inner ${wide ? 'subpage__inner--wide' : ''}`}>
+        <a className="btn back-btn" href="#/spiral">
+          {t('backToSpiral', lang)}
+        </a>
+        <header className="subpage__head">
+          <p className="kicker mono">{tx(content.kicker, lang)}</p>
+          <h1>{tx(content.title, lang)}</h1>
+          {content.subtitle && <p className="subpage__subtitle">{tx(content.subtitle, lang)}</p>}
+        </header>
+        {children}
+        <a className="btn back-btn back-btn--end" href="#/spiral">
+          {t('backToSpiral', lang)}
+        </a>
+      </div>
+    </div>
+  );
+}

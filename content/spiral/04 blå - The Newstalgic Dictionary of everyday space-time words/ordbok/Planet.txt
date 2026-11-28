@@ -1,0 +1,12 @@
+tittel: Planet
+title: Planet
+norsk: Planet
+ordklasse: substantiv
+class: noun
+kapittel: 4.2
+type: ord
+
+Fra gresk planētēs, «vandrer»: himmellegemene som beveget seg i forhold til fiksstjernene. En planet er en vandrer – akkurat som en flâneuse.
+
+--- EN ---
+From the Greek planētēs, 'wanderer': the celestial bodies that moved against the fixed stars. A planet is a wanderer – just like a flâneuse.

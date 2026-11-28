@@ -1,0 +1,12 @@
+tittel: Ecosophy
+title: Ecosophy
+norsk: Økosofi
+ordklasse: substantiv
+class: noun
+kapittel: 5.3
+type: ord
+
+Arne Næss' begrep for en personlig filosofi om økologisk harmoni. Félix Guattari utvidet det til tre økologier: miljøet, det sosiale og det mentale.
+
+--- EN ---
+Arne Næss's term for a personal philosophy of ecological harmony. Félix Guattari expanded it into three ecologies: the environment, the social and the mind.

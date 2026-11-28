@@ -1,0 +1,12 @@
+tittel: Designer positivism
+title: Designer positivism
+norsk: Designerpositivisme
+ordklasse: substantiv
+class: noun
+kapittel: 7.3
+type: ord
+
+Troen på at design alltid løser problemer og gjør verden bedre. Et begrep å stille spørsmål ved: hva skjer med det designede når tiden tar over?
+
+--- EN ---
+The belief that design always solves problems and makes the world better. A notion to question: what happens to the designed when time takes over?

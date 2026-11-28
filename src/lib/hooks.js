@@ -1,0 +1,181 @@
+import { useCallback, useEffect, useState } from 'react';
+
+/* ───────── Safe localStorage helpers (private mode / blocked storage won't crash) ───────── */
+export function readStore(key, fallback) {
+  try {
+    const raw = window.localStorage.getItem(key);
+    return raw == null ? fallback : JSON.parse(raw);
+  } catch {
+    return fallback;
+  }
+}
+
+export function writeStore(key, value) {
+  try {
+    window.localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    /* storage unavailable — keep working in memory */
+  }
+}
+
+/* ───────── Viewport size ───────── */
+const readViewport = () => ({ w: window.innerWidth, h: window.innerHeight });
+
+export function useViewport() {
+  const [vp, setVp] = useState(readViewport);
+  useEffect(() => {
+    const onResize = () => setVp(readViewport());
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
+  return vp;
+}
+
+/* ───────── Hash routing:  #/  #/spiral  #/spiral/<id>  #/information … ───────── */
+export const PAGES = ['information', 'dictionary', 'memorabilia', 'blog', 'stars'];
+
+export function parseHash(hash) {
+  const [view, id] = hash.replace(/^#\/?/, '').split('/');
+  if (view === 'spiral') return { view: 'spiral', assetId: id ? decodeURIComponent(id) : null };
+  if (view === 'stars') return { view: 'stars', assetId: id ? decodeURIComponent(id) : null };
+  if (PAGES.includes(view)) return { view };
+  return { view: 'landing' };
+}
+
+export const navigate = (path) => {
+  window.location.hash = path;
+};
+
+export function useHashRoute() {
+  const [route, setRoute] = useState(() => parseHash(window.location.hash));
+  useEffect(() => {
+    const onHash = () => setRoute(parseHash(window.location.hash));
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
+  return route;
+}
+
+/* ───────── Language (persisted) ───────── */
+const LANG_KEY = 'nova-cosmografia:lang';
+
+export function useLang() {
+  const [lang, setLangState] = useState(() => (readStore(LANG_KEY, 'no') === 'en' ? 'en' : 'no'));
+  useEffect(() => {
+    document.documentElement.lang = lang === 'no' ? 'nb' : 'en';
+  }, [lang]);
+  const setLang = useCallback((next) => {
+    setLangState(next);
+    writeStore(LANG_KEY, next);
+  }, []);
+  return [lang, setLang];
+}
+
+/* ───────── Comments per asset (persisted in localStorage) ───────── */
+const COMMENTS_KEY = 'nova-cosmografia:comments:v1';
+
+export function useComments(itemId) {
+  const [all, setAll] = useState(() => readStore(COMMENTS_KEY, {}));
+
+  const update = useCallback((fn) => {
+    setAll((prev) => {
+      const next = fn(prev);
+      writeStore(COMMENTS_KEY, next);
+      return next;
+    });
+  }, []);
+
+  const add = useCallback(
+    ({ name, text }) =>
+      update((prev) => ({
+        ...prev,
+        [itemId]: [
+          ...(prev[itemId] || []),
+          { id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, name, text, date: new Date().toISOString() },
+        ],
+      })),
+    [itemId, update]
+  );
+
+  const remove = useCallback(
+    (commentId) =>
+      update((prev) => ({ ...prev, [itemId]: (prev[itemId] || []).filter((c) => c.id !== commentId) })),
+    [itemId, update]
+  );
+
+  return { list: all[itemId] || [], add, remove };
+}
+
+/* ───────── The visitor's own order along the spiral (persisted) ───────── */
+const ORDER_KEY = 'nova-cosmografia:order:v2';
+
+/** Keep stored ids that still exist, then append any new items in their original order. */
+function normaliseOrder(stored, ids) {
+  const known = new Set(ids);
+  const kept = Array.isArray(stored) ? [...new Set(stored)].filter((id) => known.has(id)) : [];
+  const keptSet = new Set(kept);
+  return [...kept, ...ids.filter((id) => !keptSet.has(id))];
+}
+
+export function useOrder(items) {
+  const ids = items.map((i) => i.id);
+  const [order, setOrder] = useState(() => normaliseOrder(readStore(ORDER_KEY, null), ids));
+
+  /** Move the item at index `from` so it ends up at index `to`. */
+  const move = useCallback((from, to) => {
+    setOrder((prev) => {
+      if (from === to) return prev;
+      const next = [...prev];
+      const [id] = next.splice(from, 1);
+      next.splice(to, 0, id);
+      writeStore(ORDER_KEY, next);
+      return next;
+    });
+  }, []);
+
+  const reset = useCallback(() => {
+    setOrder(ids);
+    writeStore(ORDER_KEY, null);
+  }, [ids.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const byId = Object.fromEntries(items.map((i) => [i.id, i]));
+  const ordered = order.map((id) => byId[id]);
+  const isCustom = order.some((id, i) => id !== ids[i]);
+  return { ordered, move, reset, isCustom };
+}
+
+/* ───────── Stars: each visitor's favourite blocks (persisted in their own browser) ───────── */
+const STARS_KEY = 'nova-cosmografia:stars:v1';
+const STARS_EVENT = 'nova-cosmografia:stars';
+
+export function useStars() {
+  const [ids, setIds] = useState(() => readStore(STARS_KEY, []));
+  useEffect(() => {
+    const sync = () => setIds(readStore(STARS_KEY, []));
+    window.addEventListener(STARS_EVENT, sync);
+    window.addEventListener('storage', sync);
+    return () => {
+      window.removeEventListener(STARS_EVENT, sync);
+      window.removeEventListener('storage', sync);
+    };
+  }, []);
+  const save = (next) => {
+    writeStore(STARS_KEY, next);
+    setIds(next);
+    window.dispatchEvent(new Event(STARS_EVENT));
+  };
+  const toggle = useCallback((id) => {
+    const cur = readStore(STARS_KEY, []);
+    save(cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]);
+  }, []);
+  const clear = useCallback(() => save([]), []);
+  /** Move the star at index `from` so it ends up at index `to` (the order of the star spiral). */
+  const move = useCallback((from, to) => {
+    const cur = [...readStore(STARS_KEY, [])];
+    if (from === to || from < 0 || from >= cur.length) return;
+    const [id] = cur.splice(from, 1);
+    cur.splice(to, 0, id);
+    save(cur);
+  }, []);
+  return { ids, has: (id) => ids.includes(id), toggle, clear, move };
+}

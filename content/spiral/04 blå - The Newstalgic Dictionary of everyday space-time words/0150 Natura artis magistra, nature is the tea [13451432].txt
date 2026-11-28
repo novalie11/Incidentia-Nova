@@ -1,0 +1,11 @@
+tittel: Natura artis magistra
+title: Natura artis magistra
+norsk: Naturen er kunstens læremester
+ordklasse: uttrykk
+class: phrase
+type: ord
+
+Latin: «Naturen er kunstens læremester.»
+
+--- EN ---
+Latin: "Nature is the teacher of the arts."

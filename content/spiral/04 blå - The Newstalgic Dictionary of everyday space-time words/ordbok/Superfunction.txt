@@ -1,0 +1,12 @@
+tittel: Superfunction
+title: Superfunction
+norsk: Superfunksjon
+ordklasse: substantiv
+class: noun
+kapittel: 2.4
+type: ord
+
+En funksjon utover den tiltenkte: når et designet objekt får en ny rolle gjennom bruk, slitasje og tid. En lyktestolpe blir oppslagstavle, et kumlokk blir ornament.
+
+--- EN ---
+A function beyond the intended one: when a designed object takes on a new role through use, wear and time. A lamppost becomes a noticeboard, a manhole cover an ornament.

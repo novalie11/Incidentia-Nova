@@ -1,0 +1,12 @@
+tittel: Extraordinary
+title: Extraordinary
+norsk: Ekstraordinær
+ordklasse: adjektiv
+class: adjective
+type: ord
+samme_som: Extraordinary
+
+Bokstavelig: utenfor det ordinære. I denne indeksen: det ekstra som skjuler seg i det ordinære – det man bare ser når man stopper opp.
+
+--- EN ---
+Literally: outside the ordinary. In this index: the extra hidden inside the ordinary – visible only when you stop and look.
