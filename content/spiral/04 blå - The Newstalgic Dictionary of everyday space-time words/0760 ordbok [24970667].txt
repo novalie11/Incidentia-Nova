@@ -1,2 +1,0 @@
-koordinater: 59.907761, 10.785092
-sted: Oslo
