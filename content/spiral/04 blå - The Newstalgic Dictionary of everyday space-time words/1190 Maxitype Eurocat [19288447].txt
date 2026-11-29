@@ -1,5 +1,0 @@
-tittel: Maxitype | Eurocat
-title: Maxitype | Eurocat
-lenke: https://maxitype.com/typeface/eurocat/
-
-Kilde: maxitype.com/typeface/eurocat

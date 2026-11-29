@@ -1,5 +1,0 @@
-tittel: Online Etymology Dictionary
-title: Online Etymology Dictionary
-lenke: https://www.etymonline.com/
-
-Kilde: etymonline.com
