@@ -1,0 +1,12 @@
+tittel: Materiality
+title: Materiality
+norsk: Materialitet
+ordklasse: substantiv
+class: noun
+kapittel: 5.3
+type: ord
+
+Det stofflige ved noe: vekt, tekstur, slitasje og hvordan det eldes. I design: hvordan materialet bærer mening sammen med formen.
+
+--- EN ---
+The physical quality of something: weight, texture, wear and how it ages. In design: how material carries meaning together with form.

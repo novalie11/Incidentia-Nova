@@ -1,0 +1,12 @@
+tittel: Senit
+title: Senit
+norsk: Senit
+ordklasse: substantiv
+class: noun
+kapittel: 4.2
+type: ord
+
+Punktet på himmelen rett over hodet ditt. Også det høyeste punktet: toppen av en bane, et liv eller en karriere.
+
+--- EN ---
+Zenith: the point in the sky directly above your head. Also the highest point: the peak of an arc, a life or a career.

@@ -1,0 +1,11 @@
+tittel: Noumenon and phenomenon
+title: Noumenon and phenomenon
+norsk: Noumenon og fenomen
+ordklasse: substantiv
+class: noun
+ordbok: Noumenon and phenomenon
+
+Hos Kant er fenomenet tingen slik den viser seg for oss, mens noumenet er tingen i seg selv, som vi aldri kan erfare direkte.
+
+--- EN ---
+For Kant the phenomenon is the thing as it appears to us, while the noumenon is the thing in itself, which we can never experience directly.

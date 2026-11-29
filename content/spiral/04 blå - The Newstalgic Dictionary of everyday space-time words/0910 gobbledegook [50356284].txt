@@ -1,0 +1,11 @@
+tittel: Gobbledegook
+title: Gobbledegook
+norsk: Kaudervelsk
+ordklasse: substantiv
+class: noun
+type: ord
+
+Uforståelig, oppblåst språk – sjargong som sier lite med mange ord.
+
+--- EN ---
+Incomprehensible, inflated language – jargon that says little with many words.

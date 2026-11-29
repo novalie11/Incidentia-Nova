@@ -1,0 +1,5 @@
+tittel: Ecosophy
+title: Ecosophy
+lenke: https://en.wikipedia.org/wiki/Ecosophy
+
+Kilde: en.wikipedia.org/wiki/Ecosophy

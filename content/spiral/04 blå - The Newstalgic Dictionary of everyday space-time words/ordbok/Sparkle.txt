@@ -1,0 +1,12 @@
+tittel: Sparkle
+title: Sparkle
+norsk: Funkling
+ordklasse: substantiv
+class: noun
+kapittel: 6.1
+type: ord
+
+Korte, skarpe glimt av lys. Kontrasten og glansen som trekker blikket dit det skal lande.
+
+--- EN ---
+Brief, sharp flashes of light. The contrast and shine that pull the eye to where it should land.

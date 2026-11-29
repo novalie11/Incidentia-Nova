@@ -1,0 +1,11 @@
+tittel: Metonym
+title: Metonym
+norsk: Metonymi
+ordklasse: substantiv
+class: noun
+type: ord
+
+Et ord som brukes om noe det henger sammen med, ikke ligner: «kronen» om kongemakten.
+
+--- EN ---
+A word used for something it is connected to rather than resembles: "the crown" for royal power.

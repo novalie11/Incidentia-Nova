@@ -1,0 +1,11 @@
+tittel: Quintessential
+title: Quintessential
+norsk: Kvintessensiell
+ordklasse: adjektiv
+class: adjective
+type: ord
+
+Det mest typiske, selve essensen. Fra quinta essentia, «det femte elementet» – eteren, stoffet stjernene ble tenkt å være laget av.
+
+--- EN ---
+The most typical, the very essence. From quinta essentia, "the fifth element" – the aether, the substance the stars were thought to be made of.

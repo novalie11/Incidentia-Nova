@@ -1,0 +1,12 @@
+tittel: Rubbernecking
+title: Rubbernecking
+norsk: Rubbernecking
+ordklasse: substantiv
+class: noun
+ordbok: Rubbernecking
+lenke: https://en.wikipedia.org/wiki/Rubbernecking
+
+Å strekke hals for å glo – å sakke ned for å se på en ulykke. Nysgjerrigheten som trekker blikket mot det ødelagte.
+
+--- EN ---
+Craning the neck to stare – slowing down to look at an accident. The curiosity that pulls the eye toward the broken.

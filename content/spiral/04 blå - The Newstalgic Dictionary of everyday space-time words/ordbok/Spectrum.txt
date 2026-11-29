@@ -1,0 +1,12 @@
+tittel: Spectrum
+title: Spectrum
+norsk: Spekter
+ordklasse: substantiv
+class: noun
+kapittel: 6.2
+type: ord
+
+Lyset delt opp i alle sine farger, som i et prisme eller en regnbue. Også et spenn mellom to ytterpunkter.
+
+--- EN ---
+Light divided into all its colours, as in a prism or a rainbow. Also a range between two extremes.

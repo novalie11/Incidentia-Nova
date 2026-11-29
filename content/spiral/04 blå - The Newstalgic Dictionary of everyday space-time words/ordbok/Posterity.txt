@@ -1,0 +1,12 @@
+tittel: Posterity
+title: Posterity
+norsk: Ettertiden
+ordklasse: substantiv
+class: noun
+kapittel: 3.4
+type: ord
+
+Alle som kommer etter oss. Indeksen er et brev til ettertiden.
+
+--- EN ---
+All who come after us. The index is a letter to posterity.
