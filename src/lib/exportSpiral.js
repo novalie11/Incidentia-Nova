@@ -1,0 +1,190 @@
+/**
+ * Saves «Mitt stjernesystem» as a picture of the spiral itself – like a screenshot,
+ * but without the menu, the side panel or the buttons.
+ *   withBackground = true  → the white drafting sheet behind (JPG)
+ *   withBackground = false → only the spiral and the elements, on a see-through background (PNG)
+ */
+import { STAR_SRC } from '../components/StarIcon.jsx';
+
+const PAD = 40; // room around the spiral, in screen pixels
+
+const loadImg = (src) =>
+  new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => resolve(img);
+    img.onerror = reject;
+    img.src = src;
+  });
+
+function svgToImage(svg) {
+  const clone = svg.cloneNode(true);
+  clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+  const r = svg.getBoundingClientRect();
+  clone.setAttribute('width', r.width);
+  clone.setAttribute('height', r.height);
+  const blob = new Blob([new XMLSerializer().serializeToString(clone)], { type: 'image/svg+xml' });
+  const url = URL.createObjectURL(blob);
+  return loadImg(url).finally(() => setTimeout(() => URL.revokeObjectURL(url), 2000));
+}
+
+function wrapLines(ctx, text, maxWidth) {
+  const out = [];
+  String(text || '').split(/\n/).forEach((para) => {
+    let line = '';
+    para.split(/\s+/).forEach((w) => {
+      const test = line ? `${line} ${w}` : w;
+      if (line && ctx.measureText(test).width > maxWidth) { out.push(line); line = w; } else line = test;
+    });
+    out.push(line);
+  });
+  return out;
+}
+
+/** Draws a text card (quote, word, chapter card) roughly as the page shows it. */
+function drawTextBox(ctx, el, ox, oy) {
+  const r = el.getBoundingClientRect();
+  if (r.width < 2 || r.height < 2) return;
+  const cs = getComputedStyle(el);
+  const x = r.left - ox;
+  const y = r.top - oy;
+  if (cs.backgroundColor && cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && cs.backgroundColor !== 'transparent') {
+    ctx.fillStyle = cs.backgroundColor;
+    ctx.fillRect(x, y, r.width, r.height);
+  }
+  const bw = parseFloat(cs.borderTopWidth) || 0;
+  if (bw > 0 && cs.borderTopStyle !== 'none') {
+    ctx.strokeStyle = cs.borderTopColor;
+    ctx.lineWidth = bw;
+    ctx.strokeRect(x + bw / 2, y + bw / 2, r.width - bw, r.height - bw);
+  }
+  // each span inside is drawn with its own font and colour
+  const parts = el.querySelectorAll('span');
+  const nodes = parts.length ? [...parts] : [el];
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(x, y, r.width, r.height);
+  ctx.clip();
+  nodes.forEach((n) => {
+    const nr = n.getBoundingClientRect();
+    const s = getComputedStyle(n);
+    if (s.display === 'none' || s.visibility === 'hidden' || !n.textContent.trim()) return;
+    ctx.font = `${s.fontStyle} ${s.fontWeight} ${s.fontSize} ${s.fontFamily}`;
+    try { ctx.fontVariantCaps = s.fontVariantCaps === 'small-caps' ? 'small-caps' : 'normal'; } catch { /* older browsers */ }
+    ctx.fillStyle = s.color;
+    ctx.textBaseline = 'top';
+    const fs = parseFloat(s.fontSize) || 12;
+    const lh = parseFloat(s.lineHeight) || fs * 1.25;
+    const pl = parseFloat(s.paddingLeft) || 0;
+    const pt = parseFloat(s.paddingTop) || 0;
+    const width = Math.max(10, nr.width - pl - (parseFloat(s.paddingRight) || 0));
+    const align = s.textAlign === 'center' ? 'center' : s.textAlign === 'right' ? 'right' : 'left';
+    ctx.textAlign = align;
+    const tx0 = nr.left - ox + pl + (align === 'center' ? width / 2 : align === 'right' ? width : 0);
+    let ty = nr.top - oy + pt + Math.max(0, (lh - fs) / 2);
+    let text = n.textContent;
+    if (s.textTransform === 'uppercase') text = text.toUpperCase();
+    wrapLines(ctx, text, width).forEach((line) => {
+      ctx.fillText(line, tx0, ty);
+      ty += lh;
+    });
+  });
+  ctx.restore();
+}
+
+export async function exportSpiral(stage, options = {}) {
+  if (!stage) throw new Error('no spiral');
+  // no hover-enlarged element in the picture
+  stage.classList.add('is-exporting');
+  await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  try {
+    return await draw(stage, options);
+  } finally {
+    stage.classList.remove('is-exporting');
+  }
+}
+
+async function draw(stage, { withBackground = true, type = 'image/jpeg' } = {}) {
+  const sr = stage.getBoundingClientRect();
+  const items = [...stage.querySelectorAll('.spiral-item')].filter((el) => parseFloat(getComputedStyle(el).opacity) > 0.02);
+  const guides = stage.querySelector('svg.spiral-guides');
+
+  // The part of the screen that holds the spiral and its elements
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  const grow = (r) => { x0 = Math.min(x0, r.left); y0 = Math.min(y0, r.top); x1 = Math.max(x1, r.right); y1 = Math.max(y1, r.bottom); };
+  items.forEach((el) => grow(el.getBoundingClientRect()));
+  if (guides) {
+    const path = guides.querySelector('path');
+    if (path) {
+      const b = path.getBBox();
+      const g = guides.getBoundingClientRect();
+      grow({ left: g.left + b.x, top: g.top + b.y, right: g.left + b.x + b.width, bottom: g.top + b.y + b.height });
+    }
+  }
+  if (!Number.isFinite(x0)) throw new Error('empty');
+  x0 = Math.max(sr.left, x0 - PAD);
+  y0 = Math.max(sr.top, y0 - PAD);
+  x1 = Math.min(sr.right, x1 + PAD);
+  y1 = Math.min(sr.bottom, y1 + PAD);
+  const w = Math.round(x1 - x0);
+  const h = Math.round(y1 - y0);
+
+  const scale = Math.min(3, Math.max(2, window.devicePixelRatio || 1));
+  const cv = document.createElement('canvas');
+  cv.width = Math.round(w * scale);
+  cv.height = Math.round(h * scale);
+  const ctx = cv.getContext('2d');
+  ctx.scale(scale, scale);
+  ctx.imageSmoothingQuality = 'high';
+
+  // Background: the white drafting sheet
+  if (withBackground) {
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, w, h);
+    const grid = stage.querySelector('svg.drafting-grid');
+    if (grid) {
+      const g = grid.getBoundingClientRect();
+      const img = await svgToImage(grid).catch(() => null);
+      if (img) ctx.drawImage(img, g.left - x0, g.top - y0, g.width, g.height);
+    }
+  }
+  // The spiral line itself
+  if (guides) {
+    const g = guides.getBoundingClientRect();
+    const img = await svgToImage(guides).catch(() => null);
+    if (img) ctx.drawImage(img, g.left - x0, g.top - y0, g.width, g.height);
+  }
+
+  // The elements, smallest first so the large ones lie on top, as on the page
+  const star = await loadImg(STAR_SRC).catch(() => null);
+  items
+    .map((el) => ({ el, z: parseInt(el.style.zIndex, 10) || 0 })) // the item's own place, not the hover lift
+    .sort((a, b) => a.z - b.z)
+    .forEach(({ el }) => {
+      ctx.save();
+      ctx.globalAlpha = parseFloat(getComputedStyle(el).opacity) || 1;
+      const media = el.querySelector('img.asset-media, video.asset-media, .asset img:not(.star-icon), .asset video');
+      if (media) {
+        const r = media.getBoundingClientRect();
+        if (r.width > 0) ctx.drawImage(media, r.left - x0, r.top - y0, r.width, r.height);
+      } else {
+        const box = el.querySelector('.asset-text') || el.querySelector('.asset');
+        if (box) drawTextBox(ctx, box, x0, y0);
+      }
+      const badge = el.querySelector('.asset__star img');
+      if (badge && star) {
+        const r = badge.getBoundingClientRect();
+        ctx.globalAlpha = 1;
+        ctx.drawImage(star, r.left - x0, r.top - y0, r.width, r.height);
+      }
+      ctx.restore();
+    });
+
+  // throws a SecurityError when the browser treats the images as foreign (e.g. the page opened as a local file)
+  return new Promise((resolve, reject) => {
+    try {
+      cv.toBlob((b) => (b ? resolve(b) : reject(new Error('blob'))), type, 0.92);
+    } catch (e) {
+      reject(e);
+    }
+  });
+}

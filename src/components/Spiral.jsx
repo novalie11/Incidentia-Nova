@@ -440,6 +440,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   return (
     <div
       className={`spiral-stage ${active ? '' : 'is-hidden'} ${settling ? 'is-settling' : ''}`}
+      data-own-spiral={repeat ? undefined : 'true'}
       ref={stageRef}
       onPointerDown={onStagePointerDown}
       onClick={(e) => {

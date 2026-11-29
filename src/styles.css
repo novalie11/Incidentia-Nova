@@ -1695,3 +1695,5 @@ body {
 .post { position: relative; }
 .post .star-toggle img.star-icon { width: 22px !important; height: 22px !important; max-width: none; border: 0 !important; margin: 0 !important; padding: 0 !important; box-shadow: none !important; background: none !important; display: block; }
 .post .star-toggle { width: 22px; height: 22px; }
+.spiral-stage.is-exporting .spiral-item, .spiral-stage.is-exporting .spiral-item * { transition: none !important; }
+.spiral-stage.is-exporting .asset, .spiral-stage.is-exporting .asset * { transform: none !important; }
