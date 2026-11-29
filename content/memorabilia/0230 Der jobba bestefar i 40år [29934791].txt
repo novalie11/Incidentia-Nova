@@ -1,5 +1,6 @@
-tittel: Der jobba bestefar i 40år
-title: Der jobba bestefar i 40år
+koordinater: 59.96603279226447, 10.773029774500731
+tittel: Kåre Lie
+title: Kåre Lie
 
 Der jobba bestefar i 40år. 
 Kjørte nedover her. 
@@ -9,6 +10,8 @@ Stempler, sjekka sånne stempler
 
 Kompresjon til motoren 
 
-Otto Karu 
+Otto Karud
 
-her jobbs bestefar i 30/40år i andre etasje der»
+
+Og en annen gang:
+"Her jobba Bestefar i 30/40år i andre etasje der»
