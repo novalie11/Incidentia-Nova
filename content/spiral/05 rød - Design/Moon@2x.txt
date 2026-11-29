@@ -1,0 +1,8 @@
+tittel: Måne
+title: Moon
+kapittel: 4.2
+
+En svart halvmåne.
+
+--- EN ---
+A black crescent moon.

@@ -5,6 +5,7 @@ ordklasse: adjektiv
 class: adjective
 type: ord
 samme_som: Extraordinary
+kapittel: 2.4
 
 Bokstavelig: utenfor det ordinære. I denne indeksen: det ekstra som skjuler seg i det ordinære – det man bare ser når man stopper opp.
 

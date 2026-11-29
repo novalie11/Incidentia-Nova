@@ -1,1 +1,7 @@
+tittel: Å snu hver stein
+title: Leaving no stone unturned
+
 Å snu hver stien
+
+--- EN ---
+Leaving no stone unturned.

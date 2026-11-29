@@ -1,4 +1,9 @@
-tittel: ARC22015FU1 (WIT Press)
-title: ARC22015FU1 (WIT Press)
+tittel: Monotoni i moderne arkitektur
+title: Monotony in contemporary architecture
+lenke: https://witpress.com/Secure/elibrary/papers/ARC22/ARC22015FU1.pdf
+kapittel: 5.3
 
-Forside/første side av PDF. Kilde: witpress.com/Secure/elibrary/papers/ARC22/ARC22015FU1.pdf
+Fagartikkel (WIT Press) om hvordan fraværet av små detaljer gjør fasader monotone.
+
+--- EN ---
+Academic paper (WIT Press) on how the absence of small details makes facades monotonous.

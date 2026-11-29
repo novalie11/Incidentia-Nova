@@ -1,0 +1,8 @@
+tittel: Ikon: stjernekrans
+title: Icon: ring of stars
+kapittel: 4.2
+
+Stjerner på stilker som stråler ut fra et midtpunkt.
+
+--- EN ---
+Stars on stems radiating from a centre.

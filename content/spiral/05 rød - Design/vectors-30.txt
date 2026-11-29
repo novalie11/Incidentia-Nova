@@ -1,0 +1,8 @@
+tittel: Ikon: lav
+title: Icon: lichen
+kapittel: 5.3
+
+Et skjold av lav og hull.
+
+--- EN ---
+A shield of lichen and holes.

@@ -1,2 +1,9 @@
 koordinater: 59.925597, 10.753772
 sted: Oslo
+tittel: Tegning av et tre
+title: Drawing of a tree
+
+En kulepennstegning av et tre, måner og kloder på et ark med notater.
+
+--- EN ---
+A ballpoint drawing of a tree, moons and globes on a sheet of notes.

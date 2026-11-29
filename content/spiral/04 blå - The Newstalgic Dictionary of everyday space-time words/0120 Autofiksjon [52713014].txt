@@ -4,6 +4,7 @@ norsk: Autofiksjon
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.1
 
 Litteratur der forfatteren skriver om sitt eget liv, men lar det gli over i fiksjon – halvt selvbiografi, halvt dikt.
 

@@ -27,6 +27,13 @@ const spiralMedia = import.meta.glob('/content/spiral/**/*.{jpg,jpeg,png,gif,web
   query: '?url',
   import: 'default',
 });
+// Small previews (800px WebP) made by Claude's optimise step: content/_thumbs/<same path>.webp
+// The spiral, the blog and Memorabilia show these; the inspector shows the full file.
+const thumbFiles = import.meta.glob('/content/_thumbs/**/*.webp', { eager: true, query: '?url', import: 'default' });
+const thumbMap = Object.fromEntries(Object.entries(thumbFiles).map(([k, v]) => [k.normalize('NFC'), v]));
+const thumbFor = (path) =>
+  path && !/\.gif$/i.test(path) ? thumbMap[path.normalize('NFC').replace(/^\/content\//, '/content/_thumbs/').replace(/\.[^./]+$/, '.webp')] : undefined;
+
 const spiralText = import.meta.glob('/content/spiral/**/*.{txt,TXT,md}', { eager: true, query: '?raw', import: 'default' });
 // the cursor («DU ER HER…») and the star («decayed star…») are not landing images – they are made into src/assets/
 const landingMedia = import.meta.glob(['/content/landing/*.{jpg,jpeg,png,gif,webp,avif,svg,JPG,JPEG,PNG,GIF,WEBP}', '!**/DU ER HER*', '!**/decayed*'], {
@@ -102,8 +109,10 @@ const KEY_ALIASES = {
   navn: 'label_no', name: 'label_en', label_no: 'label_no', label_en: 'label_en',
   farge: 'color', color: 'color', colour: 'color',
   kapittel: 'chapter', chapter: 'chapter',
+  rekkefølge: 'order', rekkefolge: 'order', order: 'order', nr: 'order',
   norsk: 'word_no', ordklasse: 'pos_no', class: 'pos_en', uttale: 'pron', pron: 'pron',
   koordinater: 'coords', coordinates: 'coords', gps: 'coords', posisjon: 'coords',
+  kilde: 'credit', kreditering: 'credit', credit: 'credit', source: 'credit',
   lenke: 'link', link: 'link', ordbok: 'dict', dictionary: 'dict', samme_som: 'same',
 };
 
@@ -228,6 +237,13 @@ function hash(str) {
 
 /** Shuffle a group so the colour bands meet: stable random order, avoiding long runs of one colour. */
 function mixBands(list) {
+  // items with «rekkefølge: n» come first in that order; the rest are mixed after them
+  const fixed = list.filter((it) => it.order).sort((a, b) => a.order - b.order);
+  const rest = list.filter((it) => !it.order);
+  return [...fixed, ...mixRest(rest)];
+}
+
+function mixRest(list) {
   // every colour is spread evenly through the group, with a little jitter so it feels random rather than striped
   const groups = {};
   [...list].sort((a, b) => hash(`mix:${a.id}`) - hash(`mix:${b.id}`)).forEach((it) => (groups[it.band] = groups[it.band] || []).push(it));
@@ -254,7 +270,7 @@ function readFolderEntries(mediaMap, textMap, root) {
     if (file.split('/').pop().startsWith('_')) return; // _MAL…, _notes… are ignored
     const base = file.replace(/\.[^.]+$/, '');
     if (!f.entries.has(base)) f.entries.set(base, {});
-    f.entries.get(base)[kind] = { file, value };
+    f.entries.get(base)[kind] = { file, value, path };
   };
   Object.entries(mediaMap).forEach(([p, url]) => MEDIA_EXT.test(p) && add(p, 'media', url));
   Object.entries(textMap).forEach(([p, raw]) => add(p, 'text', raw));
@@ -307,6 +323,7 @@ function load() {
         year: meta.year || undefined,
         place: meta.place || undefined,
         scale: SIZES[meta.size?.toLowerCase()] ?? (Number(meta.size) || undefined),
+        order: Number(String(meta.order || '').replace(',', '.')) || undefined, // «rekkefølge: 1» → first in its sub-chapter
         alt: meta.alt ? { no: meta.alt, en: meta.alt } : undefined,
         source: `${folder}/${media?.file || text?.file}`,
       };
@@ -323,6 +340,7 @@ function load() {
         item.description = both(meta.description_no, meta.description_en) || undefined;
       } else {
         item.src = media.value;
+        item.thumb = thumbFor(media.path);
         item.description = both(no, en) || both(meta.description_no, meta.description_en) || undefined;
         if (meta.dict) {
           // an image that is also a term in the dictionary (e.g. a Wikipedia page)
@@ -336,7 +354,8 @@ function load() {
       // the original source (Wikipedia, a website …): `lenke:` in the text file, or a complete «Kilde:» line
       const kilde = `${no}\n${en}`.match(/Kilde:\s*(\S+)/);
       const fromKilde = kilde && !/…/.test(kilde[1]) && !/^(www\.)?(google\.[a-z.]+\/search|youtube\.com\/watch)$/.test(kilde[1]) ? `https://${kilde[1].replace(/^https?:\/\//, '')}` : null;
-      item.link = /^https?:\/\//.test(meta.link || '') ? meta.link : fromKilde || undefined;
+      item.link = /^https?:\/\//.test(meta.link || '') ? meta.link : /^https?:\/\//.test(meta.credit || '') ? meta.credit : fromKilde || undefined;
+      if (meta.credit && !/^https?:\/\//.test(meta.credit)) item.credit = meta.credit;
       if (item.link && item.description) {
         const strip = (t) => t.replace(/\s*Kilde:\s*\S+\s*/g, ' ').trim();
         item.description = both(strip(item.description.no), strip(item.description.en)) || undefined;
@@ -427,6 +446,15 @@ function tx2(v) {
   return v ? `${v.no || ''} ${v.en || ''}` : '';
 }
 
+/** `kilde:` (a name/credit, or a URL) and `lenke:` (a URL) from a text file's header. */
+function sourceOf(meta) {
+  const isUrl = (v) => /^https?:\/\//.test(v || '');
+  return {
+    credit: meta.credit && !isUrl(meta.credit) ? meta.credit : undefined,
+    link: isUrl(meta.link) ? meta.link : isUrl(meta.credit) ? meta.credit : undefined,
+  };
+}
+
 function loadMemorabilia() {
   const folders = readFolderEntries(memoMedia, memoText, /^\/content\/memorabilia\//);
   const out = [];
@@ -440,11 +468,13 @@ function loadMemorabilia() {
         id: slug(base) || base,
         kind: media ? (VIDEO_EXT.test(media.file) ? 'video' : 'image') : 'text',
         src: media?.value,
+        thumb: thumbFor(media?.path),
         title: both(meta.title_no, meta.title_en),
         text: both(no, en),
         year: meta.year,
         place: meta.place,
         coords: parseCoords(meta.coords) || undefined,
+        ...sourceOf(meta),
         fallbackTitle: nice,
       });
     });
@@ -466,10 +496,13 @@ function loadBlog() {
         id: slug(base) || base,
         kind: media ? (VIDEO_EXT.test(media.file) ? 'video' : 'image') : isDream ? 'dream' : 'text',
         src: media?.value,
+        thumb: thumbFor(media?.path),
         title,
         text: both(no, en),
         coords: parseCoords(meta.coords) || undefined,
         place: meta.place,
+        year: meta.year,
+        ...sourceOf(meta),
       });
     });
   });

@@ -4,6 +4,7 @@ norsk: Fallosentrisme
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.3
 
 Ideologien om at det mannlige – fallosen – er det sentrale elementet i hvordan den sosiale verden er ordnet.
 

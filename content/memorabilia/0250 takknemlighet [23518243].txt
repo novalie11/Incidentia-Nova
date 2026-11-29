@@ -1,0 +1,7 @@
+tittel: Perle
+title: Pearl
+
+En hvit perle.
+
+--- EN ---
+A white pearl.

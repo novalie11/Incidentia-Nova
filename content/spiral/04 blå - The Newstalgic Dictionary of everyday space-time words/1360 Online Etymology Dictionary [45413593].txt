@@ -1,5 +1,9 @@
 tittel: Online Etymology Dictionary
 title: Online Etymology Dictionary
 lenke: https://www.etymonline.com/
+kapittel: 7.2
 
-Kilde: etymonline.com
+Online Etymology Dictionary – nettordboken over engelske ords opprinnelse.
+
+--- EN ---
+Online Etymology Dictionary – the online dictionary of English word origins.

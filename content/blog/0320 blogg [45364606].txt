@@ -1,2 +1,9 @@
 koordinater: 59.902878, 10.773886
 sted: Oslo
+tittel: Lysprikker
+title: Specks of light
+
+Små regnbuer av lys som faller på en hvit vegg.
+
+--- EN ---
+Tiny rainbows of light falling on a white wall.

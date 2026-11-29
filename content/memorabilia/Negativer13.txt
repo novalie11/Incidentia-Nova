@@ -1,0 +1,7 @@
+tittel: Negativ: skadet film
+title: Negative: damaged film
+
+Et negativ der filmen har tatt skade, så bildet flyter ut i flekker og striper.
+
+--- EN ---
+A negative where the film has been damaged, so the image dissolves into spots and streaks.

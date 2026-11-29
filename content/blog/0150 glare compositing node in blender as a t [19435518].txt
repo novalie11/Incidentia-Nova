@@ -1,1 +1,4 @@
+tittel: Glød som verktøy
+title: Glare as a tool
+
 glare compositing node in blender as a tool to dismantle power structures

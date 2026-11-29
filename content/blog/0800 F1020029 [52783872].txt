@@ -1,2 +1,7 @@
-tittel: F1020029
-title: F1020029
+tittel: Det sixtinske kapell
+title: The Sistine Chapel
+
+Taket i Det sixtinske kapell, sett nedenfra.
+
+--- EN ---
+The ceiling of the Sistine Chapel, seen from below.

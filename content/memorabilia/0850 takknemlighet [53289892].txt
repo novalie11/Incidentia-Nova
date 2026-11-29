@@ -1,0 +1,7 @@
+tittel: Fakta
+title: Facts
+
+En håndskrevet side med «fakta» om Lille Lulle.
+
+--- EN ---
+A handwritten page of "facts" about Lille Lulle.

@@ -1,0 +1,8 @@
+tittel: Merke
+title: Mark
+kapittel: 1.3
+
+Et svart-hvitt avtrykk som ligner en planet eller et kart.
+
+--- EN ---
+A black-and-white imprint resembling a planet or a map.

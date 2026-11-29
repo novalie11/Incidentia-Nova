@@ -1,0 +1,7 @@
+tittel: Alkymi
+title: Alchemy
+
+En tekstside med tittelen «Alkymi» og et sitat om støv.
+
+--- EN ---
+A page of text titled "Alkymi" (alchemy) and a quote about dust.

@@ -1,0 +1,8 @@
+tittel: Ikon: flekk
+title: Icon: stain
+kapittel: 1.3
+
+En utflytende flekk som svart vektor.
+
+--- EN ---
+A spreading stain as a black vector.

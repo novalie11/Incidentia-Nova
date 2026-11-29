@@ -1,0 +1,8 @@
+tittel: Ikon: nøkkelhull
+title: Icon: keyhole
+kapittel: 8.2
+
+Et nøkkelhull i en svart sirkel.
+
+--- EN ---
+A keyhole in a black circle.

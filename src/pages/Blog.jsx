@@ -1,3 +1,4 @@
+import SourceLine from '../components/SourceLine.jsx';
 import { blog as c } from '../data/siteContent.js';
 import { BANDS } from '../data/archiveItems.js';
 import { blogItems } from '../data/loadContent.js';
@@ -32,13 +33,14 @@ function FolderPosts({ lang }) {
               {p.kind === 'video' ? (
                 <video src={p.src} muted loop autoPlay playsInline />
               ) : (
-                <img src={p.src} alt={p.title ? tx(p.title, lang) : ''} loading="lazy" decoding="async" />
+                <img src={p.thumb || p.src} alt={p.title ? tx(p.title, lang) : ''} loading="lazy" decoding="async" />
               )}
-              {(p.title || p.text || p.coords) && (
+              {(p.title || p.text || p.coords || p.year || p.credit || p.link) && (
                 <figcaption>
                   {p.title && <span className="mono">{tx(p.title, lang)}</span>}
                   {p.text && tx(p.text, lang)}
                   {p.coords && <PlaceLink coords={p.coords} place={p.place} lang={lang} compact />}
+                  <SourceLine year={p.year} credit={p.credit} link={p.link} lang={lang} />
                 </figcaption>
               )}
             </figure>
@@ -50,6 +52,7 @@ function FolderPosts({ lang }) {
               {star(p)}
               {p.title && <span className="mono post__label">{tx(p.title, lang)}</span>}
               <p>{p.text ? tx(p.text, lang) : ''}</p>
+              <SourceLine year={p.year} credit={p.credit} link={p.link} lang={lang} />
             </article>
           );
         }
@@ -57,6 +60,7 @@ function FolderPosts({ lang }) {
           <blockquote key={p.id} className="post post--fragment" style={style}>
             {star(p)}
             {p.text ? tx(p.text, lang) : ''}
+            <SourceLine year={p.year} credit={p.credit} link={p.link} lang={lang} />
           </blockquote>
         );
       })}
@@ -80,7 +84,7 @@ export default function Blog({ lang }) {
           if (p.kind === 'image') {
             return (
               <figure key={i} className="post post--image" style={style}>
-                <img src={p.src} alt={tx(p.caption, lang)} loading="lazy" />
+                <img src={p.thumb || p.src} alt={tx(p.caption, lang)} loading="lazy" />
                 <figcaption>
                   <span className="mono">{fmt(p.date, lang)}</span>
                   {tx(p.caption, lang)}

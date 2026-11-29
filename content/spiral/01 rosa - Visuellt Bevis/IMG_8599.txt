@@ -1,0 +1,10 @@
+tittel: Forvitret skilt (I)
+title: Weathered sign (I)
+år: 2026
+koordinater: 59.90114, 10.78634
+kapittel: 5.3
+
+Lav og forvitring tegner et kart i det røde og hvite på et skilt.
+
+--- EN ---
+Lichen and weathering draw a map in the red and white of a sign.

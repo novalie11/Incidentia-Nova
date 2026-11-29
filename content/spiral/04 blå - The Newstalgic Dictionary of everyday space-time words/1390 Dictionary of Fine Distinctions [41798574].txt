@@ -1,4 +1,8 @@
 tittel: Dictionary of Fine Distinctions
 title: Dictionary of Fine Distinctions
+kapittel: 7.2
 
-Forside/første side av PDF.
+Eli Burnstein, «Dictionary of Fine Distinctions: Nuances, Niceties, and Subtle Shades of Meaning».
+
+--- EN ---
+Eli Burnstein, "Dictionary of Fine Distinctions: Nuances, Niceties, and Subtle Shades of Meaning".

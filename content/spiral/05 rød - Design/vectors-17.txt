@@ -1,0 +1,8 @@
+tittel: Ikon: stjernerad
+title: Icon: row of stars
+kapittel: 4.2
+
+Raden med stjerner fra fergen, halvveis slitt bort.
+
+--- EN ---
+The row of stars from the ferry, half worn away.

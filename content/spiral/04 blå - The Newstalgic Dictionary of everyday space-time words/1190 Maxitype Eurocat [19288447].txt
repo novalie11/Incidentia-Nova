@@ -1,5 +1,9 @@
 tittel: Maxitype | Eurocat
 title: Maxitype | Eurocat
 lenke: https://maxitype.com/typeface/eurocat/
+kapittel: 7.1
 
-Kilde: maxitype.com/typeface/eurocat
+Skrifttypen Eurocat fra Maxitype – bokstaver bygget av prikker.
+
+--- EN ---
+The typeface Eurocat from Maxitype – letters built from dots.

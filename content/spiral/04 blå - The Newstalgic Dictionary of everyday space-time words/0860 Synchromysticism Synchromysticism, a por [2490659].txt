@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 type: ord
 samme_som: Synchromysticism
+kapittel: 8.2
 
 Å lese meningsfulle sammentreff – synkronisiteter – som tegn, og koble symboler på tvers av film, myter, tall og hverdagsliv. Jungs synkronisitet gjort til en måte å lese verden på.
 

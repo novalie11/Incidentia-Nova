@@ -1,1 +1,7 @@
+tittel: Plutselig ti kroner
+title: Suddenly ten kroner
+
 Plutselig 10kroner i venstre lomme
+
+--- EN ---
+Suddenly ten kroner in my left pocket.

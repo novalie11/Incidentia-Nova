@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 type: ord
 lenke: https://www.e-flux.com/journal/163/6776883/the-angel-of-history-goes-to-the-front
+kapittel: 3.3
 
 Begrep fra e-flux-essayet «The Angel of History Goes to the Front», som tar Walter Benjamins historiens engel inn i vår egen tid.
 

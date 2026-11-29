@@ -1,4 +1,7 @@
-tittel: fun
-title: fun
+tittel: Moro
+title: Fun
 
+Et innlegg: «You cannot compete with someone who is having fun».
 
+--- EN ---
+A post: "You cannot compete with someone who is having fun".

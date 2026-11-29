@@ -1,0 +1,8 @@
+tittel: Benken med tagger
+title: The bench with tags
+kapittel: 2.4
+
+En gammel parkbenk dekket av tagger og klistremerker, sett ovenfra.
+
+--- EN ---
+An old park bench covered in tags and stickers, seen from above.

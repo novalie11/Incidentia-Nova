@@ -4,6 +4,7 @@ norsk: Forgjengelighet
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 3.4
 
 Det å bare vare en kort stund.
 

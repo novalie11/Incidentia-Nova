@@ -1,3 +1,7 @@
+tittel: Grenseobjekt
+title: Boundary object
+kapittel: 7.3
+
 As a boundary object, something that cross over. What happens? 
 Existing in multiple fields.
 Lands that are conquered. 

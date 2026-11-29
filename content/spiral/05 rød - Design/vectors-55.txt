@@ -1,0 +1,8 @@
+tittel: Lys og vakre ting
+title: Light and beautiful things
+kapittel: 6.2
+
+Skråskrift: «lys og vakre ting».
+
+--- EN ---
+Italic script: "lys og vakre ting" (light and beautiful things).

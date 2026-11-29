@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 ordbok: Object-oriented ontology
 lenke: https://www.google.com/search?q=object+oriented+ontology
+kapittel: 5.3
 
 Filosofisk retning (Graham Harman, Timothy Morton) som mener at ting finnes på egne premisser, uavhengig av hvordan mennesker oppfatter dem.
 

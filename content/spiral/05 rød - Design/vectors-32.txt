@@ -1,0 +1,8 @@
+tittel: Först
+title: Först
+kapittel: 3.4
+
+Ordet «först» i gammel skråskrift.
+
+--- EN ---
+The word "först" (first) in old italic script.

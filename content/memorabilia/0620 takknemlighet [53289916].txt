@@ -1,0 +1,7 @@
+tittel: Babels tårn (tekst)
+title: Tower of Babel (text)
+
+En barnetekst om Babels tårn: alle mennesker snakket samme språk.
+
+--- EN ---
+A child's text about the Tower of Babel: all people spoke the same language.

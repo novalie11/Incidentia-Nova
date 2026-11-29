@@ -4,6 +4,7 @@ norsk: Fortryllelse
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 8.2
 
 Tilstanden av å være trollbundet – og følelsen av at verden er full av under.
 

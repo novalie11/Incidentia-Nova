@@ -1,0 +1,9 @@
+tittel: Liten stjerne
+title: Tiny star
+år: 2026
+kapittel: 4.2
+
+En bitte liten stjerne på en terning holdt mellom to fingre.
+
+--- EN ---
+A tiny star on a little cube held between two fingers.

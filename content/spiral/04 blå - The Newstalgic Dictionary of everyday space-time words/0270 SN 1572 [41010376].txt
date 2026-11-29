@@ -1,5 +1,9 @@
 tittel: SN 1572
 title: SN 1572
 lenke: https://en.wikipedia.org/wiki/SN_1572
+kapittel: 4.2
 
-Kilde: en.wikipedia.org/wiki/SN_1572
+Wikipedia-artikkelen om SN 1572, Tycho Brahes supernova.
+
+--- EN ---
+The Wikipedia article on SN 1572, Tycho Brahe's supernova.

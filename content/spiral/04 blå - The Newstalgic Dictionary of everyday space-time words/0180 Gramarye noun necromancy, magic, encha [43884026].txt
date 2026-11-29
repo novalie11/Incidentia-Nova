@@ -4,6 +4,7 @@ norsk: Gramarye
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 8.2
 
 Gammelt engelsk ord for trolldom og magi. Det kommer fra et mellomfransk ord for «trollbok», men også «grammatikk» – i middelalderen hang lærdom og magi tett sammen.
 

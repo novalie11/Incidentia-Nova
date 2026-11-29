@@ -1,0 +1,7 @@
+tittel: Negativ: ved bordet
+title: Negative: at the table
+
+Middag ved bordet, med et barn i midten.
+
+--- EN ---
+Dinner at the table, with a child in the middle.

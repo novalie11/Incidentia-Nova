@@ -1,0 +1,8 @@
+tittel: Ikon: detektiven
+title: Icon: the detective
+kapittel: 2.1
+
+Detektiven med forstørrelsesglass i en ring.
+
+--- EN ---
+The detective with a magnifying glass in a ring.

@@ -1,0 +1,8 @@
+tittel: Ikon: revet form
+title: Icon: torn shape
+kapittel: 1.5
+
+En revet, flammeaktig form.
+
+--- EN ---
+A torn, flame-like shape.

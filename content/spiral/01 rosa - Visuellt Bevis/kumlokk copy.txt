@@ -1,2 +1,10 @@
 koordinater: 59.905522, 10.809256
 sted: Oslo
+tittel: Kumlokk i ring
+title: Manhole cover in a ring
+kapittel: 2.4
+
+Et kumlokk omgitt av en sprukket ring av lys betong, som en liten øy i asfalten.
+
+--- EN ---
+A manhole cover surrounded by a cracked ring of pale concrete, like a small island in the asphalt.

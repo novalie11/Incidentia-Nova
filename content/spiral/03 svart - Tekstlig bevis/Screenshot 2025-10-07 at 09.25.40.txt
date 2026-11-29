@@ -1,0 +1,7 @@
+tittel: Det digitale som hverdag
+title: The digital as everyday
+
+Lysbilde: det digitale har blitt naturlig og usynlig, og det materielle får ny betydning.
+
+--- EN ---
+Slide: the digital has become natural and invisible, and the material takes on new meaning.

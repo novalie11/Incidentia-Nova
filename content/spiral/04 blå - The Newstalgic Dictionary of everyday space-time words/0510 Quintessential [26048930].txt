@@ -4,6 +4,7 @@ norsk: Kvintessensiell
 ordklasse: adjektiv
 class: adjective
 type: ord
+kapittel: 4.2
 
 Det mest typiske, selve essensen. Fra quinta essentia, «det femte elementet» – eteren, stoffet stjernene ble tenkt å være laget av.
 

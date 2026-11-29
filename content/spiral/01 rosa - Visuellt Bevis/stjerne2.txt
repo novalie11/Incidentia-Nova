@@ -1,0 +1,8 @@
+tittel: Stjerne
+title: Star
+kapittel: 4.2
+
+Rød maling som har flasset av en kant, i form av øyer eller en stjernehimmel.
+
+--- EN ---
+Red paint flaking off a ledge, shaped like islands or a starry sky.

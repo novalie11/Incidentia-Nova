@@ -1,0 +1,8 @@
+tittel: Ikon: tagg
+title: Icon: tag
+kapittel: 2.4
+
+En tynn tagg på en grå, flekkete flate.
+
+--- EN ---
+A thin tag on a grey, speckled surface.

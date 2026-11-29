@@ -1,4 +1,8 @@
-tittel: Progenitor star (star that exploded)
-title: Progenitor star (star that exploded)
+tittel: Progenitorstjernen
+title: The progenitor star
+lenke: https://strata.damonzucconi.com/17563
 
-Kilde: strata.damonzucconi.com/17563
+Om en «progenitor star» – stjernen som eksploderte og ble en supernova.
+
+--- EN ---
+On a "progenitor star" – the star that exploded and became a supernova.

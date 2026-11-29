@@ -1,1 +1,4 @@
+tittel: Bøken
+title: The beech
+
 Beech is certainly the most graceful of the larger trees,

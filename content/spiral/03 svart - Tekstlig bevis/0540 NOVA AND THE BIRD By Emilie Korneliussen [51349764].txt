@@ -1,2 +1,8 @@
-tittel: NOVA AND THE BIRD By Emilie Korneliussen
-title: NOVA AND THE BIRD By Emilie Korneliussen
+tittel: Nova og fuglen
+title: Nova and the Bird
+kapittel: 8.2
+
+Tegningen «Nova and the Bird» av Emilie Korneliussen.
+
+--- EN ---
+The drawing "Nova and the Bird" by Emilie Korneliussen.

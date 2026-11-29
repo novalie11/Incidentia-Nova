@@ -1,0 +1,11 @@
+tittel: Konowsgate 67b
+title: Konowsgate 67b
+år: 2026
+koordinater: 59.90114, 10.78634
+sted: Konows gate, Oslo
+kapittel: 2.4
+
+Skilt med piler som peker samme vei, slitt av vær og tagger.
+
+--- EN ---
+Signs with arrows pointing the same way, worn by weather and tags.

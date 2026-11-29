@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 ordbok: Kontrafaktisk historie
 lenke: https://no.wikipedia.org/wiki/Kontrafaktisk_historie
+kapittel: 3.2
 
 Historie fortalt som «hva om?» – hvordan verden kunne ha blitt hvis en hendelse hadde gått annerledes.
 

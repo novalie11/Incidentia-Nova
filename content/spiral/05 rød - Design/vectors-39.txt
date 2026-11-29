@@ -1,0 +1,8 @@
+tittel: Alt mulig forstå var
+title: Alt mulig forstå var
+kapittel: 3.4
+
+Gammel skråskrift: «alt mulig – forstå var:».
+
+--- EN ---
+Old italic script: "alt mulig – forstå var:".

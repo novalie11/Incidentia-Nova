@@ -1670,14 +1670,19 @@ body {
 .place__apps button[aria-current='true'] { color: var(--black); text-decoration: underline; }
 .place-link--compact { font-size: 11px; color: var(--blue); text-decoration: none; }
 
-/* ── «DU ER HER» cursor on every page ── */
-.has-du-er-her, .has-du-er-her * { cursor: none !important; }
-.du-er-her { position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none; opacity: 0; transition: opacity 0.2s; will-change: transform; }
-.du-er-her.is-on { opacity: 1; }
-.du-er-her img { display: block; height: auto; transform-origin: 12.5% 50%; transition: transform 0.15s var(--ease); }
-.du-er-her.is-over img { transform: scale(1.12); }
-.du-er-her.is-down img { transform: scale(0.92); }
-@media print { .du-er-her { display: none; } }
+/* ── Nova's decayed star as the cursor on every page (content/landing/decayed star.png) ──
+   A real system cursor, so it never lags. Bigger star over things you can click.
+   Text fields keep the normal text cursor so writing a comment still feels right. */
+html, html * {
+  cursor: url('./assets/cursor-star.png') 20 20, auto !important;
+  cursor: -webkit-image-set(url('./assets/cursor-star.png') 1x, url('./assets/cursor-star@2x.png') 2x) 20 20, auto !important;
+}
+html a, html button, html [role="button"], html label, html select, html .asset, html .asset *,
+html a *, html button * {
+  cursor: url('./assets/cursor-star-over.png') 26 26, pointer !important;
+  cursor: -webkit-image-set(url('./assets/cursor-star-over.png') 1x, url('./assets/cursor-star-over@2x.png') 2x) 26 26, pointer !important;
+}
+html input[type="text"], html input[type="email"], html input:not([type]), html textarea { cursor: text !important; }
 
 /* ── Nova's own star ── */
 .star-icon { display: inline-block; vertical-align: -0.2em; object-fit: contain; }
@@ -1697,3 +1702,8 @@ body {
 .post .star-toggle { width: 22px; height: 22px; }
 .spiral-stage.is-exporting .spiral-item, .spiral-stage.is-exporting .spiral-item * { transition: none !important; }
 .spiral-stage.is-exporting .asset, .spiral-stage.is-exporting .asset * { transform: none !important; }
+
+/* ── source / credit line (kilde: and lenke: in the text files) ── */
+.source-line { display: flex; flex-wrap: wrap; gap: 0 0.8em; margin-top: 0.4em; font-size: 11px; letter-spacing: 0.04em; opacity: 0.75; font-style: normal; }
+.source-line a { color: inherit; }
+.inspector__credit { margin: 0 0 1em; font-size: 12px; opacity: 0.8; }

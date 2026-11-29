@@ -4,6 +4,7 @@ norsk: Anaretisk
 ordklasse: adjektiv
 class: adjective
 type: ord
+kapittel: 4.2
 
 Fra astrologien: planeten eller punktet i et horoskop som truer livet, «den ødeleggende». Fra gresk anairetēs, «ødelegger».
 

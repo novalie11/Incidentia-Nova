@@ -1,0 +1,7 @@
+tittel: Benken
+title: The bench
+
+En 3D-modell av en hvit, forvitret parkbenk på grønn bakgrunn.
+
+--- EN ---
+A 3D model of a white, weathered park bench on a green background.

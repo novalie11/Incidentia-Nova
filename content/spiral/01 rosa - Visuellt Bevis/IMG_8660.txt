@@ -1,0 +1,8 @@
+tittel: Benken med maling
+title: The bench with paint
+kapittel: 2.4
+
+En grønn parkbenk sprutet med maling.
+
+--- EN ---
+A green park bench splattered with paint.

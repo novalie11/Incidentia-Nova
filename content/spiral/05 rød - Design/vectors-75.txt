@@ -1,0 +1,8 @@
+tittel: Ikon: & (III)
+title: Icon: & (III)
+kapittel: 7.1
+
+Et skrevet et-tegn med grov strek.
+
+--- EN ---
+A handwritten ampersand with a rough stroke.

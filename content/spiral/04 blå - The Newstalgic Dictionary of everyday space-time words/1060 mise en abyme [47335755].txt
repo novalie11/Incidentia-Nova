@@ -4,6 +4,7 @@ norsk: Mise en abyme
 ordklasse: uttrykk
 class: phrase
 type: ord
+kapittel: 7.1
 
 Et bilde i bildet i bildet: når et verk inneholder en mindre kopi av seg selv, som to speil mot hverandre.
 

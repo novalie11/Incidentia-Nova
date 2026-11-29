@@ -4,6 +4,7 @@ norsk: Metonymi
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.1
 
 Et ord som brukes om noe det henger sammen med, ikke ligner: «kronen» om kongemakten.
 

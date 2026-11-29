@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { memo, useMemo } from 'react';
 import { useViewport } from '../lib/hooks.js';
 
 const PHI = (1 + Math.sqrt(5)) / 2;
@@ -109,7 +109,7 @@ function build(w, h) {
 }
 
 /** Static Swiss / Fibonacci drafting sheet that fills the viewport. */
-export default function DraftingGrid({ variant = 'spiral' }) {
+function DraftingGrid({ variant = 'spiral' }) {
   const { w, h } = useViewport();
   const content = useMemo(() => build(w, h), [w, h]);
   return (
@@ -124,3 +124,6 @@ export default function DraftingGrid({ variant = 'spiral' }) {
     </svg>
   );
 }
+
+// memo: the grid never changes while the spiral scrolls, so it is not redrawn on every frame
+export default memo(DraftingGrid);

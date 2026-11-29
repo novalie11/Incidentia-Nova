@@ -1,4 +1,8 @@
-tittel: predicted future event described as if past event
-title: predicted future event described as if past event
+tittel: Spådom
+title: Prediction
+lenke: https://pbs.twimg.com/media/G9jqo4cWwAAfJlt
 
-Kilde: pbs.twimg.com/media/G9jqo4cWwAAfJlt
+Diagram: en spådom om fremtiden beskrevet som om den allerede har skjedd.
+
+--- EN ---
+Diagram: a prediction about the future described as if it had already happened.

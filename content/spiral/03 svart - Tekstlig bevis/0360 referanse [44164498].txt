@@ -1,0 +1,8 @@
+tittel: Norsk etymologisk ordbok: parallakse
+title: Norwegian etymological dictionary: parallax
+kapittel: 4.2
+
+Parallakse: hvordan en gjenstand ser ut til å flytte seg når du ser den fra et annet sted.
+
+--- EN ---
+Parallax: how an object appears to move when you see it from another place.

@@ -1,0 +1,8 @@
+tittel: Ikon: sprekk
+title: Icon: crack
+kapittel: 1.1
+
+En enkelt sprekk som greiner seg.
+
+--- EN ---
+A single crack branching out.

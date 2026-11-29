@@ -1,3 +1,6 @@
+tittel: Korrosjon og tyngdekraft
+title: Corrosion and gravity
+
 Corrosion 
  	Gravitational pull
 Exposure to light and moisture

@@ -4,6 +4,7 @@ norsk: Tentativt
 ordklasse: adjektiv
 class: adjective
 type: ord
+kapittel: 7.2
 
 Foreløpig og prøvende; ikke endelig bestemt.
 

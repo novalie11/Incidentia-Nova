@@ -1,2 +1,7 @@
-tittel: vectors-46
-title: vectors-46
+tittel: Litt mer
+title: A little more
+
+Logo: «Litt mer» i hvit skråskrift med to fugler på svart bakgrunn.
+
+--- EN ---
+Logo: "Litt mer" (a little more) in white script with two birds on a black background.

@@ -1,0 +1,8 @@
+tittel: Og her
+title: And here
+kapittel: 2.3
+
+«Og her» i skjønnskrift.
+
+--- EN ---
+"Og her" (and here) in calligraphy.

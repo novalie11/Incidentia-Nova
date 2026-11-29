@@ -1,0 +1,8 @@
+tittel: Neologisme
+title: Neologism
+kapittel: 7.1
+
+Ordbokoppslaget «neologism»: et nylaget ord.
+
+--- EN ---
+The dictionary entry "neologism": a newly coined word.

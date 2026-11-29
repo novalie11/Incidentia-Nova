@@ -1,0 +1,8 @@
+tittel: Fugler i byen
+title: Birds in the city
+kapittel: 2.4
+
+En side om hvordan fugler og dyr tilpasser seg byen, med en understreket setning.
+
+--- EN ---
+A page on how birds and animals adapt to the city, with an underlined sentence.

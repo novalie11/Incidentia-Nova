@@ -1,4 +1,5 @@
-tittel: ICONS 4 GRADWORK
+tittel: Ikoner til avgangsarbeidet
+title: Icons for the graduation project
 
 ==ICONS:==
 - Leaf x5

@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 ordbok: Visual artifact
 lenke: https://en.wikipedia.org/wiki/Visual_artifact
+kapittel: 6.2
 
 Uønskede spor i et bilde som oppstår i teknologien selv – pikselering, glitch og kompresjonsstøy.
 

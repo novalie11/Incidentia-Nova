@@ -1,1 +1,8 @@
-Kilde: i.pinimg.com/736x/e8/88/32/e888322f6c199770970f6381389bdf9c.jpg
+kilde: i.pinimg.com/736x/e8/88/32/e888322f6c199770970f6381389bdf9c.jpg
+tittel: Hund på sykkel
+title: Dog on a bike
+
+En liten chihuahua på en rosa leketøyssykkel.
+
+--- EN ---
+A small chihuahua on a pink toy bike.

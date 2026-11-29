@@ -1,5 +1,9 @@
-tittel: Commentary on Approximations to the Object - Set Margins'
-title: Commentary on Approximations to the Object - Set Margins'
+tittel: Commentary on Approximations to the Object
+title: Commentary on Approximations to the Object
 lenke: https://www.setmargins.press/books/commentary-on-approximations/
+kapittel: 7.3
 
-Kilde: setmargins.press/books/commentary-on-approximations
+Forlagets side om boken, med beskrivelse og oppslag fra innsiden.
+
+--- EN ---
+The publisher's page for the book, with a description and spreads from inside.

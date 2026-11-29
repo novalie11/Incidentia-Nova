@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 type: ord
 samme_som: Poptimism
+kapittel: 6.3
 
 Holdningen at populærkultur fortjener like seriøs oppmerksomhet som høykultur. Glamour, glitter og pop som gyldige former for kunnskap.
 

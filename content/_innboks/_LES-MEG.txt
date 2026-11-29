@@ -1,0 +1,8 @@
+INNBOKS
+=======
+Legg nye bilder, videoer og tekster rett i denne mappen, og lenker i lenker.txt.
+Du trenger ikke tenke på navn eller rekkefølge.
+
+Si fra til Claude («jeg har lagt inn i innboksen»), så sorteres alt inn der det passer best:
+spiral (riktig fargebånd + kapittel), blogg eller memorabilia – med tittel, tekst på norsk og
+engelsk, sted og kilde. Mappen begynner med _ og vises derfor ikke på nettsiden.

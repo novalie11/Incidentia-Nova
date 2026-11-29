@@ -4,6 +4,7 @@ norsk: Overfladisk
 ordklasse: adjektiv
 class: adjective
 type: ord
+kapittel: 6.2
 
 Opprinnelig «som gjelder overflaten» (sent 1300-tall), fra latin superficies, «overflate»: super, «over», + facies, «form, ansikt».
 

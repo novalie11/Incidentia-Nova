@@ -1,0 +1,8 @@
+tittel: Jeg gikk alene og her
+title: I walked alone and here
+kapittel: 2.1
+
+Skjønnskrift: «Jeg gikk alene / Og her».
+
+--- EN ---
+Calligraphy: "Jeg gikk alene / Og her" (I walked alone / and here).

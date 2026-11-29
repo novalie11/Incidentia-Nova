@@ -1,4 +1,5 @@
-tittel: Reseach questions
+tittel: Forskningsspørsmål
+title: Research questions
 
 In what ways does the materiality of graphic designed objects contribute to the overall narrative of decay, and how can this understanding impact design practices in the Anthropocene?
 

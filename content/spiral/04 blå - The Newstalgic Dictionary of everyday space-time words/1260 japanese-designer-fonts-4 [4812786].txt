@@ -1,2 +1,8 @@
-tittel: japanese-designer-fonts-4
-title: japanese-designer-fonts-4
+tittel: Koushiki Sans
+title: Koushiki Sans
+kapittel: 7.1
+
+Skrifttypen Koushiki Sans: hele alfabetet og tallene.
+
+--- EN ---
+The typeface Koushiki Sans: the whole alphabet and the numerals.

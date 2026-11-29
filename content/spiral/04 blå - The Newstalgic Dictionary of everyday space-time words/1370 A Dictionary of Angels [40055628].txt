@@ -1,4 +1,8 @@
 tittel: A Dictionary of Angels
 title: A Dictionary of Angels
+kapittel: 8.2
 
-Forside/første side av PDF.
+Gustav Davidson, «A Dictionary of Angels, Including the Fallen Angels» (1967).
+
+--- EN ---
+Gustav Davidson, "A Dictionary of Angels, Including the Fallen Angels" (1967).

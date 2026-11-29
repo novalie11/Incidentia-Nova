@@ -4,6 +4,7 @@ norsk: Memorabilia
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.2
 
 Gjenstander man tar vare på fordi de minner om en person, et sted eller en hendelse.
 

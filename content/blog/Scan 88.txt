@@ -1,0 +1,7 @@
+tittel: Rosa gradering
+title: Pink gradient
+
+Rosa farge som går fra sterk til blek, trykt på papir.
+
+--- EN ---
+Pink going from strong to pale, printed on paper.

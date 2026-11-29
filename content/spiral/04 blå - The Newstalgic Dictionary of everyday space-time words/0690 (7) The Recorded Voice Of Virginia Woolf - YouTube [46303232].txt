@@ -1,5 +1,9 @@
-tittel: (7) The Recorded Voice Of Virginia Woolf - YouTube
-title: (7) The Recorded Voice Of Virginia Woolf - YouTube
+tittel: Virginia Woolfs stemme
+title: The recorded voice of Virginia Woolf
 lenke: https://www.youtube.com/watch?v=E8czs8v6PuI
+kapittel: 2.2
 
-Kilde: youtube.com/watch
+Et fotografi av Virginia Woolf fra videoen med det eneste opptaket av stemmen hennes.
+
+--- EN ---
+A photograph of Virginia Woolf from the video with the only recording of her voice.

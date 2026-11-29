@@ -1,5 +1,9 @@
 tittel: Hauntology - Department of Information
 title: Hauntology - Department of Information
 lenke: https://www.departmentofinformation.org/hauntology/
+kapittel: 3.3
 
-Kilde: departmentofinformation.org/hauntology
+Department of Information om hauntologi: Derridas begrep om fortiden som går igjen som et spøkelse.
+
+--- EN ---
+Department of Information on hauntology: Derrida's concept of the past returning like a ghost.

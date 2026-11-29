@@ -1,2 +1,10 @@
 koordinater: 59.919206, 10.780606
 sted: Oslo
+tittel: Tøyen stasjon (II)
+title: Tøyen station (II)
+kapittel: 2.4
+
+Knust glass i leskuret på Tøyen stasjon, med vinterhimmel og nakne trær bak.
+
+--- EN ---
+Shattered glass in the shelter at Tøyen station, with winter sky and bare trees behind.

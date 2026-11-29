@@ -4,6 +4,7 @@ norsk: Marginalia
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.2
 
 Notater, tegninger og kommentarer skrevet i margen av en bok eller et manuskript.
 

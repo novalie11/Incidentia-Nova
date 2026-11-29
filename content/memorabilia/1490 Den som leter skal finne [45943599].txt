@@ -1,1 +1,7 @@
+tittel: Den som leter skal finne
+title: Seek and you shall find
+
 Den som leter skal finne
+
+--- EN ---
+Seek and you shall find.

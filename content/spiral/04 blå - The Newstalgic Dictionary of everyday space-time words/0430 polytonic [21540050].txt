@@ -4,6 +4,7 @@ norsk: Polytonisk
 ordklasse: adjektiv
 class: adjective
 type: ord
+kapittel: 7.1
 
 Med mange toner eller aksenter: om skrift med mange aksenttegn, som gammelgresk, eller om musikk i flere tonearter samtidig.
 

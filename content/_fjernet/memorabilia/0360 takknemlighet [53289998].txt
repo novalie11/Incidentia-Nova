@@ -1,0 +1,7 @@
+tittel: Da jeg var superhelt
+title: When I was a superhero
+
+En barnetekst om å være superhelt, med en tegning under.
+
+--- EN ---
+A child's text about being a superhero, with a drawing below.

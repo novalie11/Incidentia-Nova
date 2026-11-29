@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 ordbok: Photon
 lenke: https://en.wikipedia.org/wiki/Photon
+kapittel: 4.1
 
 Lysets minste del: en partikkel uten masse som også oppfører seg som en bølge.
 

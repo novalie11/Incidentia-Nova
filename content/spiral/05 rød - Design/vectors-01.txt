@@ -1,0 +1,8 @@
+tittel: Ikon 01
+title: Icon 01
+kapittel: 7.1
+
+Et tomt eller lyst ikon fra ikonserien til avgangsarbeidet.
+
+--- EN ---
+A blank or pale icon from the icon series for the graduation project.

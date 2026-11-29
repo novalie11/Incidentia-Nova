@@ -1,2 +1,9 @@
 koordinater: 59.925494, 10.753525
 sted: Oslo
+tittel: Tekst med prikker
+title: Text with dots
+
+Et ark med tekst om stjerner og verdensrommet, prikket med rosa og en spiral i hjørnet.
+
+--- EN ---
+A sheet of text about stars and space, dotted with pink and a spiral in the corner.

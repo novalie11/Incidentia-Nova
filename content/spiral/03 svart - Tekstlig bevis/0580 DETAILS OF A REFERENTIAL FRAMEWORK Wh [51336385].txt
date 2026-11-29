@@ -1,3 +1,7 @@
+tittel: Detaljer i et referanserammeverk
+title: Details of a referential framework
+kapittel: 7.3
+
 DETAILS OF A REFERENTIAL FRAMEWORK
 
 

@@ -4,6 +4,7 @@ norsk: Topologi
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 6.2
 
 Læren om former som beholder sine egenskaper når de bøyes og strekkes. I design: å manipulere overflater, for eksempel i Rhino 3D.
 

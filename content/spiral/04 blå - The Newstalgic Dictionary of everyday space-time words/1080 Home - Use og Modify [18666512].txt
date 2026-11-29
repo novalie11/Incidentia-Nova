@@ -1,5 +1,9 @@
 tittel: Home - Use & Modify
 title: Home - Use & Modify
 lenke: https://usemodify.com/
+kapittel: 7.1
 
-Kilde: usemodify.com
+Use & Modify – en personlig samling vakre, rare og frie skrifttyper.
+
+--- EN ---
+Use & Modify – a personal collection of beautiful, odd and open-source typefaces.

@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 type: ord
 samme_som: Logocentrism
+kapittel: 7.3
 
 Derridas kritikk av vestlig tenknings tro på ordet og talen som sannhetens sentrum. Her: en påminnelse om at overflater og bilder også er kunnskap.
 

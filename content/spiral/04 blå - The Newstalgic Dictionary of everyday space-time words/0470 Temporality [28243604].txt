@@ -4,6 +4,7 @@ norsk: Tidslighet
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 3.2
 
 Det å være i tid, og måten tid oppleves og ordnes på.
 

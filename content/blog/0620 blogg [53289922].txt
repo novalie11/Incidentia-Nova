@@ -1,0 +1,7 @@
+tittel: Film, data, avis, musikk
+title: Film, data, newspaper, music
+
+En barnetegning som sorterer verden i medier: film, data, avis og musikk.
+
+--- EN ---
+A child's drawing sorting the world into media: film, data, newspaper and music.

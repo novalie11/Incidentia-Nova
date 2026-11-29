@@ -65,6 +65,7 @@ function sizeFactor(item) {
   return SPIRAL.sizeMin + (SPIRAL.sizeMax - SPIRAL.sizeMin) * curved;
 }
 
+const ALONG = Math.sqrt(1 + SPIRAL.b ** 2); // arc length per radian, relative to the radius
 const mod = (k, n) => ((k % n) + n) % n;
 /** Which item sits in slot k: the list starts at the outer end and continues inward toward the eye,
  *  so scrolling reads the story forward (chapter I first). */
@@ -390,8 +391,13 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       const p = spiralPoint(fit, t);
 
       // coloured band segment of the spiral under this slot
+      // (skipped where the segment would be under ~1.5px long, and drawn with only as many points as it needs:
+      //  near the eye there are hundreds of invisible segments, and drawing them all every frame made scrolling lag)
       if (p.r > 1.5 && t < -SPIRAL.fadeIn / 2) {
-        bandArcs[item.band] += ribbon(fit, t - layout.gaps[idx] / 2, Math.min(0, t + layout.gaps[mod(idx - 1, N)] / 2), bandWidth, 0.03);
+        const t0 = t - layout.gaps[idx] / 2;
+        const t1 = Math.min(0, t + layout.gaps[mod(idx - 1, N)] / 2);
+        const arcLen = p.r * ALONG * (t1 - t0);
+        if (arcLen > 1.5) bandArcs[item.band] += ribbon(fit, t0, t1, bandWidth, Math.max(0.03, (t1 - t0) / Math.max(2, arcLen / 5)));
       }
 
       const base = Math.min(cap, p.r * sizeRatio);
@@ -434,8 +440,14 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   }
   dropTargetRef.current = dropTarget ? dropTarget.k : null;
 
-  const tStart = Math.log(0.6 / fit.s) / b;
-  const mainPath = ribbon(fit, tStart, 0, strokeAt(SPIRAL.strokeMax), 0.03);
+  // the black stroke only changes when the spiral is re-fitted, not while scrolling, so it is drawn once and kept
+  const fitKey = `${fit.ex.toFixed(1)},${fit.ey.toFixed(1)},${fit.s.toFixed(2)},${fit.al.toFixed(4)}`;
+  const mainCache = useRef({ key: '', d: '' });
+  if (mainCache.current.key !== fitKey) {
+    const tStart = Math.log(0.6 / fit.s) / b;
+    mainCache.current = { key: fitKey, d: ribbon(fit, tStart, 0, strokeAt(SPIRAL.strokeMax), 0.03) };
+  }
+  const mainPath = mainCache.current.d;
 
   return (
     <div
