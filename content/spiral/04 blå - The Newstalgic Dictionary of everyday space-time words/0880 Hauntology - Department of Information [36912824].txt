@@ -1,5 +1,0 @@
-tittel: Hauntology - Department of Information
-title: Hauntology - Department of Information
-lenke: https://www.departmentofinformation.org/hauntology/
-
-Kilde: departmentofinformation.org/hauntology
