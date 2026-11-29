@@ -1,0 +1,12 @@
+tittel: Glitter
+title: Glitter
+norsk: Glitter
+ordklasse: substantiv
+class: noun
+kapittel: 6.1
+type: ord
+
+Små, glinsende partikler som fanger lyset og kaster det tilbake. Glitter er dekor i sin reneste form – og blir aldri helt borte.
+
+--- EN ---
+Tiny shimmering particles that catch the light and throw it back. Glitter is decoration in its purest form – and never quite disappears.

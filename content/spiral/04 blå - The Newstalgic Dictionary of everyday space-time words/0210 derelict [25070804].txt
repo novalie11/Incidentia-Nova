@@ -1,0 +1,12 @@
+tittel: Derelict
+title: Derelict
+norsk: Forfallen
+ordklasse: adjektiv
+class: adjective
+ordbok: Derelict
+lenke: https://www.google.com/search?q=derelict
+
+Forlatt og i forfall; overlatt til seg selv – et hus, et skip, en tomt.
+
+--- EN ---
+Abandoned and in decay; left to itself – a house, a ship, a plot of land.

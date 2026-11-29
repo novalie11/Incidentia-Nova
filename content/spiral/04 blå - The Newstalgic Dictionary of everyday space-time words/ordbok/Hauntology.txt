@@ -1,0 +1,12 @@
+tittel: Hauntology
+title: Hauntology
+norsk: Hauntologi
+ordklasse: substantiv
+class: noun
+kapittel: 3.3
+type: ord
+
+Jacques Derridas ordspill på ontologi: fortiden som hjemsøker nåtiden. Hos Mark Fisher: sorgen over fremtider som aldri kom, hørbar i sprakende lyd og synlig i falmede bilder.
+
+--- EN ---
+Jacques Derrida's pun on ontology: the past haunting the present. In Mark Fisher's use: mourning for futures that never arrived, audible in crackle and visible in faded images.

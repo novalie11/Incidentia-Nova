@@ -1,0 +1,5 @@
+tittel: Hauntology
+title: Hauntology
+lenke: https://en.wikipedia.org/wiki/Hauntology
+
+Kilde: en.wikipedia.org/wiki/Hauntology

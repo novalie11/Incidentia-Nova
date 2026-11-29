@@ -1,0 +1,11 @@
+tittel: Autofiksjon
+title: Autofiksjon
+norsk: Autofiksjon
+ordklasse: substantiv
+class: noun
+type: ord
+
+Litteratur der forfatteren skriver om sitt eget liv, men lar det gli over i fiksjon – halvt selvbiografi, halvt dikt.
+
+--- EN ---
+Autofiction: writing in which authors tell their own lives but let them slide into fiction – half autobiography, half invention.

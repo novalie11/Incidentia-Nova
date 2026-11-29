@@ -1,0 +1,11 @@
+tittel: Spell-check
+title: Spell-check
+norsk: Stavekontroll
+ordklasse: substantiv
+class: noun
+type: ord
+
+Å kontrollere rettskrivingen – og, med et ordspill, å sjekke en trylleformel (spell).
+
+--- EN ---
+Checking the spelling – and, as a pun, checking a spell.

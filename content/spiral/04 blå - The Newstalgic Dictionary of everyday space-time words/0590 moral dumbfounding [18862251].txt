@@ -1,0 +1,11 @@
+tittel: Moral dumbfounding
+title: Moral dumbfounding
+norsk: Moralsk målløshet
+ordklasse: substantiv
+class: noun
+type: ord
+
+Når man er sikker på at noe er galt, men ikke klarer å forklare hvorfor (Jonathan Haidt).
+
+--- EN ---
+Being certain that something is wrong without being able to say why (Jonathan Haidt).

@@ -1,0 +1,12 @@
+tittel: Wave-particle duality
+title: Wave-particle duality
+norsk: Bølge–partikkel-dualitet
+ordklasse: substantiv
+class: noun
+kapittel: 4.1
+type: ord
+
+Lys og materie oppfører seg både som bølger og som partikler, avhengig av hvordan de observeres – slik dobbeltspalteeksperimentet viser.
+
+--- EN ---
+Light and matter behave both as waves and as particles, depending on how they are observed – as the double-slit experiment shows.

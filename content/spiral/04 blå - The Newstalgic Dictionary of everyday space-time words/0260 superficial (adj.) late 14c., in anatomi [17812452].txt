@@ -1,0 +1,11 @@
+tittel: Superficial
+title: Superficial
+norsk: Overfladisk
+ordklasse: adjektiv
+class: adjective
+type: ord
+
+Opprinnelig «som gjelder overflaten» (sent 1300-tall), fra latin superficies, «overflate»: super, «over», + facies, «form, ansikt».
+
+--- EN ---
+Late 14c., in anatomical and mathematical uses, "of or relating to a surface", from Late Latin superficialis, from superficies "surface, upper side, top": super "above, over" + facies "form, face".

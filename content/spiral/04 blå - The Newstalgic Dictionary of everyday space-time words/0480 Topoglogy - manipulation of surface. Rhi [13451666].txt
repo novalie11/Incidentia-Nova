@@ -1,0 +1,11 @@
+tittel: Topology
+title: Topology
+norsk: Topologi
+ordklasse: substantiv
+class: noun
+type: ord
+
+Læren om former som beholder sine egenskaper når de bøyes og strekkes. I design: å manipulere overflater, for eksempel i Rhino 3D.
+
+--- EN ---
+The study of shapes that keep their properties when bent and stretched. In design: manipulating surfaces, for example in Rhino 3D.

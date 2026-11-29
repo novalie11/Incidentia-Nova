@@ -1,0 +1,12 @@
+tittel: Incandescent
+title: Incandescent
+norsk: Glødende
+ordklasse: adjektiv
+class: adjective
+type: ord
+samme_som: Incandescent
+
+Glødende av varme; lys som oppstår når noe blir varmt nok til å skinne, som glødetråden i en lyspære. I overført betydning: strålende, intens.
+
+--- EN ---
+Glowing with heat; light produced when something becomes hot enough to shine, like the filament in a light bulb. Figuratively: brilliant, intense.

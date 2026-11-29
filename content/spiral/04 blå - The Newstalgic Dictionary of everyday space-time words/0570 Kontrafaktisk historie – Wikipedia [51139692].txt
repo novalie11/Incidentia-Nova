@@ -1,0 +1,12 @@
+tittel: Kontrafaktisk historie
+title: Kontrafaktisk historie
+norsk: Kontrafaktisk historie
+ordklasse: substantiv
+class: noun
+ordbok: Kontrafaktisk historie
+lenke: https://no.wikipedia.org/wiki/Kontrafaktisk_historie
+
+Historie fortalt som «hva om?» – hvordan verden kunne ha blitt hvis en hendelse hadde gått annerledes.
+
+--- EN ---
+Counterfactual history: history told as "what if?" – how the world might have turned out had an event gone differently.

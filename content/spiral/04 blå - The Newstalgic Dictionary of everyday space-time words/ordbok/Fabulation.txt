@@ -1,0 +1,12 @@
+tittel: Fabulation
+title: Fabulation
+norsk: Fabulering
+ordklasse: substantiv
+class: noun
+kapittel: 8.2
+type: ord
+
+Å dikte frem. Hos Deleuze og i Donna Haraways spekulative fabulering: historier som åpner for andre mulige verdener, halvt fiksjon og halvt fakta.
+
+--- EN ---
+Telling into being. In Deleuze and in Donna Haraway's speculative fabulation: stories that open up other possible worlds, half fiction and half fact.

@@ -1,0 +1,11 @@
+tittel: Visual ecology
+title: Visual ecology
+norsk: Visuell økologi
+ordklasse: substantiv
+class: noun
+type: ord
+
+Hvordan bilder, tegn og overflater lever sammen i et miljø – byens visuelle økosystem. Også studiet av hvordan dyr bruker synet i sine omgivelser.
+
+--- EN ---
+How images, signs and surfaces live together in an environment – the visual ecosystem of the city. Also the study of how animals use vision in their surroundings.
