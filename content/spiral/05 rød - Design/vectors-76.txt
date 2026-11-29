@@ -1,0 +1,8 @@
+tittel: Ornamentert initial
+title: Ornate initial
+kapittel: 6.3
+
+En gotisk initial med mange sløyfer.
+
+--- EN ---
+A blackletter initial with many flourishes.

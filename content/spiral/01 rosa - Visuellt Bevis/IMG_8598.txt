@@ -1,0 +1,8 @@
+tittel: Rød og hvit
+title: Red and white
+kapittel: 1.1
+
+Et skilt der den røde fargen er i ferd med å forvitre i lav og flekker.
+
+--- EN ---
+A sign whose red paint is weathering into lichen and spots.

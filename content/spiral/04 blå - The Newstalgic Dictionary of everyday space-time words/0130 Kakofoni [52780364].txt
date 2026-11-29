@@ -4,6 +4,7 @@ norsk: Kakofoni
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.2
 
 En ublid blanding av lyder som skurrer mot hverandre. Også visuelt: et overfylt, skurrende inntrykk.
 

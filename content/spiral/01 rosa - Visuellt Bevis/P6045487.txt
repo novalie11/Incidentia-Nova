@@ -1,0 +1,9 @@
+tittel: Klatring til skiltet
+title: Climbing to the sign
+år: 2024
+kapittel: 2.3
+
+En person klatrer opp en murvegg for å nå et skilt.
+
+--- EN ---
+A person climbs a stone wall to reach a sign.

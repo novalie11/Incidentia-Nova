@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 ordbok: Phallogocentrism
 lenke: https://en.wikipedia.org/wiki/Phallogocentrism
+kapittel: 7.3
 
 Derridas sammenslåing av fallosentrisme og logosentrisme: kritikken av en tenkning der både det mannlige og ordet står i sentrum.
 

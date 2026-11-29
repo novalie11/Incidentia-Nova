@@ -1,0 +1,7 @@
+tittel: Varje planet
+title: Every planet
+
+Svensk tekst på svart: hver planet sitter fast på sin gjennomsiktige, bevegelige himmelsfære.
+
+--- EN ---
+Swedish text on black: every planet is fixed to its transparent, moving celestial sphere.

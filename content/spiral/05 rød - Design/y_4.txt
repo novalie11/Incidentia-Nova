@@ -1,0 +1,8 @@
+tittel: Y
+title: Y
+kapittel: 1.1
+
+Bokstaven Y i slitt, avflasset hvitt.
+
+--- EN ---
+The letter Y in worn, peeling white.

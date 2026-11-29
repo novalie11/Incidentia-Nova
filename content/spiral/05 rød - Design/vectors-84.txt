@@ -1,0 +1,8 @@
+tittel: Oslo varer evig
+title: Oslo lasts forever
+kapittel: 3.4
+
+Graffiti: «Oslo varer evig».
+
+--- EN ---
+Graffiti: "Oslo varer evig" (Oslo lasts forever).

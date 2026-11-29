@@ -1,0 +1,8 @@
+tittel: Ikon: nøkkel
+title: Icon: key
+kapittel: 8.2
+
+En gammeldags nøkkel.
+
+--- EN ---
+An old-fashioned key.

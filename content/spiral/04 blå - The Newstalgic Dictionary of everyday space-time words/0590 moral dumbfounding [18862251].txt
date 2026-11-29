@@ -4,6 +4,7 @@ norsk: Moralsk målløshet
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.3
 
 Når man er sikker på at noe er galt, men ikke klarer å forklare hvorfor (Jonathan Haidt).
 

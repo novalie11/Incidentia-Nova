@@ -4,6 +4,7 @@ norsk: Stavekontroll
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 8.2
 
 Å kontrollere rettskrivingen – og, med et ordspill, å sjekke en trylleformel (spell).
 

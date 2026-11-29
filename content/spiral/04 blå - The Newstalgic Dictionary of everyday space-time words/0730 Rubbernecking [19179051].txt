@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 ordbok: Rubbernecking
 lenke: https://en.wikipedia.org/wiki/Rubbernecking
+kapittel: 2.4
 
 Å strekke hals for å glo – å sakke ned for å se på en ulykke. Nysgjerrigheten som trekker blikket mot det ødelagte.
 

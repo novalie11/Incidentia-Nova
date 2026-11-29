@@ -1,0 +1,8 @@
+tittel: Ikon: firkløver
+title: Icon: four-leaf clover
+kapittel: 8.3
+
+Et firkløver – for flaks.
+
+--- EN ---
+A four-leaf clover – for luck.

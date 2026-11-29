@@ -171,3 +171,30 @@ Skriv koordinatene øverst i tekstfilen ved siden av bildet, så kan de besøken
   holdes under 2500 px.
 • Blogginnlegg kan få stjerne (stjernen øverst til høyre på innlegget) og vises
   da i «Mitt stjernesystem», der rekkefølgen endres ved å dra elementene.
+
+
+13. REKKEFØLGE INNE I ET UNDERKAPITTEL (NYTT)
+---------------------------------------------
+Skriv  rekkefølge: 1  øverst i tekstfilen ved siden av et bilde, så kommer det først i
+underkapittelet sitt. rekkefølge: 2 kommer etter, osv. Elementer uten nummer blandes
+tilfeldig etter de nummererte, som før. Sammen med  kapittel:  og  størrelse:  styrer du
+dermed hvor, når og hvor stort hvert element vises.
+
+
+14. KILDE, LENKE OG ÅR (NYTT) — virker i spiral, blog og memorabilia
+---------------------------------------------------------------------
+    år: 1900
+    kilde: Th. Kittelsen, Askeladdens eventyr
+    lenke: https://…
+
+• kilde: hvem som har laget det / hvor det kommer fra. Vises som «Kilde: …» under bildet.
+• lenke: hele nettadressen. Vises som en klikkbar lenke (↗).
+
+
+15. FORHÅNDSVISNINGER (_thumbs) — gjør nettsiden rask
+------------------------------------------------------
+Spiralen, bloggen og Memorabilia viser små forhåndsvisninger (800 px WebP) fra
+content/_thumbs/. Først når man klikker på et element, lastes hele bildet.
+• Mappen lages automatisk av Claude – ikke rediger den selv.
+• Nye bilder uten forhåndsvisning virker fortsatt, de er bare tyngre.
+  Si fra til Claude («lag forhåndsvisninger»), så lages de og store bilder skaleres ned til 2000 px.

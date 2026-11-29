@@ -1,0 +1,4 @@
+LENKER — én lenke per linje. Skriv gjerne et par ord etter lenken hvis du vil.
+Eksempel:
+https://en.wikipedia.org/wiki/Penumbra   ordet penumbra
+

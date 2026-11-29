@@ -1,0 +1,7 @@
+tittel: 100 blader faller ned
+title: 100 leaves fall down
+
+Barnetekst med store bokstaver: «100 blader faller ned … Vi går tur i skogen. Vi plukker blåbær. Vi lekte».
+
+--- EN ---
+A child's text in capital letters: "100 leaves fall down … We walk in the forest. We pick blueberries. We played".

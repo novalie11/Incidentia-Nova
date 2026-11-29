@@ -4,6 +4,7 @@ norsk: Kaudervelsk
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.1
 
 Uforståelig, oppblåst språk – sjargong som sier lite med mange ord.
 

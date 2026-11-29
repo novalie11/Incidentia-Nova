@@ -1,0 +1,9 @@
+tittel: Jeg kommer for å lære
+title: I come to learn
+år: 2025
+kapittel: 2.4
+
+Håndskrift på en mur: «Jeg kommer for å lære».
+
+--- EN ---
+Handwriting on a wall: "Jeg kommer for å lære" (I come to learn).

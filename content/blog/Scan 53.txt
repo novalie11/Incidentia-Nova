@@ -1,0 +1,7 @@
+tittel: Avisutklipp
+title: Newspaper clipping
+
+En frekk dialekttekst klippet ut av en avis.
+
+--- EN ---
+A cheeky text in dialect cut out of a newspaper.

@@ -4,6 +4,7 @@ norsk: Mimesis
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 7.1
 
 Grunnprinsipp i kunsten. Gresk for «etterligning», i betydningen re-presentasjon snarere enn kopi. Platon og Aristoteles brukte ordet om gjengivelsen av naturen.
 

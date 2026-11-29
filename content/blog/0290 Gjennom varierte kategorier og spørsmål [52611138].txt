@@ -1,1 +1,7 @@
+tittel: Test hukommelsen din
+title: Test your memory
+
 Gjennom varierte kategorier og spørsmål hentet fra stjernehimmelen kan du nå få testet din hukommelse og din kunnskap.
+
+--- EN ---
+Through varied categories and questions taken from the starry sky, you can now test your memory and your knowledge.

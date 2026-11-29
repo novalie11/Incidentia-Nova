@@ -1,4 +1,9 @@
-tittel: Compromised by Magic - Tekstallmenningen
-title: Compromised by Magic - Tekstallmenningen
+tittel: Compromised by Magic
+title: Compromised by Magic
+lenke: https://tekstallmenningen.no/butikk/boker/compromised-by-magic
+kapittel: 8.2
 
-Kilde: tekstallmenningen.no/butikk/boker/compromised-by-magic
+Augusto Corrieri, «Compromised by Magic» (Tekstallmenningen) – om magi, teater og det ikke-menneskelige.
+
+--- EN ---
+Augusto Corrieri, "Compromised by Magic" (Tekstallmenningen) – on magic, theatre and the non-human.

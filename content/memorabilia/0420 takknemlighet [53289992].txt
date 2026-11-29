@@ -1,0 +1,7 @@
+tittel: Hender som reparerer
+title: Hands repairing
+
+Arbeidshender som fikser en sykkelkjede.
+
+--- EN ---
+Working hands fixing a bicycle chain.

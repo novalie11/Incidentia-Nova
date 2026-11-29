@@ -1,2 +1,8 @@
-tittel: screen-shot-2020-11-29-at-12.04.10-am
-title: screen-shot-2020-11-29-at-12.04.10-am
+tittel: My First Encyclopedia
+title: My First Encyclopedia
+kapittel: 7.1
+
+Omslaget til en barneleksikon fra Dorling Kindersley – verden ordnet i små bilder.
+
+--- EN ---
+The cover of a children's encyclopedia from Dorling Kindersley – the world arranged in small pictures.

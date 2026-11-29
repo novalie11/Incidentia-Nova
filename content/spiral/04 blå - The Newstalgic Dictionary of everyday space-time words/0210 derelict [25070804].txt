@@ -5,6 +5,7 @@ ordklasse: adjektiv
 class: adjective
 ordbok: Derelict
 lenke: https://www.google.com/search?q=derelict
+kapittel: 1.5
 
 Forlatt og i forfall; overlatt til seg selv – et hus, et skip, en tomt.
 

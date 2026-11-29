@@ -4,6 +4,7 @@ norsk: Plantemetabolisme
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 5.2
 
 Alle de fysiske og kjemiske prosessene i en plante: fotosyntese, respirasjon og oppbygging og nedbryting av organiske stoffer.
 

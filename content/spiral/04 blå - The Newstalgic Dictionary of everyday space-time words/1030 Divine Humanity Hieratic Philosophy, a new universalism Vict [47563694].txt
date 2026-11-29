@@ -4,6 +4,7 @@ norsk: Teofani
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 8.2
 
 En guds tilsynekomst; øyeblikket det guddommelige viser seg.
 

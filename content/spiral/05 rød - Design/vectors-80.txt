@@ -1,0 +1,8 @@
+tittel: Dette
+title: This
+kapittel: 3.2
+
+«Dette» i skjønnskrift med en pil.
+
+--- EN ---
+"Dette" (this) in calligraphy with an arrow.

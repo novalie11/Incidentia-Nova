@@ -1,0 +1,9 @@
+tittel: Rosa sky
+title: Pink cloud
+år: 2024
+kapittel: 5.1
+
+En rosa sky over en vei med sperringer i skumringen.
+
+--- EN ---
+A pink cloud above a road with barriers at dusk.

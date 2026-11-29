@@ -1,4 +1,8 @@
-tittel: gohome2
-title: gohome2
+tittel: Go Home
+title: Go Home
+lenke: https://kabk.github.io/go-theses-24-nova-lie
 
-Kilde: kabk.github.io/go-theses-24-nova-lie
+Et grønt nødutgangsskilt der den løpende figuren går på en sti av sprekker og kløver.
+
+--- EN ---
+A green emergency exit sign where the running figure walks on a path of cracks and clover.

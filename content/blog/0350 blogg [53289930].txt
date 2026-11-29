@@ -1,0 +1,7 @@
+tittel: Skolebilde
+title: School photo
+
+Et skolebilde fra Ila skole, 2005/2006.
+
+--- EN ---
+A school photo from Ila school, 2005/2006.

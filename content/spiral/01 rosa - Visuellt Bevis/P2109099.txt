@@ -1,0 +1,9 @@
+tittel: Lys i T-banevognen
+title: Light in the metro car
+år: 2025
+kapittel: 6.2
+
+Matte vinduer i en T-banevogn som lyser i motlys.
+
+--- EN ---
+Frosted windows in a metro car glowing against the light.

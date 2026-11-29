@@ -1,2 +1,10 @@
 koordinater: 52.104606, 4.284517
 sted: Den Haag
+tittel: Kondensstriper over trærne
+title: Contrails above the trees
+kapittel: 4.2
+
+Flystriper krysser hverandre over tretoppene i motlys – himmelen som en tegning noen har glemt å viske ut.
+
+--- EN ---
+Contrails cross each other above the treetops against the sun – the sky as a drawing someone forgot to erase.

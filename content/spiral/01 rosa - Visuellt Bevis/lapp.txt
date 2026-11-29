@@ -1,0 +1,8 @@
+tittel: Lapp
+title: Patch
+kapittel: 1.2
+
+En mørk lapp på en blå flate, som en øy i havet.
+
+--- EN ---
+A dark patch on a blue surface, like an island in the sea.

@@ -1,4 +1,7 @@
-tittel: Nova Horoskop World of Wisdom
-title: Nova Horoskop World of Wisdom
+tittel: Horoskop (III)
+title: Horoscope (III)
 
+Fødselshoroskopet, skannet.
 
+--- EN ---
+The birth chart, scanned.

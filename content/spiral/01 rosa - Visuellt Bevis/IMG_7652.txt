@@ -1,0 +1,9 @@
+tittel: Negativ figur
+title: Negative figure
+år: 2026
+kapittel: 3.3
+
+En figur og en hånd i et invertert, flekkete bilde.
+
+--- EN ---
+A figure and a hand in an inverted, speckled image.

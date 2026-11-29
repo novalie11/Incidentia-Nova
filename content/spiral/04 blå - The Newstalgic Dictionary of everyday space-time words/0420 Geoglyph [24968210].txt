@@ -4,6 +4,7 @@ norsk: Geoglyf
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 5.2
 
 Store figurer laget i landskapet, som bare kan sees i sin helhet ovenfra – som Nazca-linjene i Peru.
 

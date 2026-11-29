@@ -1,0 +1,7 @@
+tittel: Første kvarter
+title: First quarter
+
+En halvmåne med ansikt og teksten «First Quar.».
+
+--- EN ---
+A crescent moon with a face and the text "First Quar.".

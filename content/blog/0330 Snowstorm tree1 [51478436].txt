@@ -1,2 +1,7 @@
-tittel: Snowstorm tree1
-title: Snowstorm tree1
+tittel: Treet i snøstorm
+title: Tree in a snowstorm
+
+En digital tegning av et tre med snø i grenene.
+
+--- EN ---
+A digital drawing of a tree with snow in its branches.

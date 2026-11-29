@@ -1,6 +1,17 @@
+tittel: Spor: en liste
+title: Traces: a list
+
 Merker av bil som har kjørt i en sølepytt/vann.
 Masse greiner som ligger på bakken etter en storm
 Fingermerker på en glassdør
 En skygge som bøyer seg over en bil  
 Blader på bakken i bølgete former 
 Mensen i trusa…
+
+--- EN ---
+Marks from a car that drove through a puddle.
+Lots of branches lying on the ground after a storm.
+Fingerprints on a glass door.
+A shadow bending over a car.
+Leaves on the ground in wavy shapes.
+A period in your underwear…

@@ -1,0 +1,9 @@
+tittel: Ledninger og skyer
+title: Wires and clouds
+år: 2024
+kapittel: 5.1
+
+Strømledninger krysser en himmel med rosa skyer.
+
+--- EN ---
+Power lines cross a sky with pink clouds.

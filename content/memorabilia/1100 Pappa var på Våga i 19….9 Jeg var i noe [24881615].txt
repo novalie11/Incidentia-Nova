@@ -1,3 +1,6 @@
+tittel: Pappa på Våga
+title: Dad at Våga
+
 Pappa var på Våga i 19….9
 
 Jeg var i noen å nitti 
@@ -5,3 +8,11 @@ Jeg var i noen å nitti
 
 Han var 26/27 år 
 Seks og tyne syvogtuve
+
+--- EN ---
+Dad was at Våga in 19…9.
+
+I was in the nineties somewhere.
+
+He was 26/27 years old.
+Twenty-six, twenty-seven.

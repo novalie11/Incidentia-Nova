@@ -1,1 +1,4 @@
+tittel: Jordiske og himmelske parametere
+title: Earthly and heavenly parameters
+
 Though earthly and heavenly parameters

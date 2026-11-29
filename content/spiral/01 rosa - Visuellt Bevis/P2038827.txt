@@ -1,0 +1,9 @@
+tittel: Jeg var her
+title: I was here
+år: 2025
+kapittel: 2.4
+
+«Jeg var her» skrevet med tusj på en vegg.
+
+--- EN ---
+"Jeg var her" (I was here) written in marker on a wall.

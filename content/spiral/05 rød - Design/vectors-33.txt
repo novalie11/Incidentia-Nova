@@ -1,0 +1,8 @@
+tittel: De första
+title: De första
+kapittel: 3.4
+
+«de första» i gammel skråskrift.
+
+--- EN ---
+"de första" (the first ones) in old italic script.

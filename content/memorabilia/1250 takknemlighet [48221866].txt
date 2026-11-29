@@ -1,0 +1,7 @@
+tittel: Oversettelse
+title: Translation
+
+Skjermbilde av en tekst som oversettes på telefonen.
+
+--- EN ---
+Screenshot of a text being translated on a phone.

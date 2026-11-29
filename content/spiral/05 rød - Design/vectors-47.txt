@@ -1,0 +1,8 @@
+tittel: Ikon: klatt
+title: Icon: blot
+kapittel: 1.3
+
+En rund klatt som renner.
+
+--- EN ---
+A round blot that drips.

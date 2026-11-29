@@ -1,1 +1,4 @@
+tittel: La oss gå ut nå
+title: Let's go outside now
+
 Let's go outside now.

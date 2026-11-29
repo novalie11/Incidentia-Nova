@@ -4,6 +4,7 @@ norsk: Noumenon og fenomen
 ordklasse: substantiv
 class: noun
 ordbok: Noumenon and phenomenon
+kapittel: 4.1
 
 Hos Kant er fenomenet tingen slik den viser seg for oss, mens noumenet er tingen i seg selv, som vi aldri kan erfare direkte.
 

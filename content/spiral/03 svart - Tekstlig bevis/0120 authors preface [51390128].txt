@@ -1,2 +1,8 @@
-tittel: authors preface
-title: authors preface
+tittel: Forfatterens forord
+title: Author's Preface
+kapittel: 7.3
+
+Forordet fra «Commentary on Approximations to the Object», der forfatteren forteller hvordan boken ble til.
+
+--- EN ---
+The preface to "Commentary on Approximations to the Object", where the author tells how the book came about.

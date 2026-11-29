@@ -1,2 +1,10 @@
 koordinater: 59.909897, 10.794839
 sted: Oslo
+tittel: Revet plakat
+title: Torn poster
+kapittel: 1.5
+
+Rester av en plakat som er revet av, på en blå skapdør. Papirfibrene danner et nytt, tilfeldig bilde.
+
+--- EN ---
+Remnants of a torn-down poster on a blue cabinet door. The paper fibres form a new, accidental image.

@@ -1,4 +1,8 @@
-tittel: Alle innlegg • Instagram
-title: Alle innlegg • Instagram
+tittel: Instagram-innlegg
+title: Instagram post
+lenke: https://instagram.com/p/DYXYY69llN2
 
-Kilde: instagram.com/p/DYXYY69llN2
+Tekst på blått: det guddommelige taler gjennom alle språk – poesi, matematikk, biologi, musikk og design.
+
+--- EN ---
+Text on blue: the divine speaks through every language – poetry, maths, biology, music and design.

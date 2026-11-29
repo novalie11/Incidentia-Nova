@@ -1,0 +1,8 @@
+tittel: Et mylder av lyder
+title: A swarm of sounds
+kapittel: 7.2
+
+En skrå linje med tekst om et virvar av lyder og et mylder av ting i alle størrelser.
+
+--- EN ---
+A slanted line of text about a jumble of sounds and a swarm of things in every size.

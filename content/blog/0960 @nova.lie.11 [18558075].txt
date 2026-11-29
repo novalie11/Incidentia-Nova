@@ -1,4 +1,9 @@
-tittel: @nova.lie.11
-title: @nova.lie.11
+tittel: Den malte benken
+title: The painted bench
 koordinater: 52.081753, 4.319256
 sted: Den Haag
+
+En benk spraymalt med himmel, gress og blomster, i et rom fullt av graffiti.
+
+--- EN ---
+A bench spray-painted with sky, grass and flowers, in a room full of graffiti.

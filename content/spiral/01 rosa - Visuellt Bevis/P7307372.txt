@@ -1,0 +1,9 @@
+tittel: Huset med graffiti
+title: The graffiti building
+år: 2024
+kapittel: 2.4
+
+En bygård dekket av graffiti og ord fra gulv til tak.
+
+--- EN ---
+An apartment block covered in graffiti and words from bottom to top.

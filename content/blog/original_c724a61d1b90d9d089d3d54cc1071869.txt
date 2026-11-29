@@ -1,0 +1,5 @@
+tittel: Fra kilde til observatør
+title: From source to observer
+kilde: Emma Alexander
+
+

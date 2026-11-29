@@ -1,1 +1,8 @@
+tittel: Historiens magi
+title: The magic of history
+kapittel: 3.1
+
 Historiens magi. Hvordan objekter gjenstander fra langt tilbake kan påvirke oss i dag.
+
+--- EN ---
+The magic of history. How objects from long ago can affect us today.

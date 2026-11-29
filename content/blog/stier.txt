@@ -1,2 +1,9 @@
 koordinater: 52.100681, 4.288522
 sted: Den Haag
+tittel: Stien gjennom enga
+title: The path through the meadow
+
+En smal sti i høyt gress, med en sidesti som går sin egen vei.
+
+--- EN ---
+A narrow path in tall grass, with a side path going its own way.

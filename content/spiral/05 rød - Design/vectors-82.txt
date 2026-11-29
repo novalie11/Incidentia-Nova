@@ -1,0 +1,8 @@
+tittel: Ikon: nøkkelhull-trekanten
+title: Icon: the keyhole triangle
+kapittel: 8.2
+
+Trekanten med stjerner, måne, fugl og nøkkelhull.
+
+--- EN ---
+The triangle with stars, moon, bird and keyhole.

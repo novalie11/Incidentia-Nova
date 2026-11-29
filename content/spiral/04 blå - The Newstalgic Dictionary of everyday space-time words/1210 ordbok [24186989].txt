@@ -1,1 +1,9 @@
-Kilde: no.pinterest.com/pin/43910165109954529
+kilde: no.pinterest.com/pin/43910165109954529
+tittel: Rosa ornament
+title: Pink ornament
+kapittel: 6.1
+
+Et rosa bakgrunnsmønster med virvler og stjerner, i gammel bloggstil.
+
+--- EN ---
+A pink background pattern with swirls and stars, in old blog style.

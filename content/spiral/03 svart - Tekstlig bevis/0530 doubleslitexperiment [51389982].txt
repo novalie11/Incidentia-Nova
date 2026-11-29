@@ -1,2 +1,8 @@
-tittel: doubleslitexperiment
-title: doubleslitexperiment
+tittel: Dobbeltspalte-eksperimentet
+title: The double-slit experiment
+kapittel: 4.1
+
+En skisse av dobbeltspalte-eksperimentet, der lys oppfører seg både som bølge og partikkel.
+
+--- EN ---
+A sketch of the double-slit experiment, where light behaves both as a wave and as a particle.

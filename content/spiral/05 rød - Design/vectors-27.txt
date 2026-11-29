@@ -1,0 +1,8 @@
+tittel: Ikon: &
+title: Icon: &
+kapittel: 7.1
+
+Et-tegnet i glitter som svart vektor.
+
+--- EN ---
+The glitter ampersand as a black vector.

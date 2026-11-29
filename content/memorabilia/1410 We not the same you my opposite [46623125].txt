@@ -1,1 +1,4 @@
+tittel: Mitt motsatte
+title: My opposite
+
 We not the same you my opposite

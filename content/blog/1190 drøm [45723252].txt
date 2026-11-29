@@ -1,3 +1,4 @@
-tittel: Drømmerapport
+tittel: Drøm: jordiske og himmelske parametere
+title: Dream: earthly and heavenly parameters
 
 Though earthly and heavenly parameters

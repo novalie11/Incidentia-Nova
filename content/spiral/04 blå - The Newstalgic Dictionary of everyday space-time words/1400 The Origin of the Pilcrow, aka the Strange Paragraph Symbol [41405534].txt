@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 type: ord
 lenke: https://www.smithsonianmag.com/arts-culture/the-origin-of-the-pilcrow-aka-the-strange-paragraph-symbol-8610683/
+kapittel: 7.1
 
 Skriveren i middelalderen som la inn røde overskrifter, store forbokstaver og avsnittstegnet ¶ (pilcrow) i håndskrifter. Fra latin ruber, «rød».
 

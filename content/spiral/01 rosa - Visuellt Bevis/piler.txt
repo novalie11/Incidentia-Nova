@@ -1,2 +1,10 @@
 koordinater: 52.103314, 4.289231
 sted: Den Haag
+tittel: Begge veier
+title: Both ways
+kapittel: 5.3
+
+Et skilt med piler i hver retning, grodd til med mose og alger. Det viser vei, men lar deg velge selv.
+
+--- EN ---
+A sign pointing in both directions, overgrown with moss and algae. It shows the way but leaves the choice to you.

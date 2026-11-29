@@ -1,0 +1,8 @@
+tittel: Et oppslag i en bok
+title: A book spread
+kapittel: 7.2
+
+Et oppslått kapittel med tett tekst om bilder og det levende.
+
+--- EN ---
+An open chapter of dense text on images and the living.

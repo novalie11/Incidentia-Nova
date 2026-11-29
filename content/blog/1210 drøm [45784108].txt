@@ -1,4 +1,9 @@
-tittel: Drømmerapport
+tittel: Sanndrømt
+title: She dreamt true
 
 Hun var sanndrømt
-E. Sa det om bestemoren sin 
+E. Sa det om bestemoren sin
+
+--- EN ---
+She dreamt true.
+E. said it about her grandmother.

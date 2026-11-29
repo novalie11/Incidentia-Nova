@@ -1,0 +1,8 @@
+tittel: Ikon: Y
+title: Icon: Y
+kapittel: 7.1
+
+Den slitte bokstaven Y som vektor.
+
+--- EN ---
+The worn letter Y as a vector.

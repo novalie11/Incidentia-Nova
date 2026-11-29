@@ -1,3 +1,7 @@
-tittel: Drømmerapport
+tittel: Drøm: lekebutikken
+title: Dream: the toy shop
 
 Lekebutikk der de hadde LPS slangen.
+
+--- EN ---
+A toy shop where they had the LPS snake.

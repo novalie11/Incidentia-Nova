@@ -1,2 +1,8 @@
-tittel: tpo kild333er
-title: tpo kild333er
+tittel: Personlig kildeliste
+title: Personal list of sources
+kapittel: 7.3
+
+En typografisk liste over kilder, med påskriften «Personlig – må ikke åpnes av andre enn mottakeren».
+
+--- EN ---
+A typographic list of sources, stamped "Personal – not to be opened by anyone but the recipient".

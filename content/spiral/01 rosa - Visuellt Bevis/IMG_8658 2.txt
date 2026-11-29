@@ -1,0 +1,8 @@
+tittel: Stjerner gjennom vinduet
+title: Stars through the window
+kapittel: 4.2
+
+En rad røde stjerner på en stripe, sett gjennom et vått vindu.
+
+--- EN ---
+A row of red stars on a stripe, seen through a wet window.

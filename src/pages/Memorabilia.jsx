@@ -1,3 +1,4 @@
+import SourceLine from '../components/SourceLine.jsx';
 import { memorabilia as c } from '../data/siteContent.js';
 import { BANDS } from '../data/archiveItems.js';
 import { memorabiliaItems } from '../data/loadContent.js';
@@ -26,6 +27,7 @@ export default function Memorabilia({ lang }) {
                 <blockquote key={e.id} className="gratitude__text" style={style}>
                   {e.title && <span className="gratitude__title mono">{tx(e.title, lang)}</span>}
                   {tx(e.text, lang)}
+                  <SourceLine year={e.year} credit={e.credit} link={e.link} lang={lang} />
                 </blockquote>
               );
             }
@@ -34,13 +36,14 @@ export default function Memorabilia({ lang }) {
                 {e.kind === 'video' ? (
                   <video src={e.src} muted loop autoPlay playsInline />
                 ) : (
-                  <img src={e.src} alt={e.title ? tx(e.title, lang) : ''} loading="lazy" decoding="async" />
+                  <img src={e.thumb || e.src} alt={e.title ? tx(e.title, lang) : ''} loading="lazy" decoding="async" />
                 )}
-                {(e.title || e.text || e.coords) && (
+                {(e.title || e.text || e.coords || e.year || e.credit || e.link) && (
                   <figcaption>
                     {e.title && <span className="mono">{tx(e.title, lang)}</span>}
                     {e.text && <span>{tx(e.text, lang)}</span>}
                     {e.coords && <PlaceLink coords={e.coords} place={e.place} lang={lang} compact />}
+                    <SourceLine year={e.year} credit={e.credit} link={e.link} lang={lang} />
                   </figcaption>
                 )}
               </figure>

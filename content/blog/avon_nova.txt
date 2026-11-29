@@ -1,0 +1,7 @@
+tittel: Avon
+title: Avon
+
+Et gyllent Avon-merke med et øye.
+
+--- EN ---
+A golden Avon badge with an eye.

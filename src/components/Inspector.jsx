@@ -98,6 +98,12 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
             </a>
           )}
 
+          {shown.credit && (
+            <p className="inspector__credit mono">
+              {lang === 'no' ? 'Kilde' : 'Source'}: {shown.credit}
+            </p>
+          )}
+
           {(shown.isWord || shown.isTerm) && (
             <p className="inspector__word mono">
               {shown.pos ? `${tx(shown.pos, lang)} · ` : ''}

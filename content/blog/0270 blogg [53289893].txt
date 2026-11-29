@@ -1,0 +1,7 @@
+tittel: Horoskop
+title: Horoscope
+
+Et utskrevet fødselshoroskop med dyrekretshjulet.
+
+--- EN ---
+A printed birth chart with the zodiac wheel.

@@ -1,0 +1,8 @@
+tittel: Ikon: avflassing
+title: Icon: peeling
+kapittel: 1.5
+
+Maling som flasser, tegnet som et mønster av hull.
+
+--- EN ---
+Peeling paint drawn as a pattern of holes.

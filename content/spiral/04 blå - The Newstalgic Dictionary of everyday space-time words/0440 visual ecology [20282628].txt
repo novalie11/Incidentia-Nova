@@ -4,6 +4,7 @@ norsk: Visuell økologi
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 5.3
 
 Hvordan bilder, tegn og overflater lever sammen i et miljø – byens visuelle økosystem. Også studiet av hvordan dyr bruker synet i sine omgivelser.
 

@@ -5,6 +5,7 @@ ordklasse: adjektiv
 class: adjective
 type: ord
 samme_som: Incandescent
+kapittel: 6.1
 
 Glødende av varme; lys som oppstår når noe blir varmt nok til å skinne, som glødetråden i en lyspære. I overført betydning: strålende, intens.
 

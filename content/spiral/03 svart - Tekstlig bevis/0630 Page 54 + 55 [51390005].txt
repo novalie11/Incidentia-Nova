@@ -1,2 +1,8 @@
-tittel: Page 54 + 55
-title: Page 54 + 55
+tittel: Graphic Events, s. 54–55
+title: Graphic Events, pp. 54–55
+kapittel: 1.5
+
+Oppslag fra «Graphic Events» med understrekninger i flere farger: grafikk som hendelser, ikke bare objekter.
+
+--- EN ---
+Spread from "Graphic Events" with underlining in several colours: graphics as events, not just objects.

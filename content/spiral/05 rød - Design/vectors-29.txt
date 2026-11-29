@@ -1,0 +1,8 @@
+tittel: Ikon: strek
+title: Icon: stroke
+kapittel: 1.4
+
+En enkelt, myk strek.
+
+--- EN ---
+A single, soft stroke.

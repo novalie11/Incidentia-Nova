@@ -4,6 +4,7 @@ norsk: Autopoiese
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 5.2
 
 Selvskaping: et system som hele tiden lager og fornyer seg selv, som en levende celle (Maturana og Varela). Her: skjønnhet som krystalliserer seg som en organisk helhet.
 

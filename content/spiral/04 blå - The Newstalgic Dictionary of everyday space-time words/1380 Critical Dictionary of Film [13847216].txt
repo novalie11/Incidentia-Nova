@@ -1,4 +1,8 @@
 tittel: Critical Dictionary of Film
 title: Critical Dictionary of Film
+kapittel: 7.2
 
-Forside/første side av PDF.
+Roberta E. Pearson og Philip Simpson (red.), «Critical Dictionary of Film and Television Theory».
+
+--- EN ---
+Roberta E. Pearson and Philip Simpson (eds.), "Critical Dictionary of Film and Television Theory".

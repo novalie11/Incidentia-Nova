@@ -1,1 +1,7 @@
+tittel: Mye siste og første
+title: Many lasts and firsts
+
 Mye siste og første, Nova
+
+--- EN ---
+Many lasts and firsts, Nova

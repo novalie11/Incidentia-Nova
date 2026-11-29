@@ -1,5 +1,9 @@
 tittel: Hauntology
 title: Hauntology
 lenke: https://en.wikipedia.org/wiki/Hauntology
+kapittel: 3.3
 
-Kilde: en.wikipedia.org/wiki/Hauntology
+Wikipedia-artikkelen om hauntologi.
+
+--- EN ---
+The Wikipedia article on hauntology.

@@ -1,0 +1,7 @@
+tittel: Det er månen
+title: It is the moon
+
+En barnebok om månen: «Det har bare vært menn på månen».
+
+--- EN ---
+A child's book about the moon: "Only men have been on the moon".

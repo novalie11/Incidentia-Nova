@@ -1,7 +1,6 @@
 import { useCallback, useMemo } from 'react';
 import { archiveItems } from './data/archiveItems.js';
 import { blogAsItems } from './data/loadContent.js';
-import Cursor from './components/Cursor.jsx';
 import { useHashRoute, useLang, useOrder, useStars, useViewport, navigate } from './lib/hooks.js';
 import Landing from './components/Landing.jsx';
 import Spiral from './components/Spiral.jsx';
@@ -80,7 +79,6 @@ export default function App() {
       {isStars && <StarsPrintSheet lang={lang} items={starItems} />}
       <Footer current={isLanding ? 'spiral' : route.view} lang={lang} setLang={setLang} />
       {isLanding && <Landing lang={lang} onEnter={() => navigate('/spiral')} />}
-      <Cursor />
     </>
   );
 }

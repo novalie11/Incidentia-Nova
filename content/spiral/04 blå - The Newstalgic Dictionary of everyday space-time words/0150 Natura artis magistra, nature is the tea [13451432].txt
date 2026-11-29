@@ -4,6 +4,7 @@ norsk: Naturen er kunstens læremester
 ordklasse: uttrykk
 class: phrase
 type: ord
+kapittel: 5.2
 
 Latin: «Naturen er kunstens læremester.»
 

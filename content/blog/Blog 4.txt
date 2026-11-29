@@ -1,0 +1,9 @@
+tittel: Kveld over byen
+title: Evening over the city
+år: 2025
+koordinater: 59.90193, 10.77750
+
+Utsikt over byen i solnedgang fra en sti med en søppelkasse.
+
+--- EN ---
+A view of the city at sunset from a path with a bin.

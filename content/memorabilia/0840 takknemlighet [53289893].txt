@@ -1,0 +1,7 @@
+tittel: Horoskop (II)
+title: Horoscope (II)
+
+Det utskrevne fødselshoroskopet.
+
+--- EN ---
+The printed birth chart.

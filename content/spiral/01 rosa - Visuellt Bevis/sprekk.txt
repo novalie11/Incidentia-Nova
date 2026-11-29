@@ -1,0 +1,8 @@
+tittel: Sprekk
+title: Crack
+kapittel: 1.1
+
+Sprekker i en lysegrønn flate, som linjene i en hånd.
+
+--- EN ---
+Cracks in a pale green surface, like the lines of a hand.

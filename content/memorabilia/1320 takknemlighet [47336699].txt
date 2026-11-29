@@ -1,0 +1,7 @@
+tittel: Der du er nå
+title: Where you are now
+
+Et rosa markert sitat om å være til stede der man er.
+
+--- EN ---
+A pink-highlighted quote about being present where you are.

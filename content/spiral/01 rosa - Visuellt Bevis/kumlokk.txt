@@ -1,0 +1,8 @@
+tittel: Kumlokk
+title: Manhole cover
+kapittel: 2.4
+
+Et kumlokk der mose har grodd i alle hullene.
+
+--- EN ---
+A manhole cover with moss growing in every hole.

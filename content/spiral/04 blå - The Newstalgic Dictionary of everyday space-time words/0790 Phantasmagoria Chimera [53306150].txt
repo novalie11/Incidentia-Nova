@@ -1,2 +1,6 @@
+tittel: Fantasmagori og kimære
+title: Phantasmagoria and chimera
+kapittel: 8.2
+
 Phantasmagoria
 Chimera

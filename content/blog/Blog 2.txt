@@ -1,0 +1,7 @@
+tittel: Nøkkelhullet lyser
+title: The keyhole shines
+
+En animasjon av nøkkelhull-trekanten som lyser i mørket, med en liten måne.
+
+--- EN ---
+An animation of the keyhole triangle glowing in the dark, with a small moon.

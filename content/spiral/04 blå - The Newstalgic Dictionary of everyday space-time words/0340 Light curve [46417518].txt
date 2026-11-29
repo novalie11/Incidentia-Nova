@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 ordbok: Light curve
 lenke: https://en.wikipedia.org/wiki/Light_curve
+kapittel: 4.2
 
 En graf over hvordan lysstyrken til et himmellegeme endrer seg over tid – brukt til å oppdage alt fra supernovaer til nye planeter.
 

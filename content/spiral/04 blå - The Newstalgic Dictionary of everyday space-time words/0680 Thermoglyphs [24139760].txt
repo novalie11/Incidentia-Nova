@@ -4,6 +4,7 @@ norsk: Termoglyfer
 ordklasse: substantiv
 class: noun
 type: ord
+kapittel: 5.1
 
 Nyord: tegn skrevet av varme og kulde – mønstre i frost, smeltespor og svidde flater.
 

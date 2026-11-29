@@ -5,6 +5,7 @@ ordklasse: substantiv
 class: noun
 type: ord
 samme_som: Entanglement
+kapittel: 4.1
 
 Kvantesammenfiltring: to partikler som henger sammen slik at det å måle den ene straks sier noe om den andre, uansett avstand. Også ting, mennesker og steder som ikke kan forstås hver for seg.
 

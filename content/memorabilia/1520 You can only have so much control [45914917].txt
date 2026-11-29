@@ -1,1 +1,4 @@
+tittel: Kontroll
+title: Control
+
 You can only have so much control

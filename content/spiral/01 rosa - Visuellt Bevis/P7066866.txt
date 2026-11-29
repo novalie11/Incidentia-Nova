@@ -1,0 +1,9 @@
+tittel: Tåke
+title: Mist
+år: 2024
+kapittel: 5.1
+
+Grå tåke med et svakt rosa lys.
+
+--- EN ---
+Grey mist with a faint pink light.

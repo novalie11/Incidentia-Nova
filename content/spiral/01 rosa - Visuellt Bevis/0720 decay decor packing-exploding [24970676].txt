@@ -2,6 +2,7 @@ tittel: Decay Decor — Packing / Exploding
 title: Decay Decor — Packing / Exploding
 koordinater: 52.104594, 4.286372
 sted: Den Haag
+kapittel: 5.1
 
 Visuelt bevis fra Decay Decor-arkivet. Graphic event: Packing / Exploding.
 

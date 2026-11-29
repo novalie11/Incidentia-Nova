@@ -1,2 +1,10 @@
 koordinater: 59.911056, 10.750447
 sted: Oslo
+tittel: Trekant
+title: Triangle
+kapittel: 1.2
+
+Et skilt der fargen har flasset av, så bare en hvit, sprukket trekant er igjen på muren.
+
+--- EN ---
+A sign whose paint has peeled away, leaving only a white, cracked triangle on the wall.
