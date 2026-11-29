@@ -6,9 +6,9 @@ export const ui = {
   dictionary: { no: 'Den Nystalgiske Ordboken', en: 'The Newstalgic Dictionary' },
   memorabilia: { no: 'Memorabilia', en: 'Memorabilia' },
   blog: { no: 'Blogg', en: 'Blog' },
-  stars: { no: 'Stjerner ★', en: 'Stars ★' },
-  giveStar: { no: '☆ Gi en stjerne', en: '☆ Give a star' },
-  starred: { no: '★ Stjernet – fjern', en: '★ Starred – remove' },
+  stars: { no: 'Stjerner', en: 'Stars' },
+  giveStar: { no: 'Gi en stjerne', en: 'Give a star' },
+  starred: { no: 'Stjernet – fjern', en: 'Starred – remove' },
   starNote: { no: 'Stjernene dine samles på siden «Stjerner», der du kan laste dem ned.', en: 'Your stars are collected on the «Stars» page, where you can download them.' },
   backToSpiral: { no: '← Tilbake til spiralen', en: '← Back to the spiral' },
   hint: {

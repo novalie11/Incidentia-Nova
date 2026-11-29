@@ -12,7 +12,7 @@
   --blue: #0013FF; /* accent */
   --red: #FF0000; /* accent */
   /* Typography — three faces */
-  --sc: 'EB Garamond SC', 'EB Garamond', Garamond, serif; /* small caps: labels, menu, headings */
+  --sc: 'EB Garamond', Garamond, serif; /* small caps: labels, menu, headings */
   --display: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif; /* italic: titles & ledes */
   --text: 'adobe-garamond-pro', 'Adobe Garamond Pro', 'AGaramondPro-Italic', 'EB Garamond', Garamond, serif; /* italic: running text */
   --sans: var(--text);
@@ -35,6 +35,7 @@ body,
 
 html,
 body {
+  font-synthesis: weight style; /* real small caps from the font, never fake ones */
   overflow: hidden; /* no browser scrollbar — the spiral is the scroll */
   background: var(--paper);
   color: var(--black);
@@ -1668,3 +1669,29 @@ body {
 .place__apps { list-style: none; margin: 0.5em 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .place__apps button[aria-current='true'] { color: var(--black); text-decoration: underline; }
 .place-link--compact { font-size: 11px; color: var(--blue); text-decoration: none; }
+
+/* ── «DU ER HER» cursor on every page ── */
+.has-du-er-her, .has-du-er-her * { cursor: none !important; }
+.du-er-her { position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none; opacity: 0; transition: opacity 0.2s; will-change: transform; }
+.du-er-her.is-on { opacity: 1; }
+.du-er-her img { display: block; height: auto; transform-origin: 12.5% 50%; transition: transform 0.15s var(--ease); }
+.du-er-her.is-over img { transform: scale(1.12); }
+.du-er-her.is-down img { transform: scale(0.92); }
+@media print { .du-er-her { display: none; } }
+
+/* ── Nova's own star ── */
+.star-icon { display: inline-block; vertical-align: -0.2em; object-fit: contain; }
+.star-icon--off { opacity: 0.28; filter: grayscale(1); }
+.asset__star { background: none !important; border: 0 !important; padding: 0 !important; line-height: 0; }
+.asset__star .star-icon { width: 26px; height: 26px; filter: drop-shadow(0 0 2px #fff); }
+.star-btn { display: inline-flex; align-items: center; gap: 8px; }
+.star-btn .star-icon { width: 22px; height: 22px; }
+.star-btn.is-on .star-icon { filter: drop-shadow(0 0 1.5px #fff); }
+.stars-panel__count .star-icon, .star-card__star .star-icon, .footer__link .star-icon { width: 1.15em; height: 1.15em; }
+.star-toggle { all: unset; position: absolute; top: 8px; right: 8px; z-index: 2; line-height: 0; padding: 4px; border-radius: 50%; background: rgba(255,255,255,0.85); opacity: 0; transition: opacity 0.2s; }
+.post:hover .star-toggle, .star-toggle.is-on, .star-toggle:focus-visible { opacity: 1; }
+.star-toggle:hover .star-icon--off { opacity: 0.6; filter: none; }
+@media (hover: none) { .star-toggle { opacity: 1; } }
+.post { position: relative; }
+.post .star-toggle img.star-icon { width: 22px !important; height: 22px !important; max-width: none; border: 0 !important; margin: 0 !important; padding: 0 !important; box-shadow: none !important; background: none !important; display: block; }
+.post .star-toggle { width: 22px; height: 22px; }

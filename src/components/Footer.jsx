@@ -1,5 +1,6 @@
 import { t } from '../i18n.js';
 import LangToggle from './LangToggle.jsx';
+import StarIcon from './StarIcon.jsx';
 
 const LINKS = [
   ['spiral', '/spiral'],
@@ -23,6 +24,7 @@ export default function Footer({ current, lang, setLang }) {
             aria-current={current === key ? 'page' : undefined}
           >
             {t(key, lang)}
+            {key === 'stars' && <> <StarIcon /></>}
           </a>
         ))}
       </nav>

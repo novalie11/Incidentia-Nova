@@ -340,4 +340,8 @@ const sampleItems = [
  */
 export const usingOwnArchive = content.items.length > 0;
 export const archiveItems = usingOwnArchive ? content.items : sampleItems;
-export const BANDS = usingOwnArchive ? { ...content.bands } : SAMPLE_BANDS;
+export const BANDS = {
+  ...(usingOwnArchive ? content.bands : SAMPLE_BANDS),
+  // blog posts that a visitor has starred, shown in «Mitt stjernesystem»
+  blog: { color: '#FF9AD5', label: { no: 'Blogg', en: 'Blog' } },
+};

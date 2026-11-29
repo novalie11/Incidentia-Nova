@@ -4,7 +4,7 @@ import { t, tx, locale } from '../i18n.js';
 import { useStars } from '../lib/hooks.js';
 import AssetView from './AssetView.jsx';
 import PlaceLink from './PlaceLink.jsx';
-import LangToggle from './LangToggle.jsx';
+import StarIcon from './StarIcon.jsx';
 
 const mod = (k, n) => ((k % n) + n) % n;
 
@@ -22,7 +22,7 @@ function StarButton({ item, lang }) {
   return (
     <section className="star-box">
       <button type="button" className={`btn star-btn ${on ? 'is-on' : ''}`} onClick={() => toggle(item.id)} aria-pressed={on}>
-        {t(on ? 'starred' : 'giveStar', lang)}
+        <StarIcon off={!on} /> {t(on ? 'starred' : 'giveStar', lang)}
       </button>
       <p className="star-box__note">
         {t('starNote', lang)} <a href="#/stars">{t('stars', lang)}</a>
@@ -52,7 +52,7 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
 
   if (!shown) return <aside className="inspector" aria-hidden="true" />;
 
-  const band = BANDS[shown.band];
+  const band = BANDS[shown.band] || { color: '#FF9AD5', label: { no: 'Blogg', en: 'Blog' } };
   const list = items || archiveItems; // follows the visitor's own order along the spiral
   const N = list.length;
   const index = list.findIndex((i) => i.id === shown.id);
@@ -71,7 +71,6 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
         <span className="inspector__index mono">
           {String(index + 1).padStart(3, '0')} / {String(N).padStart(3, '0')}
         </span>
-        <LangToggle lang={lang} setLang={setLang} size="lg" />
         <button type="button" className="inspector__close" onClick={onClose} aria-label={t('close', lang)}>
           ×
         </button>

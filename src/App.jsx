@@ -1,5 +1,7 @@
 import { useCallback, useMemo } from 'react';
 import { archiveItems } from './data/archiveItems.js';
+import { blogAsItems } from './data/loadContent.js';
+import Cursor from './components/Cursor.jsx';
 import { useHashRoute, useLang, useOrder, useStars, useViewport, navigate } from './lib/hooks.js';
 import Landing from './components/Landing.jsx';
 import Spiral from './components/Spiral.jsx';
@@ -31,7 +33,7 @@ export default function App() {
   const order = useOrder(archiveItems);
   const stars = useStars();
   const vp = useViewport();
-  const byId = useMemo(() => Object.fromEntries(archiveItems.map((i) => [i.id, i])), []);
+  const byId = useMemo(() => Object.fromEntries([...archiveItems, ...blogAsItems].map((i) => [i.id, i])), []);
   const starItems = stars.ids.map((id) => byId[id]).filter(Boolean);
   const isStars = route.view === 'stars';
   const list = isStars ? starItems : order.ordered;
@@ -58,6 +60,7 @@ export default function App() {
         items={order.ordered}
         onMove={order.move}
         onResetOrder={order.isCustom ? order.reset : null}
+        onBackground={closeAsset}
       />
       {/* «Mitt stjernesystem»: the visitor's own spiral of starred blocks, which they can rearrange */}
       <Spiral
@@ -69,6 +72,7 @@ export default function App() {
         items={starItems}
         onMove={stars.move}
         repeat={false}
+        onBackground={closeAsset}
         side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} />}
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
@@ -76,6 +80,7 @@ export default function App() {
       {isStars && <StarsPrintSheet lang={lang} items={starItems} />}
       <Footer current={isLanding ? 'spiral' : route.view} lang={lang} setLang={setLang} />
       {isLanding && <Landing lang={lang} onEnter={() => navigate('/spiral')} />}
+      <Cursor />
     </>
   );
 }
