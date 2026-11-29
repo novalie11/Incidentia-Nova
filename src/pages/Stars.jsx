@@ -3,6 +3,7 @@ import { BANDS } from '../data/archiveItems.js';
 import { tx, locale } from '../i18n.js';
 import { useStars } from '../lib/hooks.js';
 import AssetView from '../components/AssetView.jsx';
+import StarIcon, { STAR_SRC } from '../components/StarIcon.jsx';
 
 const c = {
   kicker: { no: '05 — Stjerner', en: '05 — Stars' },
@@ -15,8 +16,8 @@ const c = {
 
 const L = {
   empty: {
-    no: 'Du har ingen stjerner ennå. Åpne et element på spiralen og trykk «☆ Gi en stjerne».',
-    en: 'You have no stars yet. Open an element on the spiral and press «☆ Give a star».',
+    no: 'Du har ingen stjerner ennå. Åpne et element på spiralen og trykk «Gi en stjerne». Du kan også gi stjerner til innlegg i bloggen.',
+    en: 'You have no stars yet. Open an element on the spiral and press «Give a star». You can also star posts on the blog.',
   },
   pdf: { no: 'Last ned PDF', en: 'Download PDF' },
   jpg: { no: 'Last ned JPG', en: 'Download JPG' },
@@ -57,6 +58,7 @@ function wrap(ctx, text, maxWidth) {
 
 /** Draws the stars as one poster (JPG): a grid of the blocks with their titles. */
 async function makeJpg(items, lang) {
+  const starImg = await loadImage(STAR_SRC).catch(() => null);
   const W = 2400, pad = 120, cols = items.length > 8 ? 4 : 3, gap = 48;
   const cell = (W - pad * 2 - gap * (cols - 1)) / cols;
   const rows = Math.ceil(items.length / cols);
@@ -95,9 +97,7 @@ async function makeJpg(items, lang) {
       ctx.font = 'italic 40px Baskerville, "Libre Baskerville", serif';
       wrap(ctx, tx(it.text, lang), cell - 80).slice(0, 9).forEach((l, n) => ctx.fillText(l, x + 44, y + 80 + n * 52));
     }
-    ctx.fillStyle = '#FF00B3';
-    ctx.font = '30px serif';
-    ctx.fillText('★', x, y + cell + 44);
+    if (starImg) ctx.drawImage(starImg, x, y + cell + 16, 32, 32);
     ctx.fillStyle = '#000000';
     ctx.font = 'italic 30px Baskerville, "Libre Baskerville", serif';
     wrap(ctx, tx(it.title, lang), cell - 44).slice(0, 2).forEach((l, n) => ctx.fillText(l, x + 40, y + cell + 44 + n * 36));
@@ -147,7 +147,7 @@ export function StarsPanel({ lang, items, compact }) {
       <p className="story-nav__kicker mono">{tx(c.kicker, lang)}</p>
       <h2 className="stars-panel__title">{tx(c.title, lang)}</h2>
       {!compact && <p className="story-nav__intro stars-panel__intro">{tx(c.subtitle, lang)}</p>}
-      <p className="mono stars-panel__count">★ {L.count[lang](items.length)}</p>
+      <p className="mono stars-panel__count"><StarIcon /> {L.count[lang](items.length)}</p>
       {items.length === 0 ? (
         <p className="story-nav__intro stars-panel__intro">{tx(L.empty, lang)}</p>
       ) : (
@@ -179,7 +179,7 @@ export function StarsPrintSheet({ lang, items }) {
               <AssetView item={it} lang={lang} variant="full" />
             </div>
             <figcaption>
-              <span className="star-card__star">★</span>
+              <span className="star-card__star"><StarIcon /></span>
               <span className="star-card__title">{tx(it.title, lang)}</span>
               {it.chapter && (
                 <span className="mono star-card__chapter">

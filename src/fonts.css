@@ -1,0 +1,16 @@
+/* EB Garamond, full version (octaviopardo/EBGaramond12, SIL OFL – see fonts/OFL-EBGaramond.txt).
+   Unlike the Google/Fontsource subset it keeps the real small caps (smcp/c2sc), also for æ ø å Æ Ø Å. */
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('./fonts/EBGaramond-Regular.woff2') format('woff2');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('./fonts/EBGaramond-Italic.woff2') format('woff2');
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}

@@ -28,7 +28,8 @@ const spiralMedia = import.meta.glob('/content/spiral/**/*.{jpg,jpeg,png,gif,web
   import: 'default',
 });
 const spiralText = import.meta.glob('/content/spiral/**/*.{txt,TXT,md}', { eager: true, query: '?raw', import: 'default' });
-const landingMedia = import.meta.glob('/content/landing/*.{jpg,jpeg,png,gif,webp,avif,svg,JPG,JPEG,PNG,GIF,WEBP}', {
+// the cursor («DU ER HER…») and the star («decayed star…») are not landing images – they are made into src/assets/
+const landingMedia = import.meta.glob(['/content/landing/*.{jpg,jpeg,png,gif,webp,avif,svg,JPG,JPEG,PNG,GIF,WEBP}', '!**/DU ER HER*', '!**/decayed*'], {
   eager: true,
   query: '?url',
   import: 'default',
@@ -491,5 +492,24 @@ export const dictionaryWords = (() => {
 })();
 export const memorabiliaItems = loadMemorabilia();
 export const blogItems = loadBlog();
+// The same blog posts in the shape of spiral items, so they can be starred and shown in «Mitt stjernesystem»
+export const blogAsItems = blogItems.map((p, i) => {
+  const isMedia = p.kind === 'image' || p.kind === 'video';
+  const label = { no: p.kind === 'dream' ? 'Drømmerapport' : 'Blogg', en: p.kind === 'dream' ? 'Dream report' : 'Blog' };
+  return {
+    id: `blogg-${p.id}`,
+    blogId: p.id,
+    isBlog: true,
+    type: isMedia ? p.kind : 'text',
+    src: p.src,
+    band: 'blog',
+    title: p.title || label,
+    text: isMedia ? undefined : p.text || { no: '', en: '' },
+    description: isMedia ? p.text : undefined,
+    coords: p.coords,
+    place: p.place,
+    order: i,
+  };
+});
 export const landingVideoFromFolder = Object.keys(landingVideo).sort(natural).map((k) => landingVideo[k])[0] || null;
 export const landingFromFolder = Object.keys(landingMedia).sort(natural).map((k) => landingMedia[k])[0] || null;

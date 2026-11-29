@@ -4,6 +4,7 @@ import { t, tx } from '../i18n.js';
 import { readStore, useStars, useViewport, writeStore } from '../lib/hooks.js';
 import AssetView from './AssetView.jsx';
 import StoryNav from './StoryNav.jsx';
+import StarIcon from './StarIcon.jsx';
 import DraftingGrid from './DraftingGrid.jsx';
 
 /**
@@ -139,7 +140,7 @@ function ribbon(f, t0, t1, widthAt, dt = 0.04) {
   return `M${left.join('L')}L${right.reverse().join('L')}Z`;
 }
 
-export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null }) {
+export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null }) {
   const N = items.length;
   const vp = useViewport();
   const stars = useStars();
@@ -441,6 +442,12 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       className={`spiral-stage ${active ? '' : 'is-hidden'} ${settling ? 'is-settling' : ''}`}
       ref={stageRef}
       onPointerDown={onStagePointerDown}
+      onClick={(e) => {
+        // a click on the white paper behind the spiral closes the sidebar
+        if (!inspectorOpen || !onBackground) return;
+        if (e.target.closest('.asset, button, a, nav, aside, .story-nav, .story-bar, .stars-panel')) return;
+        onBackground();
+      }}
     >
       <DraftingGrid variant="spiral" />
 
@@ -504,7 +511,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 title={tx(item.title, lang)}
               >
                 <AssetView item={item} lang={lang} size={size} />
-                {stars.has(item.id) && <span className="asset__star" aria-label="★">★</span>}
+                {stars.has(item.id) && <span className="asset__star"><StarIcon /></span>}
                 {size > 80 && item.type !== 'image' && item.type !== 'text' && (
                   <span className="asset__badge mono">{item.type === 'gif' ? 'GIF' : 'SCR'}</span>
                 )}

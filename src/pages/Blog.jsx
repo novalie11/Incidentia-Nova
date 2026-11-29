@@ -4,6 +4,8 @@ import { blogItems } from '../data/loadContent.js';
 import { tx, locale } from '../i18n.js';
 import SubPage from '../components/SubPage.jsx';
 import PlaceLink from '../components/PlaceLink.jsx';
+import { StarToggle } from '../components/StarIcon.jsx';
+import { useStars } from '../lib/hooks.js';
 
 const ACCENTS = ['#FF00B3', '#00FF00', '#0013FF', '#000000', '#FF0000'];
 
@@ -17,6 +19,8 @@ const fmt = (iso, lang) => {
 
 /** Posts come from content/blog/ (images, blog texts and dream reports). Falls back to siteContent.js. */
 function FolderPosts({ lang }) {
+  const stars = useStars();
+  const star = (p) => <StarToggle on={stars.has(`blogg-${p.id}`)} onToggle={() => stars.toggle(`blogg-${p.id}`)} lang={lang} />;
   return (
     <div className="blog-grid">
       {blogItems.map((p, i) => {
@@ -24,6 +28,7 @@ function FolderPosts({ lang }) {
         if (p.kind === 'image' || p.kind === 'video') {
           return (
             <figure key={p.id} className="post post--image" style={style}>
+              {star(p)}
               {p.kind === 'video' ? (
                 <video src={p.src} muted loop autoPlay playsInline />
               ) : (
@@ -42,6 +47,7 @@ function FolderPosts({ lang }) {
         if (p.kind === 'dream' || p.title) {
           return (
             <article key={p.id} className={`post post--diary ${p.kind === 'dream' ? 'post--dream' : ''}`} style={style}>
+              {star(p)}
               {p.title && <span className="mono post__label">{tx(p.title, lang)}</span>}
               <p>{p.text ? tx(p.text, lang) : ''}</p>
             </article>
@@ -49,6 +55,7 @@ function FolderPosts({ lang }) {
         }
         return (
           <blockquote key={p.id} className="post post--fragment" style={style}>
+            {star(p)}
             {p.text ? tx(p.text, lang) : ''}
           </blockquote>
         );

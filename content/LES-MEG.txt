@@ -160,3 +160,14 @@ Skriv koordinatene øverst i tekstfilen ved siden av bildet, så kan de besøken
 • Koordinatene finner du i Apple Kart / Google Maps (høyreklikk eller hold inne på et punkt).
 • 65 bilder har allerede fått koordinater fra GPS-dataene i fotografiene dine.
 • Fungerer også i content/blog/ og content/memorabilia/.
+
+13. MARKØR, STJERNE OG BILDESTØRRELSE (NYTT)
+--------------------------------------------
+• «DU ER HER»-markøren og stjernen lages fra filene i content/landing/
+  («DU ER HER CURSOR_nor.png» og «decayed star.png»). Nettsiden bruker små kopier
+  i src/assets/ (cursor-du-er-her.png og stjerne.png). Bytter du ut originalene,
+  be Claude lage nye kopier – eller erstatt filene i src/assets/ selv.
+• Alle bilder er skalert ned til maks 2500 px bredde. Nye bilder bør også
+  holdes under 2500 px.
+• Blogginnlegg kan få stjerne (stjernen øverst til høyre på innlegget) og vises
+  da i «Mitt stjernesystem», der rekkefølgen endres ved å dra elementene.
