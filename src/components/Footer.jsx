@@ -14,7 +14,7 @@ const LINKS = [
 export default function Footer({ current, lang, setLang }) {
   return (
     <footer className="footer">
-      <nav className="footer__nav" aria-label="NOVA COSMOGRAFIA">
+      <nav className="footer__nav" aria-label="INCIDENTIA NOVA">
         {LINKS.map(([key, path]) => (
           <a
             key={key}
