@@ -13,8 +13,8 @@ export default function SubPage({ content, lang, wide = false, children }) {
           {t('backToSpiral', lang)}
         </a>
         <header className="subpage__head">
-          <p className="kicker mono">{tx(content.kicker, lang)}</p>
-          <h1>{tx(content.title, lang)}</h1>
+          {content.kicker && <p className="kicker mono">{tx(content.kicker, lang)}</p>}
+          <h1 className={content.titleSans ? 'subpage__title--sans' : undefined}>{tx(content.title, lang)}</h1>
           {content.subtitle && <p className="subpage__subtitle">{tx(content.subtitle, lang)}</p>}
         </header>
         {children}

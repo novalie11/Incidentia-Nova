@@ -1,4 +1,6 @@
-tittel: Kontroll
-title: Control
 
+
+Det er en grense for hvor mye kontroll du kan ha
+
+--- EN ---
 You can only have so much control

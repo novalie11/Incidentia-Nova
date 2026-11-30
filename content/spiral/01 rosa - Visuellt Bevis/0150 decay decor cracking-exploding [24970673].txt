@@ -4,6 +4,7 @@ koordinater: 59.907769, 10.785119
 sted: Oslo
 kapittel: 1.1
 størrelse: L
+lenke: https://www.are.na/nova-lie/decay-decor
 
 Visuelt bevis fra Decay Decor-arkivet.
 

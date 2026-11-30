@@ -1,4 +1,3 @@
-tittel: Snegle og navn
 år: 2026
 
 

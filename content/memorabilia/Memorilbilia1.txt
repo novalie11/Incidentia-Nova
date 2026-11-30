@@ -1,7 +1,3 @@
-tittel: Ansikter i bladverket
-title: Faces in the foliage
 
-Et gammelt, forvitret fotografi der ansikter og planter flyter sammen.
 
---- EN ---
-An old, weathered photograph where faces and plants blend together.
+

@@ -1,5 +1,5 @@
 /**
- * NOVA COSMOGRAFIA — content for the landing page and the four sub-pages.
+ * INCIDENTIA NOVA — content for the landing page and the four sub-pages.
  * Every visible text is a { no, en } pair so the NO / EN toggle works everywhere.
  * Images can be data URIs (placeholders) or paths into /public, e.g. '/archive/blog-01.jpg'.
  */
@@ -17,33 +17,34 @@ export const LANDING_VIDEO = landingVideoFromFolder || '';
 /* ───────────────────────────── Information ───────────────────────────── */
 export const information = {
   kicker: { no: '01 — Informasjon', en: '01 — Information' },
-  title: { no: 'Om NOVA COSMOGRAFIA', en: 'About NOVA COSMOGRAFIA' },
+  title: { no: 'Om INCIDENTIA NOVA', en: 'About INCIDENTIA NOVA' },
   subtitle: {
     no: 'En levende indeks og en tegneplate: en kosmografi over vanlige ting.',
     en: 'A living index and a drawing board: a cosmography of ordinary things.',
   },
   about: [
     {
-      no: 'NOVA COSMOGRAFIA samler bilder, skjermbilder, loops og tekstfragmenter langs en logaritmisk spiral – den samme kurven som former snegleskall, galakser og minnets langsomme tilbakekomst. Rull innover for å gå dypere; rull utover for å se hvor langt du har kommet.',
-      en: 'NOVA COSMOGRAFIA gathers images, screenshots, loops and text fragments along a logarithmic spiral — the same curve that shapes seashells, galaxies and the slow return of memory. Scroll inward to go deeper; scroll outward to see how far you have come.',
+      no: 'INCIDENTIA NOVA samler bilder, skjermbilder, loops og tekstfragmenter langs en logaritmisk spiral – den samme kurven som former snegleskall, galakser og minnets langsomme tilbakekomst. Rull innover for å gå dypere; rull utover for å se hvor langt du har kommet.',
+      en: 'INCIDENTIA NOVA gathers images, screenshots, loops and text fragments along a logarithmic spiral — the same curve that shapes seashells, galaxies and the slow return of memory. Scroll inward to go deeper; scroll outward to see how far you have come.',
     },
     {
       no: 'Prosjektet er forankret i Oslo og i begrepet nystalgi: lengselen etter en nåtid mens den fortsatt pågår. Spiralen fortelles i åtte kapitler – fra visuelt bevis og vandring, via tid, romtid, natur, glamour og kopi, til magi og drøm. Fargene viser hvilken del av indeksen et element kommer fra; inne i hvert kapittel blandes de, så bevisene møter hverandre.',
       en: 'The project is rooted in Oslo and in the notion of newstalgia: a longing for the present while it is still happening. The spiral is told in eight chapters – from visual evidence and walking, through time, space-time, nature, glamour and copy, to magic and dream. The colours show which part of the index an element comes from; inside each chapter they are mixed, so the pieces of evidence meet one another.',
     },
     {
-      no: 'NOVA COSMOGRAFIA er en indeks snarere enn et arkiv. Et arkiv bevarer; en indeks peker. Elementene her er spor og henvisninger – til steder i Oslo, til tekster, til fotografier og til samlingene på Are.na – ordnet slik at de kan slås opp, kobles sammen og leses i en ny rekkefølge. Spiralen er registeret, kapitlene er oppslagsordene, og hvert spor peker videre, slik en sprekk peker mot frosten som laget den.',
-      en: 'NOVA COSMOGRAFIA is an index rather than an archive. An archive preserves; an index points. The elements here are traces and references – to places in Oslo, to texts, to photographs and to the collections on Are.na – arranged so they can be looked up, connected and read in a new order. The spiral is the register, the chapters are the headwords, and every trace points onward, the way a crack points to the frost that made it.',
+      no: 'INCIDENTIA NOVA er en indeks snarere enn et arkiv. Et arkiv bevarer; en indeks peker. Elementene her er spor og henvisninger – til steder i Oslo, til tekster, til fotografier og til samlingene på Are.na – ordnet slik at de kan slås opp, kobles sammen og leses i en ny rekkefølge. Spiralen er registeret, kapitlene er oppslagsordene, og hvert spor peker videre, slik en sprekk peker mot frosten som laget den.',
+      en: 'INCIDENTIA NOVA is an index rather than an archive. An archive preserves; an index points. The elements here are traces and references – to places in Oslo, to texts, to photographs and to the collections on Are.na – arranged so they can be looked up, connected and read in a new order. The spiral is the register, the chapters are the headwords, and every trace points onward, the way a crack points to the frost that made it.',
     },
   ],
   howTo: {
     title: { no: 'Slik navigerer du', en: 'How to navigate' },
     items: [
       { no: 'Rull med musehjulet (eller sveip på mobil) for å reise gjennom spiralen, kapittel for kapittel.', en: 'Scroll the mouse wheel (or swipe on a phone) to travel through the spiral, chapter by chapter.' },
+      { no: 'Piltastene → og ← går til neste og forrige element.', en: 'The arrow keys → and ← go to the next and previous element.' },
       { no: 'Hold musen over et element for å se det større.', en: 'Hover over an element to see it larger.' },
       { no: 'Klikk på et element for å åpne det i sidepanelet, med beskrivelse, kilde og sted.', en: 'Click an element to open it in the side panel, with its description, source and place.' },
       { no: 'Har et bilde et sted (⌖), kan du åpne det i kart-appen din og finne stedet i virkeligheten.', en: 'If an image has a place (⌖), you can open it in your map app and find the spot in real life.' },
-      { no: 'Gi elementer en stjerne – de samles i din egen spiral under «Stjerner».', en: 'Give elements a star – they gather in a spiral of your own under «Stars».' },
+      { no: 'Gi elementer en stjerne – de samles i din egen spiral under «Stjerner». Der kan du dra dem i ny rekkefølge, gjøre dem større eller mindre med + og −, og lagre spiralen som bilde.', en: 'Give elements a star – they gather in a spiral of your own under «Stars». There you can drag them into a new order, make them bigger or smaller with + and −, and save the spiral as an image.' },
       { no: 'Knappen øverst til venstre viser eller skjuler fortellingen.', en: 'The button at the top left shows or hides the story.' },
       { no: 'Bytt mellom norsk og engelsk med NO / EN-knappen.', en: 'Switch between Norwegian and English with the NO / EN button.' },
     ],
@@ -198,28 +199,8 @@ export const dictionary = {
 
 /* ───────────────────────────── Memorabilia ───────────────────────────── */
 export const memorabilia = {
-  kicker: { no: '03 — Memorabilia', en: '03 — Memorabilia' },
-  title: { no: 'Ode til dem som kom før', en: 'Ode to Those Who Came Before' },
-  subtitle: {
-    no: 'Takknemlighet – for dem som kom før, for flaks og for hverdagens små gaver.',
-    en: 'Gratitude – for those who came before, for luck, and for the small gifts of every day.',
-  },
-  ode: {
-    no: [
-      'For hendene som skrelte poteter i det gule lyset,',
-      'for frakkene som fortsatt henger i gangen i hodene våre,',
-      'for radiostemmene, bussbillettene, de bulkete kjelene –',
-      'vi tar vare på dere her, på den langsomme siden av tiden,',
-      'der ingenting kastes, bare brettes.',
-    ],
-    en: [
-      'For the hands that peeled potatoes in the yellow light,',
-      'for the coats still hanging in the hallway of our heads,',
-      'for the radio voices, the bus tickets, the dented pots —',
-      'we keep you here, on the slow side of time,',
-      'where nothing is thrown away, only folded.',
-    ],
-  },
+  title: { no: 'Memorabilia', en: 'Memorabilia' },
+  titleSans: true, // the heading in Helvetica Neue, like the blog
   entries: [
     {
       id: 'mormor',
@@ -296,12 +277,8 @@ export const memorabilia = {
 
 /* ───────────────────────────────── Blog ───────────────────────────────── */
 export const blog = {
-  kicker: { no: '04 — Blogg', en: '04 — Blog' },
-  title: { no: 'Dagbok & fragmenter', en: 'Diary & Fragments' },
-  subtitle: {
-    no: 'Bilder, tekstbiter og drømmerapporter fra hverdagen rundt indeksen.',
-    en: 'Images, text fragments and dream reports from the everyday life around the index.',
-  },
+  title: { no: 'Blogg', en: 'Blog' },
+  titleSans: true, // the heading in Helvetica Neue, not the italic serif
   // kind: 'image' | 'diary' | 'fragment'
   posts: [
     {

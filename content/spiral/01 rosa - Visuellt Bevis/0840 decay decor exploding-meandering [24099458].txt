@@ -1,6 +1,7 @@
 tittel: Decay Decor
 title: Decay Decor
 kapittel: 1.3
+lenke: https://www.are.na/nova-lie/decay-decor
 
 Visuelt bevis fra Decay Decor-arkivet.
 
