@@ -1,8 +1,3 @@
-tittel: Effect
-title: Effect
 kapittel: 7.1
 
-Ordet «Effect» i gammel, ornamentert skrift.
 
---- EN ---
-The word "Effect" in old, ornamented type.

@@ -1,5 +1,6 @@
 tittel: Mye siste og første
 title: Many lasts and firsts
+kilde: Pappa sa det til meg
 
 Mye siste og første, Nova
 

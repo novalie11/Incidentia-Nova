@@ -1,8 +1,10 @@
 tittel: Arboglyf (I)
 title: Arboglyph (I)
 kapittel: 5.2
+sted: Vår Frelsers Gravlund
+koordinater: 59.92154906967991, 10.744101438946414
 
-Initialer og tegn skåret inn i barken på et tre – et arkiv som vokser.
+Initialer og tegn skåret inn i barken på et tre.
 
 --- EN ---
-Initials and signs carved into the bark of a tree – an archive that grows.
+Initials and signs carved into the bark of a tree.

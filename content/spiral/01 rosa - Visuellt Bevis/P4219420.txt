@@ -1,9 +1,9 @@
-tittel: Spøkelsesvinger
-title: Ghost wings
+tittel: Klistremerke med sølv spraymaling
 år: 2025
 kapittel: 1.2
+koordinater: 59.911094447877204, 10.801222867818677
 
-Avtrykket etter et klistremerke med vinger som er revet av.
+Avtrykket etter et klistremerke med øyne.
 
 --- EN ---
-The imprint of a winged sticker that has been torn off.
+The imprint of a sticker of eyes.

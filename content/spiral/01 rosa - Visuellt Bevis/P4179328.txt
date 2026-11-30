@@ -1,9 +1,7 @@
-tittel: Oppslagstavla
-title: The noticeboard
+tittel: Kollasj
+title: Collage
 år: 2025
 kapittel: 7.2
+sted: Hjemme
 
-Bilder, klistremerker og et sprukket hologram bak glass.
 
---- EN ---
-Pictures, stickers and a cracked hologram behind glass.

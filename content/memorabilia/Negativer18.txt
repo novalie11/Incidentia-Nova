@@ -1,7 +1,2 @@
-tittel: Negativ: på sykkel
-title: Negative: on a bike
 
-Et barn på en trehjulssykkel på en stor plass.
 
---- EN ---
-A child on a tricycle in a large square.

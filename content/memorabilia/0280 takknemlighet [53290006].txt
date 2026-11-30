@@ -1,4 +1,3 @@
-tittel: Lysspor
-title: Light trails
+
 
 

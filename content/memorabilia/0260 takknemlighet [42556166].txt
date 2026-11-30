@@ -1,5 +1,4 @@
-tittel: Fødselstid
-title: Time of birth
+
 
 
 

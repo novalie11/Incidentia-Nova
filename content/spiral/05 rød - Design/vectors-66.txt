@@ -1,8 +1,3 @@
-tittel: This
-title: This
 kapittel: 7.1
 
-Ordet «This» i slitt trykkbokstav.
 
---- EN ---
-The word "This" in worn letterpress type.

@@ -1,8 +1,3 @@
-tittel: Ikon: sky
-title: Icon: cloud
 kapittel: 5.1
 
-En enkel sky.
 
---- EN ---
-A simple cloud.

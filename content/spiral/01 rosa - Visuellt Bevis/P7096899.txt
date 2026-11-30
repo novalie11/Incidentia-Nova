@@ -2,6 +2,8 @@ tittel: Flekker på rekkverket
 title: Spots on the railing
 år: 2024
 kapittel: 1.3
+sted: Haringkade 125
+koordinater: 52.10470932124708, 4.284565591695247
 
 Mørke flekker på et grått rekkverk, med et lite klistremerke i midten.
 

@@ -1,8 +1,3 @@
-tittel: Vinger i skyggen
-title: Wings in the shadow
 år: 2024
 
-Løvskygger på en betongvegg, og en lysflekk formet som vinger.
 
---- EN ---
-Leaf shadows on a concrete wall, and a patch of light shaped like wings.

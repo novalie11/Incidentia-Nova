@@ -1,7 +1,3 @@
-tittel: Et parallakse-diorama
-title: A parallax diorama
 
-Den rosa tittelen «A Multi-Layered Parallax Diorama with the Sky & All It's Stars in the Background».
 
---- EN ---
-The pink title "A Multi-Layered Parallax Diorama with the Sky & All It's Stars in the Background".
+

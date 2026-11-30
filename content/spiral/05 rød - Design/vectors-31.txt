@@ -1,8 +1,3 @@
-tittel: Å holde meg i noe
-title: To hold on to something
 kapittel: 3.4
 
-Gammel skråskrift: «å holde meg i noe!»
 
---- EN ---
-Old italic script: "å holde meg i noe!" (to hold on to something!).

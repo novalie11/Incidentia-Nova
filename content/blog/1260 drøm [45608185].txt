@@ -1,5 +1,5 @@
-tittel: Drøm: lekebutikken
-title: Dream: the toy shop
+tittel: Drøm
+title: Dream
 
 Lekebutikk der de hadde LPS slangen.
 

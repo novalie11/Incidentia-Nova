@@ -1,7 +1,3 @@
-tittel: Vennskap (skjema)
-title: Friendship (form)
 
-Et utfylt arbeidsark om vennskap fra barneskolen.
 
---- EN ---
-A filled-in worksheet about friendship from primary school.
+

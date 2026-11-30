@@ -1,7 +1,3 @@
-tittel: Dikt etter Georg Trakl
-title: Poem after Georg Trakl
+tittel: Jon Fosse – Dikt i samling
 
-Et nynorsk dikt etter Georg Trakl i en oppslått bok.
 
---- EN ---
-A Nynorsk poem after Georg Trakl in an open book.

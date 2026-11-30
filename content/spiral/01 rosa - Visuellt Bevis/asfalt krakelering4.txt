@@ -2,7 +2,4 @@ tittel: Asfaltkrakelering (IV)
 title: Asphalt crackle (IV)
 kapittel: 1.1
 
-Mørk asfalt med et nett av sprekker, som tørr jord eller en gammel maling.
 
---- EN ---
-Dark asphalt with a web of cracks, like dry earth or an old painting.

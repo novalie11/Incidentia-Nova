@@ -1,7 +1,4 @@
-tittel: Striper og en dråpe
-title: Stripes and a drop
+tittel: Krystallkulen min
+title: My crystal ball
 
-En blank kule på et stripete mønster i svart og hvitt.
 
---- EN ---
-A shiny sphere on a striped pattern in black and white.

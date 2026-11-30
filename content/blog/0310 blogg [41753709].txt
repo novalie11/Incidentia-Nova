@@ -1,9 +1,4 @@
 koordinater: 59.904136, 10.770644
 sted: Oslo
-tittel: To rosa lightere
-title: Two pink lighters
 
-To like lightere lagt side om side på en grønn benk.
 
---- EN ---
-Two identical lighters placed side by side on a green bench.

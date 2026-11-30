@@ -1,9 +1,4 @@
 koordinater: 52.100639, 4.288639
 sted: Den Haag
-tittel: Stier som krysser
-title: Crossing paths
 
-Tråkk i gresset som deler seg og møtes – snarveier laget av mange føtter.
 
---- EN ---
-Trodden lines in the grass that split and meet – shortcuts made by many feet.

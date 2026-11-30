@@ -1,8 +1,6 @@
 tittel: Sprekk
 title: Crack
 kapittel: 1.1
+koordinater: 59.90322408488426, 10.770100989269602
 
-Sprekker i en lysegrønn flate, som linjene i en hånd.
 
---- EN ---
-Cracks in a pale green surface, like the lines of a hand.

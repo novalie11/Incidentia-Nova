@@ -1,8 +1,3 @@
-tittel: Ikon: forvitret stjerne
-title: Icon: weathered star
 kapittel: 4.2
 
-En svart stjerne med slitte kanter.
 
---- EN ---
-A black star with worn edges.

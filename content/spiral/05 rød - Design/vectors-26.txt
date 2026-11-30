@@ -1,8 +1,3 @@
-tittel: Ikon: insekt
-title: Icon: insect
 kapittel: 5.2
 
-Et lite insekt som svart silhuett.
 
---- EN ---
-A small insect as a black silhouette.

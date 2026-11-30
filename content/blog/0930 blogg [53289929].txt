@@ -1,7 +1,4 @@
-tittel: Vennskap
+tittel: Venskap
 title: Friendship
 
-En barnetegning av to trær, en sjiraff og navnet Nova.
 
---- EN ---
-A child's drawing of two trees, a giraffe and the name Nova.

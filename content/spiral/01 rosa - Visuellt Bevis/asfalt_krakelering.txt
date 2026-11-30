@@ -2,7 +2,4 @@ tittel: Asfaltkrakelering (I)
 title: Asphalt crackle (I)
 kapittel: 1.1
 
-Lys maling på asfalten som sprekker opp i små flak.
 
---- EN ---
-Pale paint on the asphalt cracking into small flakes.

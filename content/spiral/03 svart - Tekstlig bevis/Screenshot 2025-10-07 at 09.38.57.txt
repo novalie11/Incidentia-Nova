@@ -1,5 +1,6 @@
 tittel: Mediets materialitet
 title: Materiality of media
+kapittel: 5.3
 
 Lysbilde: ulike medier organiserer virkeligheten – tid, persepsjon og rom – på ulike måter.
 

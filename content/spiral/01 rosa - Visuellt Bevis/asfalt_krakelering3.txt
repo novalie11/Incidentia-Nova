@@ -2,7 +2,4 @@ tittel: Asfaltkrakelering (III)
 title: Asphalt crackle (III)
 kapittel: 1.1
 
-Sprekker i betongen som danner et mønster som minner om en elv sett ovenfra.
 
---- EN ---
-Cracks in the concrete forming a pattern like a river seen from above.

@@ -1,8 +1,3 @@
-tittel: Ikon: hånd i hånd
-title: Icon: hand in hand
 kapittel: 7.1
 
-Den voksne og barnet fra asfaltskiltet, som svart silhuett.
 
---- EN ---
-The adult and the child from the road marking, as a black silhouette.

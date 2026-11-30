@@ -7,7 +7,7 @@ type: ord
 samme_som: Chronotope
 kapittel: 3.2
 
-Mikhail Bakhtins begrep for hvordan tid og rom smelter sammen i en fortelling: veien, terskelen, salongen. Steder som bærer sin egen tid.
+Mikhail Bakhtins begrep for hvordan tid og rom smelter sammen i en fortelling.
 
 --- EN ---
-Mikhail Bakhtin's term for how time and space fuse in a narrative: the road, the threshold, the salon. Places that carry their own time.
+Mikhail Bakhtin's term for how time and space fuse in a narrative. The term itself comes from the Russian xронотоп, which in turn is derived from the Greek χρόνος ('time') and τόπος ('space'); it thus can be literally translated as "time-space."

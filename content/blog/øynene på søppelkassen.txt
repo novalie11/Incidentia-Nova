@@ -1,7 +1,5 @@
 tittel: Øynene på søppelkassen
 title: The eyes on the bin
+koordinater: 59.911094447877204, 10.801222867818677
 
-Tagger i hvitt på en grønn søppelkasse.
 
---- EN ---
-White tags on a green rubbish bin.

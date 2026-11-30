@@ -2,8 +2,10 @@ tittel: Liten stjerne
 title: Tiny star
 år: 2026
 kapittel: 4.2
+sted: KHiO
+koordinater: 59.92530629250786, 10.754610828888138
 
-En bitte liten stjerne på en terning holdt mellom to fingre.
+En bitte liten stjerne på en blysats holdt mellom to fingre.
 
 --- EN ---
-A tiny star on a little cube held between two fingers.
+A tiny star on a led type held between two fingers.

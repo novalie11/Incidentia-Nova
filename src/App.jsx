@@ -10,7 +10,7 @@ import Information from './pages/Information.jsx';
 import Dictionary from './pages/Dictionary.jsx';
 import Memorabilia from './pages/Memorabilia.jsx';
 import Blog from './pages/Blog.jsx';
-import { StarsPanel, StarsPrintSheet } from './pages/Stars.jsx';
+import { StarsPanel } from './pages/Stars.jsx';
 
 const PAGE_COMPONENTS = {
   information: Information,
@@ -76,7 +76,6 @@ export default function App() {
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
       {Page && <Page key={route.view} lang={lang} />}
-      {isStars && <StarsPrintSheet lang={lang} items={starItems} />}
       <Footer current={isLanding ? 'spiral' : route.view} lang={lang} setLang={setLang} />
       {isLanding && <Landing lang={lang} onEnter={() => navigate('/spiral')} />}
     </>

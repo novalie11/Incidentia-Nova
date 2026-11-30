@@ -2,7 +2,4 @@ tittel: Byggegjerde
 title: Construction fence
 kapittel: 7.1
 
-Et byggegjerde dekket med et bilde av et fantasilandskap, satt inn i et byrom.
 
---- EN ---
-A construction fence wrapped in an image of a fantasy landscape, placed in a city space.

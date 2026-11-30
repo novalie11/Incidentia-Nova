@@ -1,8 +1,10 @@
-tittel: Et oppslag i en bok
-title: A book spread
+tittel: Walter Benjamin Passasjeverket (Das Passagen-Werk)
 kapittel: 7.2
+title: Walter Benjamin's The Arcades Project. (Das Passagen-Werk)
+sted: ILFR
+koordinater: 59.911241372203094, 10.729776583277946
 
-Et oppslått kapittel med tett tekst om bilder og det levende.
+Skan
 
 --- EN ---
-An open chapter of dense text on images and the living.
+Scan

@@ -1,5 +1,6 @@
 tittel: Nova og fuglen
 title: Nova and the Bird
+kapittel: 4.3
 
 En barnetegning med fargeblyant: et bord, en liten fugl og en hilsen nederst på arket.
 

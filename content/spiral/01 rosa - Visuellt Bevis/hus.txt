@@ -4,7 +4,4 @@ tittel: Huset med graffiti
 title: The house with graffiti
 kapittel: 2.4
 
-En gammel murbygård med grå striper og tagger under vinduene – byens langsomme lag på fasaden.
 
---- EN ---
-An old masonry building with grey streaks and tags beneath the windows – the city's slow layers on the facade.

@@ -1,7 +1,3 @@
-tittel: Bark
-title: Bark
 
-En vridd trestamme med dyp, furet bark.
 
---- EN ---
-A twisted tree trunk with deep, furrowed bark.
+

@@ -1,6 +1,8 @@
 tittel: Benken med tagger
 title: The bench with tags
 kapittel: 2.4
+sted: Den Haag
+koordinater: 52.10139093243124, 4.2901145071395845
 
 En gammel parkbenk dekket av tagger og klistremerker, sett ovenfra.
 

@@ -1,5 +1,5 @@
-tittel: Drøm: bryllupsfesten
-title: Dream: the wedding party
+tittel: Drøm
+title: Dream
 
 Bryllupsfesten til moren og faren til O.. Sponset av peanøttsmør
 

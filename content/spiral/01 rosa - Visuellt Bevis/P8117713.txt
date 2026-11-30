@@ -1,9 +1,4 @@
-tittel: Tagger i mørket
-title: Tags in the dark
 år: 2024
 kapittel: 2.4
 
-Store tagger på en bølgeblikkvegg.
 
---- EN ---
-Large tags on a corrugated metal wall.

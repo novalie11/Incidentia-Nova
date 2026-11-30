@@ -1,9 +1,4 @@
 koordinater: 59.905514, 10.801336
 sted: Oslo
-tittel: Arbeidsbordet
-title: The worktable
 
-Bøker, rosa skisser og notater om hverandre på et bord.
 
---- EN ---
-Books, pink sketches and notes piled together on a table.

@@ -2,6 +2,8 @@ tittel: Skyer (I)
 title: Clouds (I)
 år: 2024
 kapittel: 5.1
+sted: Haringkade 125
+koordinater: 52.10470932124708, 4.284565591695247
 
 Tunge skyer med et glimt av blå himmel.
 

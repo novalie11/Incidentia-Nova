@@ -1,9 +1,6 @@
-tittel: Den malte benken
-title: The painted bench
+tittel: 11 ting du har til felles med naturen
+title: 11 things you have in common with nature
 koordinater: 52.081753, 4.319256
 sted: Den Haag
 
-En benk spraymalt med himmel, gress og blomster, i et rom fullt av graffiti.
 
---- EN ---
-A bench spray-painted with sky, grass and flowers, in a room full of graffiti.

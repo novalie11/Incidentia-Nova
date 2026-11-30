@@ -2,7 +2,4 @@ tittel: Første kvarter (II)
 title: First quarter (II)
 kapittel: 4.2
 
-Halvmånen med ansikt og «First Quar.».
 
---- EN ---
-The crescent moon with a face and "First Quar.".

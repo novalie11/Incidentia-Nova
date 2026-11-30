@@ -1,5 +1,6 @@
 tittel: Sammenkobling
 title: Interconnectedness
+kapittel: 7.3
 
 Lysbilde om sammenkobling og symbiogenese (Lynn Margulis) i post-digital skriving.
 

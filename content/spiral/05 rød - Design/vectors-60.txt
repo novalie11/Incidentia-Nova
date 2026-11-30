@@ -1,8 +1,3 @@
-tittel: Ikon: & (II)
-title: Icon: & (II)
 kapittel: 7.1
 
-Et tykt, svart et-tegn.
 
---- EN ---
-A heavy black ampersand.

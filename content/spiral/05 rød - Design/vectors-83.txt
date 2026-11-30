@@ -1,8 +1,3 @@
-tittel: Ikon: regn
-title: Icon: rain
 kapittel: 5.1
 
-Små dråper spredt over flaten.
 
---- EN ---
-Small drops scattered across the surface.

@@ -1,8 +1,3 @@
-tittel: Ikon: stjerne
-title: Icon: star
 kapittel: 4.2
 
-En enkel svart stjerne.
 
---- EN ---
-A simple black star.

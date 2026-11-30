@@ -2,6 +2,7 @@ tittel: En (III)
 title: En (III)
 år: 2026
 kapittel: 1.1
+koordinater: 59.89761019591655, 10.799477261479451
 
 Nærbilde av bokstavene og sprekkene.
 

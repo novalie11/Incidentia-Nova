@@ -1,8 +1,9 @@
-tittel: Decay Decor — Packing / Exploding
-title: Decay Decor — Packing / Exploding
+tittel: Decay Decor
+title: Decay Decor
 koordinater: 52.363414, 4.881544
+kapittel: 1.2
 
-Visuelt bevis fra Decay Decor-arkivet. Graphic event: Packing / Exploding.
+Visuelt bevis fra Decay Decor-arkivet.
 
 --- EN ---
-Visual evidence from the Decay Decor archive. Graphic event: Packing / Exploding.
+Visual evidence

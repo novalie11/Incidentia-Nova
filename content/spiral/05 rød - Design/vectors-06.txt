@@ -1,8 +1,3 @@
-tittel: Ikon: dråper (I)
-title: Icon: drops (I)
 kapittel: 5.1
 
-Regndråper tegnet som små svarte former.
 
---- EN ---
-Raindrops drawn as small black shapes.

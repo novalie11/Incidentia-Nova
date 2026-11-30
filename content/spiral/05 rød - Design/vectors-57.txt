@@ -1,8 +1,3 @@
-tittel: Lys
-title: Light
 kapittel: 6.2
 
-Ordet «lys» i stor skråskrift.
 
---- EN ---
-The word "lys" (light) in large italic script.

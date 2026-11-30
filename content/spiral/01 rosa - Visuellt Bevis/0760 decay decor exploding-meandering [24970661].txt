@@ -1,9 +1,10 @@
-tittel: Decay Decor — Exploding / Meandering
-title: Decay Decor — Exploding / Meandering
+tittel: Decay Decor
+title: Decay Decor
 koordinater: 52.104661, 4.284489
 sted: Den Haag
+kapittel: 1.3
 
-Visuelt bevis fra Decay Decor-arkivet. Graphic event: Exploding / Meandering.
+Visuelt bevis fra Decay Decor-arkivet.
 
 --- EN ---
-Visual evidence from the Decay Decor archive. Graphic event: Exploding / Meandering.
+Visual evidence

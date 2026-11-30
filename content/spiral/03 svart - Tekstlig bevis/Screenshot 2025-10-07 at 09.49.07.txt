@@ -1,5 +1,6 @@
 tittel: Kreativitetens nye vilkår
 title: The changing conditions of creativity
+kapittel: 7.3
 
 Lysbilde: å skape blir å samhandle i et nettverk.
 

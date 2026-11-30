@@ -1,5 +1,6 @@
 tittel: Metamodernitet
 title: Metamodernity
+kapittel: 7.3
 
 Lysbilde om metamodernitet: affekt og kroppslig kunnskap etter postmodernismen.
 

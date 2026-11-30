@@ -2,7 +2,7 @@ tittel: Ordbok: oppslag
 title: Dictionary: spread
 kapittel: 7.2
 
-Et oppslag i ordboken med et diagram over ordslekter.
+Et oppslag i ordboken med et diagram over ordslekter. Norsk etymologisk ordbok:
 
 --- EN ---
 A spread in the dictionary with a diagram of word families.

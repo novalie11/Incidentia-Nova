@@ -1,6 +1,8 @@
 tittel: Dobbeltspalte-eksperimentet
 title: The double-slit experiment
 kapittel: 4.1
+størrelse: XXL
+kilde: Nova Lie
 
 En skisse av dobbeltspalte-eksperimentet, der lys oppfører seg både som bølge og partikkel.
 

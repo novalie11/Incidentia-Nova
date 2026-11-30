@@ -1,5 +1,6 @@
 tittel: Graphic Events, skannet oppslag
 title: Graphic Events, scanned spread
+kapittel: 7.3
 
 Et skannet oppslag fra «Graphic Events» med fargede markeringer.
 

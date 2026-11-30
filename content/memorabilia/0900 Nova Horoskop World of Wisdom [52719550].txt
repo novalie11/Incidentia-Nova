@@ -1,7 +1,3 @@
-tittel: Horoskop (III)
-title: Horoscope (III)
 
-Fødselshoroskopet, skannet.
 
---- EN ---
-The birth chart, scanned.
+

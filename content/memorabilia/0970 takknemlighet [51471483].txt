@@ -1,7 +1,4 @@
-tittel: I stua
-title: In the living room
+tittel: Bestemor
+title: Bestemor
 
-En eldre kvinne sitter i en stol i motlys.
 
---- EN ---
-An elderly woman sits in a chair against the light.

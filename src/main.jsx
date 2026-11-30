@@ -5,6 +5,21 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
 
+/* Every visit — and every reload — starts the story from the beginning, with an empty star system.
+   A reload also goes back to the front page; a shared link to an element still opens that element. */
+try {
+  ['nova-cosmografia:order:v2', 'nova-cosmografia:stars:v1', 'nova-cosmografia:storyHidden'].forEach((k) => window.localStorage.removeItem(k));
+} catch { /* storage blocked: nothing to reset */ }
+// a reload = this tab has loaded the site before (sessionStorage lives as long as the tab), or the browser says so
+let reloaded = performance.getEntriesByType?.('navigation')?.[0]?.type === 'reload';
+try {
+  if (window.sessionStorage.getItem('incidentia-nova:loaded')) reloaded = true;
+  window.sessionStorage.setItem('incidentia-nova:loaded', '1');
+} catch { /* storage blocked */ }
+if (reloaded && window.location.hash) {
+  window.history.replaceState(null, '', window.location.pathname + window.location.search);
+}
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />

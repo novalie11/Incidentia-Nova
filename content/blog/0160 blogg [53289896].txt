@@ -1,7 +1,3 @@
-tittel: Venner
-title: Friends
+tittel: 1Måne
 
-En side fra en barnebok der hver venn forteller hva de leker.
 
---- EN ---
-A page from a children's book where each friend tells what they play.

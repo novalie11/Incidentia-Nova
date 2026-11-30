@@ -1,8 +1,3 @@
-tittel: Ikon: benken
-title: Icon: the bench
 kapittel: 7.1
 
-En enkel benk som piktogram.
 
---- EN ---
-A simple bench as a pictogram.

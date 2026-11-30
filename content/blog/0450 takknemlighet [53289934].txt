@@ -1,7 +1,3 @@
-tittel: Landingssiden på skjerm
-title: The landing page on screen
 
-Landingssiden vist på en skjerm i et mørkt rom.
 
---- EN ---
-The landing page shown on a screen in a dark room.
+

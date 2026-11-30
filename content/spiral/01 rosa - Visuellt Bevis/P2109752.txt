@@ -1,9 +1,9 @@
-tittel: Støv i lyset
-title: Dust in the light
+tittel: Krystallkule
+title: Krystallkule
 år: 2026
-kapittel: 6.2
+kapittel: 8.2
 
-Riper og støvkorn som lyser opp på en grå glassflate.
+Nærbilde
 
 --- EN ---
-Scratches and specks of dust lighting up on a grey glass surface.
+Zoomed

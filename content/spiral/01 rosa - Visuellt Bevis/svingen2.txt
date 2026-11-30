@@ -4,7 +4,4 @@ tittel: Svingen (I)
 title: The bend (I)
 kapittel: 2.3
 
-Trapper av stein og gress som svinger seg nedover en bakke.
 
---- EN ---
-Steps of stone and grass curving down a slope.

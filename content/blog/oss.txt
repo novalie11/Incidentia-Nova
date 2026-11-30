@@ -3,7 +3,4 @@ sted: Oslo
 tittel: OSS
 title: OSS
 
-En betongblokk med ordet «OSS» ved inngangen til en park.
 
---- EN ---
-A concrete block with the word "OSS" (us) at the entrance to a park.

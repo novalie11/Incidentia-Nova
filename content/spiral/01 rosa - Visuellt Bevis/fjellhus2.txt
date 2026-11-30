@@ -1,8 +1,10 @@
 tittel: Fjellhus
 title: Fjellhus
 kapittel: 4.2
+sted: Fjellhus, Oslo
+koordinater: 59.92091891187355, 10.825347883531514
 
-Stasjonsskiltet på Fjellhus, med sprekker over hele den blå flaten.
+Bussstasjonsskiltet på Fjellhus.
 
 --- EN ---
-The Fjellhus station sign, cracked all across its blue surface.
+The Fjellhus bus station sign.

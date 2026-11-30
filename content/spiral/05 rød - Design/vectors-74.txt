@@ -1,8 +1,3 @@
-tittel: Dette hendte den
-title: This happened on
 kapittel: 3.2
 
-Skjønnskrift med en pil: «Dette hendte den ______» – en dato som venter på å bli fylt ut.
 
---- EN ---
-Calligraphy with an arrow: "Dette hendte den ______" (this happened on) – a date waiting to be filled in.

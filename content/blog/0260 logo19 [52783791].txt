@@ -1,7 +1,3 @@
-tittel: Jeg gikk alene
-title: I walked alone
 
 
 
---- EN ---
-Logo on a pink background: "Jeg gikk alene" (I walked alone), with the keyhole triangle and a moon.

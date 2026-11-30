@@ -1,5 +1,6 @@
 tittel: Bølge–partikkel-dualitet
 title: Wave–particle duality
+kapittel: 4.1
 
 Typografisk forsøk: «Light and matter exist as a shimmer of wave-particle dualities» – bokstaver som oppløses.
 

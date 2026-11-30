@@ -1,8 +1,3 @@
-tittel: Ikon: merke
-title: Icon: mark
 kapittel: 4.2
 
-Det planetaktige avtrykket som vektor.
 
---- EN ---
-The planet-like imprint as a vector.

@@ -1,7 +1,3 @@
-tittel: Klistremerker og hjerter
-title: Stickers and hearts
 
-En side med søte klistremerker og tegnede hjerter.
 
---- EN ---
-A page with cute stickers and drawn hearts.
+

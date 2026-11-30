@@ -1,5 +1,6 @@
 tittel: Kreativitet, kropp, etikk
 title: Creativity, embodiment, ethics
+kapittel: 7.3
 
 Lysbilde: kreativitet som en situert og kroppslig handling som forandrer verden.
 

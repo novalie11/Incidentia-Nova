@@ -1,7 +1,4 @@
 tittel: Mor og datter
 title: Mother and daughter
 
-Et kornete svart-hvitt bilde av en mor og en datter.
 
---- EN ---
-A grainy black-and-white picture of a mother and a daughter.

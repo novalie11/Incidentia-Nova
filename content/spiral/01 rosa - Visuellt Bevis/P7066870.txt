@@ -2,6 +2,8 @@ tittel: Decay Decor i regnet (II)
 title: Decay Decor in the rain (II)
 år: 2024
 kapittel: 5.1
+sted: Haringkade 125
+koordinater: 52.10470932124708, 4.284565591695247
 
 Regndråper og hologramstjerner over de rosa bokstavene.
 

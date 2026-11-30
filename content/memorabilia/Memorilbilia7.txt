@@ -1,8 +1,4 @@
 tittel: Snegle og navn
-title: Snail and name
 år: 2026
 
-En snegle over bokstavene «Lie».
 
---- EN ---
-A snail above the letters "Lie".

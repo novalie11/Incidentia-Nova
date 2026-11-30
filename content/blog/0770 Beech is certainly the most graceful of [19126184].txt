@@ -1,4 +1,6 @@
-tittel: Bøken
-title: The beech
 
+
+Bøk er absolutt det mest grasiøse av de større trærne,
+
+--- EN ---
 Beech is certainly the most graceful of the larger trees,

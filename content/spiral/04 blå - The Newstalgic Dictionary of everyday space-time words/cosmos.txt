@@ -1,5 +1,6 @@
 tittel: Kosmos av ord
 title: A cosmos of words
+kapittel: 4.2
 
 Alle ordene i ordboken satt tett i tett, som en stjernehimmel av tekst.
 

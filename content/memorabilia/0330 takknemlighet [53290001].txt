@@ -1,7 +1,4 @@
 tittel: Det magiske bildet
 title: The magic picture
 
-En barnebok med tittelen «Det magiske bildet», og en hilsen: «Dette høres ut som en spennende bok».
 
---- EN ---
-A child's book titled "Det magiske bildet" (the magic picture), with a note: "This sounds like an exciting book".

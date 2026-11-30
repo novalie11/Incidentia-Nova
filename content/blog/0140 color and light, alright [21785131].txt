@@ -1,4 +1,3 @@
-tittel: Farge og lys
-title: Colour and light
+
 
 color and light, alright

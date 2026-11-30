@@ -1,7 +1,4 @@
 tittel: Babels tårn
 title: Tower of Babel
 
-En barnetegning av Babels tårn med folk og dyr rundt.
 
---- EN ---
-A child's drawing of the Tower of Babel with people and animals around it.

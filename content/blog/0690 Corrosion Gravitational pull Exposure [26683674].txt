@@ -1,5 +1,4 @@
-tittel: Korrosjon og tyngdekraft
-title: Corrosion and gravity
+
 
 Corrosion 
  	Gravitational pull

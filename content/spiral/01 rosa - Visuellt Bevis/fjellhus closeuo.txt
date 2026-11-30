@@ -1,8 +1,10 @@
 tittel: Fjellhus, nærbilde
 title: Fjellhus, close-up
 kapittel: 4.2
+sted: Fjellhus, Oslo
+koordinater: 59.92091891187355, 10.825347883531514
 
-Det blå stasjonsskiltet så krakelert at overflaten ligner en is som brister.
+Veldig krakelert blå bussstasjonsskilt.
 
 --- EN ---
-The blue station sign so crackled its surface looks like breaking ice.
+Very crackled blue bus station sign.

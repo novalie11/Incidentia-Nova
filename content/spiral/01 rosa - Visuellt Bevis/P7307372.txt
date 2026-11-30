@@ -1,9 +1,10 @@
-tittel: Huset med graffiti
-title: The graffiti building
+tittel: Graffiti
+title: Graffiti
 år: 2024
 kapittel: 2.4
+koordinater: 59.91593421954552, 10.749027521999544
 
-En bygård dekket av graffiti og ord fra gulv til tak.
+En bygård dekket av graffiti og ord fra gulv til tak Huset er nå revet
 
 --- EN ---
-An apartment block covered in graffiti and words from bottom to top.
+An apartment block covered in graffiti and words from bottom to top. The building is now torn down.

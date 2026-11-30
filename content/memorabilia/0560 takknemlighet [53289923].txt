@@ -1,7 +1,3 @@
-tittel: Medier
-title: Media
 
-En skrivebokside: radio, film, TV, avis, data, musikk og lyd.
 
---- EN ---
-An exercise-book page: radio, film, TV, newspaper, computer, music and sound.
+

@@ -1,8 +1,10 @@
 tittel: Krakelering
 title: Crackle
 kapittel: 1.1
+sted: Tollbugata
+koordinater: 59.90906121030673, 10.749451056094708
 
-Hvite riper og sprekker i blå maling, som lyn på en natthimmel.
+Hvite riper og sprekker på blå duk.
 
 --- EN ---
-White scratches and cracks in blue paint, like lightning in a night sky.
+White scratches and cracks on blue PVC banner
