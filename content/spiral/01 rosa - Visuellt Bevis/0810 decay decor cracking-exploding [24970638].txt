@@ -3,6 +3,7 @@ title: Decay Decor
 koordinater: 52.085078, 4.305864
 sted: Den Haag
 kapittel: 1.1
+lenke: https://www.are.na/nova-lie/decay-decor
 
 Visuelt bevis fra Decay Decor-arkivet.
 

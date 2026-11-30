@@ -12,12 +12,6 @@ const ACCENTS = ['#FF00B3', '#00FF00', '#0013FF', '#000000', '#FF0000'];
 export default function Memorabilia({ lang }) {
   return (
     <SubPage content={c} lang={lang} wide>
-      <blockquote className="ode">
-        {(c.ode[lang] || c.ode.en).map((line, i) => (
-          <span key={i}>{line}</span>
-        ))}
-      </blockquote>
-
       {memorabiliaItems.length ? (
         <div className="gratitude">
           {memorabiliaItems.map((e, i) => {

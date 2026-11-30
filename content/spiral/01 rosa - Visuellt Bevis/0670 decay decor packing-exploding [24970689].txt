@@ -2,6 +2,7 @@ tittel: Decay Decor
 title: Decay Decor
 koordinater: 52.363414, 4.881544
 kapittel: 1.2
+lenke: https://www.are.na/nova-lie/decay-decor
 
 Visuelt bevis fra Decay Decor-arkivet.
 

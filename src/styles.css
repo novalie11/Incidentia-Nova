@@ -1,4 +1,4 @@
-/* ═══════════════════════════ NOVA COSMOGRAFIA ═══════════════════════════ */
+/* ═══════════════════════════ INCIDENTIA NOVA ═══════════════════════════ */
 
 :root {
   --paper: #ffffff;
@@ -1725,3 +1725,15 @@ html input[type="text"], html input[type="email"], html input:not([type]), html 
   font: 14px/1 var(--mono, monospace); background: #fff; color: #000; border: 1px solid #000; cursor: pointer;
 }
 .size-ctrl button:hover { background: #000; color: #fff; }
+
+/* chapter cards are always 1×1 squares — also in the sidebar, where they used to shrink to a narrow strip */
+.asset-text--chapter { box-sizing: border-box; aspect-ratio: 1 / 1; overflow: hidden; }
+.asset-text--chapter.asset-text--full { width: min(100%, 62vh); min-height: 0; height: auto; flex: none; }
+
+/* the blog's heading: plain «Blogg» / «Blog» in Helvetica Neue */
+.subpage__head h1.subpage__title--sans {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
