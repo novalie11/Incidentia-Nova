@@ -1,8 +1,10 @@
 tittel: Krakelering i blått
 title: Crackle in blue
 kapittel: 1.1
+sted: Fjellhus, Oslo
+koordinater: 59.92091891187355, 10.825347883531514
 
-Blå maling som har sprukket i et fint nett av linjer.
+Blå vinyl som har sprukket i et fint nett av linjer.
 
 --- EN ---
-Blue paint that has cracked into a fine web of lines.
+Blue vinyl that has cracked into a fine web of lines.

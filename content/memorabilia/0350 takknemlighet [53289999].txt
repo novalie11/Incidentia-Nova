@@ -1,7 +1,3 @@
-tittel: Vokaler og konsonanter
-title: Vowels and consonants
 
-En skrivebokside med navn og dyr skrevet i store bokstaver.
 
---- EN ---
-An exercise-book page with names and animals written in capital letters.
+

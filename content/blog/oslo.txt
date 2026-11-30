@@ -3,7 +3,4 @@ sted: Oslo
 tittel: Oslo i mose
 title: Oslo in moss
 
-Bokstaver skrevet med mose som har grodd i sprekkene i bakken.
 
---- EN ---
-Letters written in moss growing in the cracks of the ground.

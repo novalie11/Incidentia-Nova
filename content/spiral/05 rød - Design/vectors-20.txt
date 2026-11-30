@@ -1,8 +1,3 @@
-tittel: Ikon: striper
-title: Icon: streaks
 kapittel: 1.5
 
-Loddrette striper av slitasje.
 
---- EN ---
-Vertical streaks of wear.

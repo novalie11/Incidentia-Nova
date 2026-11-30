@@ -1,7 +1,3 @@
-tittel: Tryllestav
-title: Magic wand
 
-En svart tryllestav med en stjerne på toppen.
 
---- EN ---
-A black magic wand with a star at the tip.
+

@@ -1,7 +1,4 @@
 tittel: Måne
 title: Moon
 
-En svart halvmåne.
 
---- EN ---
-A black crescent moon.

@@ -1,5 +1,5 @@
-tittel: Drøm: karamell og kokos
-title: Dream: caramel and coconut
+tittel: Drøm
+title: Dream
 
 Karamell/ kokosnøtt neskaffe og svart avleda sjampo
 

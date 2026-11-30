@@ -1,7 +1,3 @@
-tittel: Figur med spørsmålstegn
-title: Figure with a question mark
 
-En tegnet jentefigur med briller, skjørt i fargerike skjell og høye støvler.
 
---- EN ---
-A drawn girl with glasses, a skirt of colourful scales and tall boots.
+

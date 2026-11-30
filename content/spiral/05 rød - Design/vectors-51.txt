@@ -1,8 +1,3 @@
-tittel: Ikon: stjernekontur
-title: Icon: star outline
 kapittel: 4.2
 
-En stjerne med en stjerne inni.
 
---- EN ---
-A star with a star inside.

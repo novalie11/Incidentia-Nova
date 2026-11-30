@@ -1,8 +1,3 @@
-tittel: Men jeg skjønte
-title: But I understood
 kapittel: 3.4
 
-«…, men jeg skjönte» i gammel skråskrift.
 
---- EN ---
-"…, men jeg skjönte" (but I understood) in old italic script.

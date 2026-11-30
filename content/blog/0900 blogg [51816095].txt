@@ -1,7 +1,3 @@
-tittel: Vesken
-title: The handbag
 
-En kulepennskisse av en veske, med kruseduller og navn rundt.
 
---- EN ---
-A ballpoint sketch of a handbag, with doodles and names around it.
+

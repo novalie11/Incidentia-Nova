@@ -1,7 +1,3 @@
-tittel: Våren har kommet
-title: Spring has come
 
-En barnetekst om at våren har kommet og man kan gå i skogen og plukke blomster.
 
---- EN ---
-A child's text saying spring has come and you can walk in the forest and pick flowers.
+

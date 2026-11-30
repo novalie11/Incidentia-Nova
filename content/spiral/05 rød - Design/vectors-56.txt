@@ -1,8 +1,3 @@
-tittel: En stjerne
-title: A star
 kapittel: 4.2
 
-Skråskrift: «en stjerne».
 
---- EN ---
-Italic script: "en stjerne" (a star).

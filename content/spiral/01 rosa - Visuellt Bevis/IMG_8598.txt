@@ -1,8 +1,11 @@
 tittel: Rød og hvit
 title: Red and white
-kapittel: 1.1
+kapittel: 1.2
+sted: Konows gate, Oslo
+koordinater: 59.90114, 10.78634
+år: 2026
 
-Et skilt der den røde fargen er i ferd med å forvitre i lav og flekker.
+
 
 --- EN ---
 A sign whose red paint is weathering into lichen and spots.

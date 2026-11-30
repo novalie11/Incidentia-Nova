@@ -2,8 +2,10 @@ tittel: Mose på gjerdet
 title: Moss on the fence
 år: 2026
 kapittel: 5.2
+sted: Nordmarkveien 6, 0890 Oslo
+koordinater: 59°59'48.0"N 10°45'01.0"E
 
-Små moseklumper lagt på rad på et tregjerde langs en sti.
+Små moseklumper lagt på rad på et tregjerde langs en stien ned til Hammeren.
 
 --- EN ---
-Small clumps of moss laid in a row on a wooden fence along a path.
+Small clumps of moss laid in a row on a wooden fence along the path on the way to Hammeren.

@@ -1,5 +1,6 @@
 tittel: XS²
 title: XS²
+kapittel: 7.2
 
 En rosa logo med boblebokstaver – «XS²».
 

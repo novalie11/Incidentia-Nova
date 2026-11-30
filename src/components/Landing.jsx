@@ -98,7 +98,7 @@ export default function Landing({ onEnter, lang }) {
           </div>
 
           <p className="landing__hint mono">
-            NOVA COSMOGRAFIA <span aria-hidden="true">·</span> {t('enter', lang)}
+            INCIDENTIA NOVA <span aria-hidden="true">·</span> {t('enter', lang)}
           </p>
         </>
       )}

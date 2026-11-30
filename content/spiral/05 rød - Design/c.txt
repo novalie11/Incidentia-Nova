@@ -1,8 +1,3 @@
-tittel: C
-title: C
 kapittel: 1.1
 
-Bokstaven C i sprukket, slitt metall.
 
---- EN ---
-The letter C in cracked, worn metal.

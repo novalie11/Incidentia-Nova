@@ -1,7 +1,2 @@
-tittel: Negativ: kjøkkenet
-title: Negative: the kitchen
 
-Et kjøkken med flere generasjoner, filmen skadet i nedre kant.
 
---- EN ---
-A kitchen with several generations, the film damaged at the bottom edge.

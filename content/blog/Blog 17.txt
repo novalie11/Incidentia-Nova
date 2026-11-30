@@ -1,8 +1,3 @@
-tittel: Øyne i glasset (I)
-title: Eyes in the glass (I)
 år: 2026
 
-Et uskarpt speilbilde av øyne gjennom ripete glass.
 
---- EN ---
-A blurred reflection of eyes through scratched glass.

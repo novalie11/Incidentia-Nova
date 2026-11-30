@@ -1,8 +1,3 @@
-tittel: Hemmeligheten bak Hovedstaden
-title: The secret behind the capital
 kapittel: 2.4
 
-Detektiven svever over vignetten «Hovedstaden».
 
---- EN ---
-The detective floats above the heading "Hovedstaden".

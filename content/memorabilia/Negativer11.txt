@@ -1,7 +1,2 @@
-tittel: Negativ: benkene
-title: Negative: the benches
 
-Et barn sitter på en benk i en park, langt borte.
 
---- EN ---
-A child sits on a bench in a park, far away.

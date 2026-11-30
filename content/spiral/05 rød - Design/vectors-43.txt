@@ -1,8 +1,3 @@
-tittel: Ikon: Fra hele Oslo
-title: Icon: From all over Oslo
 kapittel: 2.4
 
-Graffitien «Fra hele Oslo» som vektor.
 
---- EN ---
-The graffiti "Fra hele Oslo" as a vector.

@@ -1,8 +1,5 @@
-tittel: Øyne (vektor)
-title: Eyes (vector)
+tittel: Øyne
+title: Eyes
 kapittel: 7.1
 
-Øynene som et svart-hvitt trykk.
 
---- EN ---
-The eyes as a black-and-white print.

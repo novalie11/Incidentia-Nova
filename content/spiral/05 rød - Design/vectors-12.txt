@@ -1,8 +1,3 @@
-tittel: Ikon: vinger
-title: Icon: wings
 kapittel: 8.2
 
-Vingeklistremerket som en svart form.
 
---- EN ---
-The wing sticker as a black shape.

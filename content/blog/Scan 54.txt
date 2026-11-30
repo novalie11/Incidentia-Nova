@@ -1,7 +1,3 @@
-tittel: Skiltet
-title: The sign
 
-En kulepennskisse av et trekantet skilt.
 
---- EN ---
-A ballpoint sketch of a triangular sign.
+

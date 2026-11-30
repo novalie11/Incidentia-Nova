@@ -1,9 +1,10 @@
-tittel: Decay Decor — Cracking / Don't know
-title: Decay Decor — Cracking / Don't know
+tittel: Decay Decor
+title: Decay Decor
 koordinater: 52.083264, 4.317489
 sted: Den Haag
+kapittel: 1.1
 
-Visuelt bevis fra Decay Decor-arkivet. Graphic event: Cracking / Don't know.
+Visuelt bevis fra Decay Decor-arkivet.
 
 --- EN ---
-Visual evidence from the Decay Decor archive. Graphic event: Cracking / Don't know.
+Visual evidence

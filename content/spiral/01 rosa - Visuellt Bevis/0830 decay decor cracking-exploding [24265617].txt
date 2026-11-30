@@ -1,5 +1,7 @@
 tittel: Decay Decor
 title: Decay Decor
+kapittel: 1.1
+størrelse: XXS
 
 Visuelt bevis fra Decay Decor-arkivet.
 

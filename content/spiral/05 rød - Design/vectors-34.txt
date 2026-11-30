@@ -1,8 +1,3 @@
-tittel: Ikon: I
-title: Icon: I
 kapittel: 7.1
 
-Den rosa I-en, som svart vektor.
 
---- EN ---
-The pink I, as a black vector.

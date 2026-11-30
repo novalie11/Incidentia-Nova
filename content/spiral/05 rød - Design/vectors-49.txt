@@ -1,8 +1,3 @@
-tittel: Ikon: pote
-title: Icon: paw
 kapittel: 7.1
 
-Et poteavtrykk.
 
---- EN ---
-A paw print.

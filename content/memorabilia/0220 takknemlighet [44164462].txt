@@ -1,7 +1,4 @@
 tittel: Familieportrett
 title: Family portrait
 
-Et gammelt familiefotografi i ramme, holdt opp i hendene.
 
---- EN ---
-An old framed family photograph, held up in someone's hands.

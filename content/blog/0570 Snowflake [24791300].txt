@@ -1,4 +1,6 @@
-tittel: Snøfnugg
-title: Snowflake
 
+
+Snøfnugg
+
+--- EN ---
 Snowflake

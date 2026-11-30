@@ -1,5 +1,7 @@
 tittel: Decay Decor
 title: Decay Decor
+koordinater: 52.18571444680209, 4.458972385904382
+kapittel: 1.1
 
 Visuelt bevis fra Decay Decor-arkivet.
 

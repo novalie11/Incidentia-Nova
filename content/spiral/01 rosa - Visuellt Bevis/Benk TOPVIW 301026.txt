@@ -2,7 +2,4 @@ tittel: Benken ovenfra
 title: The bench from above
 kapittel: 5.3
 
-3D-modellen av den hvite benken sett rett ovenfra, med mose i sprekkene.
 
---- EN ---
-The 3D model of the white bench seen from directly above, with moss in the cracks.

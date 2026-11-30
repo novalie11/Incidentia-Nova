@@ -1,8 +1,3 @@
-tittel: Ikon: stjerner og sprekker
-title: Icon: stars and cracks
 kapittel: 1.1
 
-Et tett mønster av stjerner og sprekker.
 
---- EN ---
-A dense pattern of stars and cracks.

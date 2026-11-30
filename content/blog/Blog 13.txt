@@ -1,8 +1,3 @@
-tittel: Glitter på stolpen
-title: Glitter on the post
 år: 2024
 
-Lag av glitter og tape rundt en lyktestolpe.
 
---- EN ---
-Layers of glitter and tape around a lamppost.

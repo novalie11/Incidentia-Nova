@@ -1,7 +1,3 @@
-tittel: W
-title: W
 
-En grå bokstav w med rosa kant, som et klistremerke.
 
---- EN ---
-A grey letter w with a pink outline, like a sticker.
+

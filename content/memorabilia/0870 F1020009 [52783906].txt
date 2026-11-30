@@ -1,7 +1,3 @@
-tittel: Ved havet
-title: By the sea
 
-En liten figur står i vannkanten i solnedgangen.
 
---- EN ---
-A small figure stands at the water's edge at sunset.
+

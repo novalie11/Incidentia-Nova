@@ -1,8 +1,3 @@
-tittel: Ikon: øyne (I)
-title: Icon: eyes (I)
 kapittel: 7.1
 
-De holografiske øynene som svart-hvitt vektor.
 
---- EN ---
-The holographic eyes as a black-and-white vector.

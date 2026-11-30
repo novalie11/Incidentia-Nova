@@ -382,6 +382,52 @@ function load() {
     });
   });
 
+  // ── Blog posts that have a chapter in the sheet (kapittel: 2.1) are also told on the spiral, in that sub-chapter
+  //    (they stay on the blog too; the id is the same as on the blog, so a star on one is a star on both)
+  const bandForSub = (sub) => {
+    const keys = Object.keys(bandDefs);
+    const hit = [...folders.keys()].find((f) => sub?.folders?.includes((f.match(/^\s*(\d+)/) || [])[1]));
+    return hit ? buildBand(hit, folders.get(hit).sidecar).key : keys[0];
+  };
+  const blogFolders = readFolderEntries(blogMedia, blogText, /^\/content\/blog\//);
+  [...blogFolders.keys()].sort(natural).forEach((folder) => {
+    const { entries } = blogFolders.get(folder);
+    [...entries.keys()].sort(natural).forEach((base) => {
+      const { media, text } = entries.get(base);
+      const { meta, no, en } = parseSidecar(text?.value);
+      const k = String(meta.chapter || '').replace(',', '.').trim();
+      if (!/^\d/.test(k)) return;
+      const sub = subByKey[k] || chapterByNum[k.split('.')[0]]?.subs[0];
+      if (!sub) return;
+      const nice = stripId(stripNumber(base.split('/').pop())) || base;
+      const type = media ? guessType(media.file, meta) : 'text';
+      const title = both(meta.title_no, meta.title_en) || { no: nice, en: nice };
+      const item = {
+        id: `blogg-${slug(base) || base}`,
+        type,
+        band: bandForSub(sub),
+        title,
+        year: meta.year || undefined,
+        place: meta.place || undefined,
+        scale: SIZES[meta.size?.toLowerCase()] ?? (Number(meta.size) || undefined),
+        order: Number(String(meta.order || '').replace(',', '.')) || undefined,
+        coords: parseCoords(meta.coords) || undefined,
+        source: `blog/${media?.file || text?.file}`,
+        ...sourceOf(meta),
+      };
+      if (type === 'text') item.text = both(no, en) || title;
+      else {
+        item.src = media.value;
+        item.thumb = thumbFor(media.path);
+        item.description = both(no, en) || undefined;
+      }
+      if (usedIds.has(item.id)) return;
+      usedIds.add(item.id);
+      item._sub = sub;
+      items.push(item);
+    });
+  });
+
   if (!chapters.length) return { items, bands: bandDefs, chapters };
 
   // ── Elements no keyword placed are spread through all the chapters, each where its colour is rarest,

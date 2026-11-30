@@ -1,7 +1,3 @@
-tittel: Familien min
-title: My family
 
-Et arbeidsark fra barneskolen der hvert familiemedlem får et bilde og en setning.
 
---- EN ---
-A primary-school worksheet where each family member gets a picture and a sentence.
+

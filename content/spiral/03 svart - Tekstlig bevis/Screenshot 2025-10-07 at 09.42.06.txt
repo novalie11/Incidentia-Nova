@@ -1,5 +1,6 @@
 tittel: Transmedialitet
 title: Transmediality
+kapittel: 7.3
 
 Lysbilde om fortellinger som sprer seg over mange medieplattformer.
 

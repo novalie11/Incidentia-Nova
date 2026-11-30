@@ -1,4 +1,6 @@
-tittel: Glød som verktøy
-title: Glare as a tool
 
+
+«Glare»-kompositeringsnoden i Blender som et verktøy for å demontere maktstrukturer
+
+--- EN ---
 glare compositing node in blender as a tool to dismantle power structures

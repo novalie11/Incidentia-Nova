@@ -1,7 +1,3 @@
-tittel: Filmnegativ
-title: Film negative
 
-Et negativ av et barn som smiler, med byen i bakgrunnen.
 
---- EN ---
-A negative of a smiling child, with the city in the background.
+

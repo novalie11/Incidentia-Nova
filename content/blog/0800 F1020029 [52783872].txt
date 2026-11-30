@@ -1,5 +1,6 @@
 tittel: Det sixtinske kapell
 title: The Sistine Chapel
+kilde: Kristian Lie
 
 Taket i Det sixtinske kapell, sett nedenfra.
 

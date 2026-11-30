@@ -1,8 +1,3 @@
-tittel: Ikon: kumlokket som smiler
-title: Icon: the smiling manhole cover
 kapittel: 7.1
 
-Kumlokket med snø som tegner et ansikt, gjort om til en svart vektor.
 
---- EN ---
-The manhole cover where snow draws a face, turned into a black vector.

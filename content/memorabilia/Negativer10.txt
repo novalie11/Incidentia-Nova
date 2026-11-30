@@ -1,7 +1,2 @@
-tittel: Negativ: gatehjørnet
-title: Negative: the street corner
 
-Et gatehjørne med murbygårder og en bil, på svart-hvitt-film.
 
---- EN ---
-A street corner with brick buildings and a car, on black-and-white film.

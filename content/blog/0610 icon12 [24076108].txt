@@ -1,7 +1,3 @@
-tittel: Stjerneikon
-title: Star icon
 
-En hvit stjerne på svart bakgrunn.
 
---- EN ---
-A white star on a black background.
+

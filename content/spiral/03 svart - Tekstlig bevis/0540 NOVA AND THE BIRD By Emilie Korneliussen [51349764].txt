@@ -1,6 +1,8 @@
 tittel: Nova og fuglen
 title: Nova and the Bird
 kapittel: 8.2
+rekkefølge: 1
+kilde: Emilie Korneliussen
 
 Tegningen «Nova and the Bird» av Emilie Korneliussen.
 

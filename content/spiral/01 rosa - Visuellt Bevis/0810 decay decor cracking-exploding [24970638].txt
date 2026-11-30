@@ -1,9 +1,10 @@
-tittel: Decay Decor — Cracking / Exploding
-title: Decay Decor — Cracking / Exploding
+tittel: Decay Decor
+title: Decay Decor
 koordinater: 52.085078, 4.305864
 sted: Den Haag
+kapittel: 1.1
 
-Visuelt bevis fra Decay Decor-arkivet. Graphic event: Cracking / Exploding.
+Visuelt bevis fra Decay Decor-arkivet.
 
 --- EN ---
-Visual evidence from the Decay Decor archive. Graphic event: Cracking / Exploding.
+Visual evidence

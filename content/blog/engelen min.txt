@@ -1,7 +1,4 @@
 tittel: Engelen min
 title: My angel
 
-Skyer som åpner seg mot blå himmel.
 
---- EN ---
-Clouds opening onto blue sky.

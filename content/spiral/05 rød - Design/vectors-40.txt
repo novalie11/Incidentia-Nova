@@ -1,8 +1,3 @@
-tittel: Ikon: signatur
-title: Icon: signature
 kapittel: 2.4
 
-En tagg som ligner en signatur.
 
---- EN ---
-A tag that looks like a signature.

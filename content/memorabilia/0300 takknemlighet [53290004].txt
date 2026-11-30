@@ -1,7 +1,3 @@
-tittel: Fredstegn i løvet
-title: Peace sign in the leaves
+koordinater: 59.90711169146863, 10.7864337925779
 
-Et stort fredstegn lagt med høstløv på en gressplen om kvelden.
 
---- EN ---
-A large peace sign made of autumn leaves on a lawn in the evening.

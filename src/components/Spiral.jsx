@@ -448,6 +448,45 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     mainCache.current = { key: fitKey, d: ribbon(fit, tStart, 0, strokeAt(SPIRAL.strokeMax), 0.03) };
   }
   const mainPath = mainCache.current.d;
+  // the drafting grid follows the curve; a new object only when the fit really changes
+  const gridFit = useMemo(() => ({ ex: fit.ex, ey: fit.ey, s: fit.s, al: fit.al }), [fitKey]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  /* ── Arrow keys: → next element, ← previous (opens the next one if an element is open) ── */
+  const keyRef = useRef(null);
+  keyRef.current = (dir) => {
+    if (!N) return;
+    if (selectedId) {
+      const i = items.findIndex((it) => it.id === selectedId);
+      if (i >= 0) { onSelect(items[mod(i + dir, N)].id); return; }
+    }
+    // from where the spiral is heading (not where it is right now), so quick presses keep stepping
+    // (goTo puts item i exactly at target + 0.8, so that is where to read which item we're on)
+    const focus = live.current.target + 0.8 + 1e-6;
+    const rem = repeat ? focus - Math.floor(focus / layout.total) * layout.total : focus;
+    let i = 0;
+    for (let j = 0; j < N; j++) if (layout.start[j] <= rem) i = j;
+    const to = repeat ? mod(i + dir, N) : clamp(i + dir, 0, N - 1);
+    const s = live.current;
+    s.vel = 0;
+    if (repeat) {
+      const want = i + dir; // step across the end of the list into the next loop instead of rushing back
+      const loop = Math.floor(focus / layout.total) + Math.floor(want / N);
+      s.target = loop * layout.total + layout.start[to] - 0.8;
+    } else s.target = layout.start[to] - 0.8;
+  };
+  useEffect(() => {
+    if (!active) return undefined;
+    const onKey = (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      if (e.altKey || e.metaKey || e.ctrlKey) return;
+      if (e.target.closest?.('input, textarea, select, [contenteditable="true"]')) return;
+      if (document.querySelector('.landing')) return; // still on the front page
+      e.preventDefault();
+      keyRef.current(e.key === 'ArrowRight' ? 1 : -1);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [active]);
 
   return (
     <div
@@ -462,7 +501,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
         onBackground();
       }}
     >
-      <DraftingGrid variant="spiral" />
+      <DraftingGrid variant="spiral" fit={gridFit} />
 
       <svg className="spiral-guides" width={w} height={h} viewBox={`0 0 ${w} ${h}`} aria-hidden="true">
         <path d={mainPath} fill={COLORS.stroke} fillOpacity="0.75" />

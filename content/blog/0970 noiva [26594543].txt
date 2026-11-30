@@ -1,7 +1,3 @@
-tittel: Drømmelandskap
-title: Dreamscape
+kapittel: 2.1
 
-Et digitalt landskap i rosa og lilla med et slott, en benk og en figur med handleposer.
 
---- EN ---
-A digital landscape in pink and purple with a castle, a bench and a figure carrying shopping bags.

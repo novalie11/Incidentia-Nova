@@ -1,8 +1,3 @@
-tittel: Ikon: øyne (II)
-title: Icon: eyes (II)
 kapittel: 7.1
 
-Øynene igjen, med sterkere kontrast.
 
---- EN ---
-The eyes again, with stronger contrast.

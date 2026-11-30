@@ -1,7 +1,3 @@
-tittel: Treet
-title: The tree
 
-En blyantskisse av et stort tre med måne og stjerner på rosa papir.
 
---- EN ---
-A pencil sketch of a large tree with moon and stars on pink paper.
+

@@ -1,7 +1,4 @@
 tittel: &
 title: &
 
-Et et-tegn i grått, glitrende materiale.
 
---- EN ---
-An ampersand in grey, glittery material.

@@ -1,7 +1,3 @@
-tittel: Byggegjerdet
-title: The construction fence
 
-Byggegjerdet med fantasilandskapet.
 
---- EN ---
-The construction fence with the fantasy landscape.
+

@@ -1,8 +1,3 @@
-tittel: Ikon: forvitret sirkel
-title: Icon: weathered circle
 kapittel: 5.3
 
-En sirkel fylt med et nett av sprekker og lav.
 
---- EN ---
-A circle filled with a web of cracks and lichen.

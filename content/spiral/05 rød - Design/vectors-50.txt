@@ -1,8 +1,3 @@
-tittel: Ikon: måne
-title: Icon: moon
 kapittel: 4.2
 
-En halvmåne.
 
---- EN ---
-A crescent moon.

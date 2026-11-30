@@ -1,7 +1,3 @@
-tittel: Sol og fugl
-title: Sun and bird
 
-En barnetegning av en spiral-sol og en gul fugl over høyt gress.
 
---- EN ---
-A child's drawing of a spiral sun and a yellow bird above tall grass.
+

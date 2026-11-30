@@ -1,5 +1,5 @@
-tittel: Drøm: begravelsen i kirken
-title: Dream: the funeral in the church
+tittel: Drøm
+title: Dream
 
 Noe med en begravelse i en kirke
 

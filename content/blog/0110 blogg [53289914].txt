@@ -1,4 +1,3 @@
-tittel: Barnetegning
-title: Child's drawing
+
 
 

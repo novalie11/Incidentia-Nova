@@ -1,5 +1,6 @@
 tittel: Hybriditet
 title: Hybridity
+kapittel: 7.3
 
 Lysbilde om medier som blandes, og det hybride subjektet.
 

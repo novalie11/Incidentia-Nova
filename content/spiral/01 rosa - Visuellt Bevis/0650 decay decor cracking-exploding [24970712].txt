@@ -1,5 +1,6 @@
 tittel: Decay Decor
 title: Decay Decor
+kapittel: 1.1
 
 Visuelt bevis fra Decay Decor-arkivet.
 

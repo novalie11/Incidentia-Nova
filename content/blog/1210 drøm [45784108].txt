@@ -1,5 +1,5 @@
-tittel: Sanndrømt
-title: She dreamt true
+tittel: Drøm
+title: Dream
 
 Hun var sanndrømt
 E. Sa det om bestemoren sin

@@ -1,8 +1,3 @@
-tittel: Ikon: Litt mer
-title: Icon: A little more
 kapittel: 7.1
 
-«Litt mer»-logoen med fuglene som vektor.
 
---- EN ---
-The "Litt mer" logo with the birds as a vector.

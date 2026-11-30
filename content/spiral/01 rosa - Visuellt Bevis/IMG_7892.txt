@@ -2,7 +2,4 @@ tittel: Regndråper på glass
 title: Raindrops on glass
 kapittel: 5.1
 
-Dråper som perler seg på en grønnaktig flate.
 
---- EN ---
-Drops beading on a greenish surface.

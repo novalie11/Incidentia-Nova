@@ -1,8 +1,3 @@
-tittel: Ikon: slottet
-title: Icon: the castle
 kapittel: 8.2
 
-Et slott i en oval, som et gammelt merke.
 
---- EN ---
-A castle in an oval, like an old badge.

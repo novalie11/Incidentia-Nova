@@ -2,8 +2,9 @@ tittel: Klatring til skiltet
 title: Climbing to the sign
 år: 2024
 kapittel: 2.3
+koordinater: 59.906000, 10.803085
 
-En person klatrer opp en murvegg for å nå et skilt.
+Pappa klatrer opp en murvegg for å nå et skilt.
 
 --- EN ---
-A person climbs a stone wall to reach a sign.
+My dad climbs a stone wall to reach a sign.

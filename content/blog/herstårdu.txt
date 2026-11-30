@@ -1,9 +1,4 @@
 koordinater: 59.913764, 10.809736
 sted: Oslo
-tittel: Her står du
-title: You are here
 
-Et bykart så slitt at overflaten har sprukket opp – bare «Her står du» er tydelig.
 
---- EN ---
-A city map so worn its surface has cracked – only "You are here" is still clear.

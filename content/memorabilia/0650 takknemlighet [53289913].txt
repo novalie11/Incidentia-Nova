@@ -1,7 +1,3 @@
-tittel: Høst på Skar
-title: Autumn at Skar
 
-En barnetekst: «Vi klatret i treet … 100 blader faller ned … vi plukket blåbær».
 
---- EN ---
-A child's text: "We climbed the tree … 100 leaves fall down … we picked blueberries".
+

@@ -2,6 +2,7 @@ tittel: Rosa sky
 title: Pink cloud
 år: 2024
 kapittel: 5.1
+sted: Haringkade 125
 
 En rosa sky over en vei med sperringer i skumringen.
 
