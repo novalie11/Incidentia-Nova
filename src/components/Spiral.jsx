@@ -141,7 +141,7 @@ function ribbon(f, t0, t1, widthAt, dt = 0.04) {
   return `M${left.join('L')}L${right.reverse().join('L')}Z`;
 }
 
-export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null }) {
+export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null }) {
   const N = items.length;
   const vp = useViewport();
   const stars = useStars();
@@ -161,7 +161,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
 
   /* ── Items are spaced along the curve by their own size, so neighbours don't hide each other ── */
   const layout = useMemo(() => {
-    const f = items.map(sizeFactor);
+    const f = items.map((it) => sizeFactor(it) * (sizes?.[it.id] || 1));
     const along = Math.sqrt(1 + SPIRAL.b ** 2); // arc length per radian, relative to the radius
     const gapK = repeat ? SPIRAL.gap : SPIRAL.gap * 1.6; // a few stars get more room
     const gaps = f.map((fi, i) => (gapK * SPIRAL.sizeRatio * (fi + f[(i + 1) % f.length])) / 2 / along);
@@ -169,7 +169,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     let acc = 0;
     gaps.forEach((g) => { start.push(acc); acc += g; });
     return { gaps, start, total: acc || 1 };
-  }, [items, repeat]);
+  }, [items, repeat, sizes]);
 
   /** Travel along the spiral so that item i sits at the outer end, in full view. */
   const goTo = (i) => {
@@ -401,7 +401,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       }
 
       const base = Math.min(cap, p.r * sizeRatio);
-      const size = Math.min(SPIRAL.maxSizePx, base * sizeFactor(item));
+      const size = Math.min(SPIRAL.maxSizePx * (sizes ? 1.6 : 1), base * sizeFactor(item) * (sizes?.[item.id] || 1));
       if (size < minSize) continue;
       // keep the whole item on the page: squeeze it back inside the edges
       const x = clamp(p.x, area.x0 + size / 2, Math.max(area.x0 + size / 2, area.x1 - size / 2));
@@ -552,6 +552,8 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 opacity,
                 '--band': BANDS[item.band].color,
                 '--hover-scale': hoverScale.toFixed(2),
+                // the star badge shrinks with the element
+                '--star': `${clamp(size * 0.16, 7, 26).toFixed(1)}px`,
               }}
             >
               <button
@@ -568,6 +570,12 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                   <span className="asset__badge mono">{item.type === 'gif' ? 'GIF' : 'SCR'}</span>
                 )}
               </button>
+              {onResize && !dragging && (
+                <span className="size-ctrl" onPointerDown={(e) => e.stopPropagation()} onClick={(e) => e.stopPropagation()}>
+                  <button type="button" onClick={() => onResize(item.id, -1)} aria-label={lang === 'no' ? 'Mindre' : 'Smaller'} title={lang === 'no' ? 'Mindre' : 'Smaller'}>−</button>
+                  <button type="button" onClick={() => onResize(item.id, 1)} aria-label={lang === 'no' ? 'Større' : 'Bigger'} title={lang === 'no' ? 'Større' : 'Bigger'}>+</button>
+                </span>
+              )}
               {showLabel && (
                 <span
                   className="cluster-label mono"

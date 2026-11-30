@@ -1,7 +1,20 @@
 import { useCallback, useMemo } from 'react';
 import { archiveItems } from './data/archiveItems.js';
 import { blogAsItems } from './data/loadContent.js';
-import { useHashRoute, useLang, useOrder, useStars, useViewport, navigate } from './lib/hooks.js';
+import { useHashRoute, useLang, useOrder, useStars, useStarSizes, useViewport, navigate, readStarLangs } from './lib/hooks.js';
+
+/** Fix every { no, en } text of an item to one language, so a starred element stays in the language it was starred in. */
+function inLang(value, l, depth = 0) {
+  if (!value || Object.getPrototypeOf(value) !== Object.prototype || depth > 3) return value; // plain objects only
+  const keys = Object.keys(value);
+  if (keys.length && keys.every((k) => k === 'no' || k === 'en')) {
+    const v = value[l] || value[l === 'no' ? 'en' : 'no'];
+    return { no: v, en: v };
+  }
+  const out = {};
+  for (const k of keys) out[k] = inLang(value[k], l, depth + 1);
+  return out;
+}
 import Landing from './components/Landing.jsx';
 import Spiral from './components/Spiral.jsx';
 import Inspector from './components/Inspector.jsx';
@@ -31,14 +44,25 @@ export default function App() {
   const [lang, setLang] = useLang();
   const order = useOrder(archiveItems);
   const stars = useStars();
+  const starSizes = useStarSizes();
   const vp = useViewport();
   const byId = useMemo(() => Object.fromEntries([...archiveItems, ...blogAsItems].map((i) => [i.id, i])), []);
-  const starItems = stars.ids.map((id) => byId[id]).filter(Boolean);
+  const starLangs = useMemo(() => readStarLangs(), [stars.ids]); // eslint-disable-line react-hooks/exhaustive-deps
+  const starItems = useMemo(
+    () => stars.ids.map((id) => byId[id] && { ...inLang(byId[id], starLangs[id] || 'no'), starLang: starLangs[id] || 'no' }).filter(Boolean),
+    [stars.ids, starLangs, byId]
+  );
   const isStars = route.view === 'stars';
   const list = isStars ? starItems : order.ordered;
   const base = isStars ? '/stars' : '/spiral';
 
-  const selected = (route.view === 'spiral' || isStars) && route.assetId ? byId[route.assetId] ?? null : null;
+  const selected = !route.assetId
+    ? null
+    : route.view === 'spiral'
+      ? byId[route.assetId] ?? null
+      : isStars
+        ? starItems.find((i) => i.id === route.assetId) ?? null // in the language it was starred in
+        : null;
 
   const openAsset = useCallback((id) => navigate(`${base}/${encodeURIComponent(id)}`), [base]);
   const closeAsset = useCallback(() => navigate(base), [base]);
@@ -71,8 +95,10 @@ export default function App() {
         items={starItems}
         onMove={stars.move}
         repeat={false}
+        sizes={starSizes.sizes}
+        onResize={starSizes.resize}
         onBackground={closeAsset}
-        side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} />}
+        side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={starSizes.reset} />}
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
       {Page && <Page key={route.view} lang={lang} />}
