@@ -8,8 +8,8 @@ const c = {
   kicker: { no: '05 — Stjerner', en: '05 — Stars' },
   title: { no: 'Mitt stjernesystem', en: 'My Star System' },
   subtitle: {
-    no: 'Blokkene du har gitt en stjerne, i din egen spiral. Dra dem for å endre rekkefølgen, og lagre spiralen din som bilde (JPG, eller PNG uten bakgrunn).',
-    en: 'The blocks you have given a star, in a spiral of your own. Drag them to change the order, and save your spiral as an image (JPG, or PNG without background).',
+    no: 'Blokkene du har gitt en stjerne, i din egen spiral. Dra dem for å endre rekkefølgen, gjør dem større eller mindre med + og −, og lagre spiralen din som bilde (JPG, eller PNG uten bakgrunn).',
+    en: 'The blocks you have given a star, in a spiral of your own. Drag them to change the order, make them bigger or smaller with + and −, and save your spiral as an image (JPG, or PNG without background).',
   },
 };
 
@@ -33,7 +33,7 @@ const L = {
 };
 
 /** Left column of the star spiral: what it is, how many, and the downloads. */
-export function StarsPanel({ lang, items, compact }) {
+export function StarsPanel({ lang, items, compact, onClearSizes }) {
   const { clear } = useStars();
   const [status, setStatus] = useState(null);
   const stop = (e) => e.stopPropagation();
@@ -72,7 +72,7 @@ export function StarsPanel({ lang, items, compact }) {
           <button type="button" className="btn" onClick={() => downloadImage(true)} disabled={Boolean(status && status !== 'fail')}>
             {status === 'making-png' ? tx(L.making, lang) : tx(L.png, lang)}
           </button>
-          <button type="button" className="btn btn--small" onClick={clear}>{tx(L.clear, lang)}</button>
+          <button type="button" className="btn btn--small" onClick={() => { clear(); onClearSizes?.(); }}>{tx(L.clear, lang)}</button>
         </div>
       )}
       {status === 'fail' && <p className="stars__fail">{tx(L.jpgFail, lang)}</p>}

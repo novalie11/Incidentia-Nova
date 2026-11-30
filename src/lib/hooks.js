@@ -147,6 +147,10 @@ export function useOrder(items) {
 /* ───────── Stars: each visitor's favourite blocks (persisted in their own browser) ───────── */
 const STARS_KEY = 'nova-cosmografia:stars:v1';
 const STARS_EVENT = 'nova-cosmografia:stars';
+const STAR_LANG_KEY = 'nova-cosmografia:starLang:v1';
+
+/** The language each star was given in ({ id: 'no' | 'en' }). */
+export const readStarLangs = () => readStore(STAR_LANG_KEY, {});
 
 export function useStars() {
   const [ids, setIds] = useState(() => readStore(STARS_KEY, []));
@@ -166,9 +170,14 @@ export function useStars() {
   };
   const toggle = useCallback((id) => {
     const cur = readStore(STARS_KEY, []);
+    // remember the language the star was given in: the star system shows it in that language, untranslated
+    const langs = readStore(STAR_LANG_KEY, {});
+    if (cur.includes(id)) delete langs[id];
+    else langs[id] = document.documentElement.lang === 'en' ? 'en' : 'no';
+    writeStore(STAR_LANG_KEY, langs);
     save(cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]);
   }, []);
-  const clear = useCallback(() => save([]), []);
+  const clear = useCallback(() => { writeStore(STAR_LANG_KEY, {}); save([]); }, []);
   /** Move the star at index `from` so it ends up at index `to` (the order of the star spiral). */
   const move = useCallback((from, to) => {
     const cur = [...readStore(STARS_KEY, [])];
@@ -178,4 +187,27 @@ export function useStars() {
     save(cur);
   }, []);
   return { ids, has: (id) => ids.includes(id), toggle, clear, move };
+}
+
+/* ───────── Size of each element in «Mitt stjernesystem» (a multiplier per star, chosen by the visitor) ───────── */
+const STAR_SIZES_KEY = 'nova-cosmografia:starSizes:v1';
+export const STAR_SIZE = { step: 1.25, min: 0.4, max: 3.2 };
+
+export function useStarSizes() {
+  const [sizes, setSizes] = useState(() => readStore(STAR_SIZES_KEY, {}));
+  /** dir = +1 bigger, -1 smaller, 0 back to normal */
+  const resize = useCallback((id, dir) => {
+    setSizes((prev) => {
+      const cur = prev[id] || 1;
+      const raw = dir === 0 ? 1 : dir > 0 ? cur * STAR_SIZE.step : cur / STAR_SIZE.step;
+      const v = Math.min(STAR_SIZE.max, Math.max(STAR_SIZE.min, Math.round(raw * 1000) / 1000));
+      const next = { ...prev };
+      if (Math.abs(v - 1) < 0.01) delete next[id];
+      else next[id] = v;
+      writeStore(STAR_SIZES_KEY, next);
+      return next;
+    });
+  }, []);
+  const reset = useCallback(() => { setSizes({}); writeStore(STAR_SIZES_KEY, {}); }, []);
+  return { sizes, resize, reset };
 }
