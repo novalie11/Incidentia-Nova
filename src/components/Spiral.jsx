@@ -77,7 +77,7 @@ const mod = (k, n) => ((k % n) + n) % n;
  *  so scrolling reads the story forward (chapter I first). */
 const slotIndex = (k, n) => mod(k, n);
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
-const FOOTER_H = 52;
+const FOOTER_H = 58;
 
 /**
  * Fit the golden spiral into the page: try rotations, keep the one whose bounding box best matches
@@ -645,7 +645,11 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 )}
               </button>
               {onResize && !dragging && (
-                <span className="size-ctrl" onPointerDown={(e) => e.stopPropagation()} onClick={(e) => e.stopPropagation()}>
+                <span
+                  className="size-ctrl"
+                  onPointerDown={(e) => { e.stopPropagation(); suppressClick.current = true; window.setTimeout(() => { suppressClick.current = false; }, 400); }}
+                  onClick={(e) => e.stopPropagation()}
+                >
                   <button type="button" onClick={() => onResize(item.id, -1)} aria-label={lang === 'no' ? 'Mindre' : 'Smaller'} title={lang === 'no' ? 'Mindre' : 'Smaller'}>−</button>
                   <button type="button" onClick={() => onResize(item.id, 1)} aria-label={lang === 'no' ? 'Større' : 'Bigger'} title={lang === 'no' ? 'Større' : 'Bigger'}>+</button>
                 </span>

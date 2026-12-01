@@ -65,7 +65,7 @@ function registration(x, y, key) {
 
 function build(w, h) {
   const m = Math.max(16, Math.round(w * 0.035));
-  const footer = 56;
+  const footer = 62;
 
   // Fine 8px baseline grid + 64px major grid (black)
   let minor = '';

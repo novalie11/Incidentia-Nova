@@ -1,6 +1,6 @@
 tittel: globular cluster   Google søk
 title: globular cluster   Google søk
-lenke: https://google.com/search
+lenke: https://en.wikipedia.org/wiki/Globular_cluster
 
 Hubble-bilder av en kulehop – tusenvis av stjerner tett sammen.
 

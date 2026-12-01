@@ -1,6 +1,6 @@
 tittel: Norsk etymologisk ordbok
 title: Norwegian etymological dictionary
-lenke: https://google.com/search
+lenke: https://core.ac.uk/download/233658994.pdf
 kapittel: 7.2
 
 Yann de Caprona, «Norsk etymologisk ordbok» – over 12 000 ord og deres opprinnelse.

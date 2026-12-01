@@ -4,7 +4,7 @@ norsk: Kirsebærplukking
 ordklasse: substantiv
 class: noun
 ordbok: Kirsebærplukking
-lenke: https://no.wikipedia.org/wiki/Kirseb%C3%A6rplukking
+lenke: https://en.wikipedia.org/wiki/Cherry_picking
 kapittel: 7.3
 
 Å plukke ut bare de eksemplene som passer argumentet, og overse resten.

@@ -60,8 +60,8 @@ export const information = {
   colophon: {
     title: { no: 'Kolofon', en: 'Colophon' },
     text: {
-      no: 'Satt i EB Garamond SC, Baskerville Italic, Adobe Garamond Pro Italic, Edition International og Times New Roman (ordboken). Farger: grønn #00FF00 og rosa #FF00B3 med svart #000000 på helt hvitt #FFFFFF; aksenter i blått #0013FF og rødt #FF0000.',
-      en: 'Set in EB Garamond SC, Baskerville Italic, Adobe Garamond Pro Italic, Edition International and Times New Roman (the dictionary). Colours: green #00FF00 and pink #FF00B3 with black #000000 on pure white #FFFFFF; accents in blue #0013FF and red #FF0000.',
+      no: 'Satt i EB Garamond SC, Baskerville Italic, Adobe Garamond Pro Italic, Geist og Times New Roman (ordboken). Farger: grønn #00FF00 og rosa #FF00B3 med svart #000000 på helt hvitt #FFFFFF; aksenter i blått #0013FF og rødt #FF0000.',
+      en: 'Set in EB Garamond SC, Baskerville Italic, Adobe Garamond Pro Italic, Geist and Times New Roman (the dictionary). Colours: green #00FF00 and pink #FF00B3 with black #000000 on pure white #FFFFFF; accents in blue #0013FF and red #FF0000.',
     },
   },
 };
