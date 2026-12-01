@@ -1,6 +1,6 @@
 tittel: Soria Moria
 title: Soria Moria
-lenke: https://google.com/search
+lenke: https://www.nasjonalmuseet.no/samlingen/objekt/NG.M.00546
 
 Theodor Kittelsens «Soria Moria slott» (1900): Askeladden ser slottet lyse langt borte.
 

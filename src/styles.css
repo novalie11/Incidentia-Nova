@@ -8,7 +8,7 @@
   --ink-2: rgba(0, 0, 0, 0.64);
   --ink-3: rgba(0, 0, 0, 0.42);
   --hair: rgba(0, 0, 0, 0.16);
-  --footer-h: 52px;
+  --footer-h: 58px;
   --blue: #0013FF; /* accent */
   --red: #FF0000; /* accent */
   /* Typography — three faces */
@@ -40,7 +40,7 @@ body {
   background: var(--paper);
   color: var(--black);
   font-family: var(--sans);
-  font-size: 16px;
+  font-size: 17.92px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   font-style: italic;
@@ -55,7 +55,7 @@ body {
 .kicker {
   margin: 0 0 8px;
   font-family: var(--sc);
-  font-size: 14px;
+  font-size: 15.68px;
   letter-spacing: 0.04em;
   text-transform: none;
   color: var(--ink-2);
@@ -68,7 +68,7 @@ body {
   padding-top: 10px;
   border-top: 1px solid var(--black);
   font-family: var(--sc);
-  font-size: 14px;
+  font-size: 15.68px;
   font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: none;
@@ -89,7 +89,7 @@ body {
   background: var(--paper);
   color: var(--black);
   font-family: var(--sc);
-  font-size: 15px;
+  font-size: 16.8px;
   letter-spacing: 0.08em;
   text-transform: none;
   text-decoration: none;
@@ -192,13 +192,13 @@ body {
 }
 
 .landing__placeholder-mark {
-  font-size: clamp(28px, 6vmin, 54px);
+  font-size: clamp(31.36px, 6vmin, 60.48px);
   font-weight: 600;
   letter-spacing: -0.02em;
 }
 
 .landing__placeholder-note {
-  font-size: 11px;
+  font-size: 12.32px;
   color: var(--ink-2);
   line-height: 1.6;
 }
@@ -210,7 +210,7 @@ body {
   right: 0;
   margin: 0;
   text-align: center;
-  font-size: 14px;
+  font-size: 15.68px;
   letter-spacing: 0.04em;
   text-transform: none;
   font-family: var(--sc);
@@ -275,7 +275,7 @@ body {
 
 .spiral-guides__label {
   font-family: var(--sc);
-  font-size: 13px;
+  font-size: 14.56px;
   fill: var(--green);
   opacity: 0.8;
   font-variant-caps: small-caps;
@@ -356,7 +356,7 @@ body {
   padding: 1px 4px;
   background: var(--band, var(--black));
   color: var(--paper);
-  font-size: 8px;
+  font-size: 8.96px;
   letter-spacing: 0.1em;
 }
 
@@ -400,7 +400,7 @@ body {
   background: var(--paper);
   border: 1px solid var(--band);
   color: var(--band);
-  font-size: 13px;
+  font-size: 14.56px;
   letter-spacing: 0.04em;
   text-transform: none;
   font-family: var(--sc);
@@ -431,7 +431,7 @@ body {
   border: 0;
   background: none;
   font-family: var(--sans);
-  font-size: 15px;
+  font-size: 16.8px;
   font-weight: 600;
   letter-spacing: 0.16em;
   color: var(--black);
@@ -442,7 +442,7 @@ body {
 .hud__hint {
   margin: 4px 0 10px;
   font-family: var(--sc);
-  font-size: 13.5px;
+  font-size: 15.12px;
   color: var(--ink-2);
   font-variant-caps: small-caps;
   font-style: normal;
@@ -455,7 +455,7 @@ body {
   display: grid;
   gap: 3px;
   font-family: var(--sc);
-  font-size: 13px;
+  font-size: 14.56px;
   letter-spacing: 0.08em;
   text-transform: none;
   font-variant-caps: small-caps;
@@ -483,14 +483,14 @@ body {
   padding: 10px 12px;
   background: rgba(255, 255, 255, 0.9);
   border: 1px solid var(--hair);
-  font-size: 10px;
+  font-size: 11.2px;
   color: var(--ink-2);
   text-align: right;
 }
 
 .hud--readout span:first-child {
   color: var(--pink);
-  font-size: 12px;
+  font-size: 13.44px;
   margin-bottom: 3px;
 }
 
@@ -528,7 +528,7 @@ body {
 }
 
 .inspector__index {
-  font-size: 11px;
+  font-size: 12.32px;
   letter-spacing: 0.1em;
   color: var(--ink-2);
 }
@@ -539,7 +539,7 @@ body {
   height: 40px;
   border: 1px solid var(--black);
   background: var(--paper);
-  font-size: 22px;
+  font-size: 24.64px;
   line-height: 1;
   cursor: pointer;
 }
@@ -570,7 +570,7 @@ body {
   padding: clamp(28px, 5vw, 64px);
   min-height: 32vh;
   border-left: 8px solid var(--band, var(--pink));
-  font-size: clamp(22px, 2.3vw, 38px);
+  font-size: clamp(24.64px, 2.58vw, 42.56px);
   font-weight: 300;
   line-height: 1.22;
   letter-spacing: -0.01em;
@@ -585,7 +585,7 @@ body {
 
 .inspector__title {
   margin: 0 0 18px;
-  font-size: clamp(24px, 2.4vw, 34px);
+  font-size: clamp(26.88px, 2.69vw, 38.08px);
   font-weight: 500;
   line-height: 1.1;
   letter-spacing: -0.015em;
@@ -597,7 +597,7 @@ body {
   gap: 0;
   margin: 0;
   border-top: 1px solid var(--hair);
-  font-size: 11.5px;
+  font-size: 12.88px;
 }
 
 .meta > div {
@@ -606,7 +606,7 @@ body {
 }
 
 .meta dt {
-  font-size: 13px;
+  font-size: 14.56px;
   letter-spacing: 0.04em;
   text-transform: none;
   font-family: var(--sc);
@@ -622,7 +622,7 @@ body {
 .inspector__desc {
   margin: 0;
   max-width: 62ch;
-  font-size: 17px;
+  font-size: 19.04px;
   line-height: 1.55;
 }
 
@@ -645,7 +645,7 @@ body {
   background: var(--paper);
   color: var(--black);
   font-family: var(--sc);
-  font-size: 14px;
+  font-size: 15.68px;
   letter-spacing: 0.04em;
   cursor: pointer;
   font-variant-caps: small-caps;
@@ -668,7 +668,7 @@ body {
 .lang-toggle--lg button {
   min-width: 64px;
   padding: 10px 18px;
-  font-size: 15px;
+  font-size: 16.8px;
   font-weight: 500;
   letter-spacing: 0.16em;
 }
@@ -703,7 +703,7 @@ body {
   display: flex;
   align-items: baseline;
   gap: 12px;
-  font-size: 10.5px;
+  font-size: 11.76px;
   color: var(--ink-2);
 }
 
@@ -744,7 +744,7 @@ body {
 }
 
 .comment-form label > span {
-  font-size: 13px;
+  font-size: 14.56px;
   letter-spacing: 0.04em;
   text-transform: none;
   font-family: var(--sc);
@@ -762,7 +762,7 @@ body {
   background: var(--paper);
   color: var(--black);
   font: inherit;
-  font-size: 15px;
+  font-size: 16.8px;
   resize: vertical;
 }
 
@@ -781,7 +781,7 @@ body {
 }
 
 .comment-form__row small {
-  font-size: 10px;
+  font-size: 11.2px;
   color: var(--ink-3);
 }
 
@@ -825,7 +825,7 @@ body {
   border-top: 3px solid transparent;
   color: var(--black);
   font-family: var(--sc);
-  font-size: 14.5px;
+  font-size: 16.24px;
   letter-spacing: 0.08em;
   text-transform: none;
   text-decoration: none;
@@ -909,7 +909,7 @@ body {
 .subpage__head h1 {
   margin: 0;
   max-width: 22ch;
-  font-size: clamp(34px, 5vw, 66px);
+  font-size: clamp(38.08px, 5.6vw, 73.92px);
   font-weight: 500;
   line-height: 1.02;
   letter-spacing: -0.025em;
@@ -918,14 +918,14 @@ body {
 .subpage__subtitle {
   margin: 16px 0 0;
   max-width: 60ch;
-  font-size: clamp(17px, 1.6vw, 21px);
+  font-size: clamp(19.04px, 1.79vw, 23.52px);
   font-weight: 300;
   color: var(--pink);
 }
 
 .lede {
   max-width: 62ch;
-  font-size: clamp(18px, 1.6vw, 22px);
+  font-size: clamp(20.16px, 1.79vw, 24.64px);
   font-weight: 300;
   line-height: 1.45;
 }
@@ -961,7 +961,7 @@ body {
 .numbered li::before {
   content: counter(n, decimal-leading-zero);
   font-family: var(--sc);
-  font-size: 14px;
+  font-size: 15.68px;
   color: var(--blue);
   padding-top: 4px;
   font-variant-caps: small-caps;
@@ -987,7 +987,7 @@ body {
   margin: 12px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 10.5px;
+  font-size: 11.76px;
 }
 
 .swatches li {
@@ -1023,7 +1023,7 @@ body {
   border: 1px solid var(--hair);
   background: var(--paper);
   font: inherit;
-  font-size: 13px;
+  font-size: 14.56px;
   cursor: pointer;
 }
 
@@ -1050,14 +1050,14 @@ body {
   position: absolute;
   top: 22px;
   right: 0;
-  font-size: 11px;
+  font-size: 12.32px;
   color: var(--accent);
 }
 
 .dict-entry__word {
   margin: 0;
   padding-right: 40px;
-  font-size: clamp(24px, 2.4vw, 32px);
+  font-size: clamp(26.88px, 2.69vw, 35.84px);
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.1;
@@ -1065,13 +1065,13 @@ body {
 
 .dict-entry__pos {
   margin: 6px 0 12px;
-  font-size: 11px;
+  font-size: 12.32px;
   color: var(--ink-2);
 }
 
 .dict-entry__def {
   margin: 0;
-  font-size: 17px;
+  font-size: 19.04px;
 }
 
 .dict-entry__ex {
@@ -1084,7 +1084,7 @@ body {
 
 .dict-entry__alt {
   margin: 14px 0 0;
-  font-size: 13.5px;
+  font-size: 15.12px;
   letter-spacing: 0.08em;
   text-transform: none;
   font-family: var(--sc);
@@ -1101,7 +1101,7 @@ body {
   padding: 28px 32px;
   border-left: 3px solid var(--pink);
   background: rgba(255, 255, 255, 0.9);
-  font-size: clamp(19px, 2vw, 26px);
+  font-size: clamp(21.28px, 2.24vw, 29.12px);
   font-weight: 300;
   font-style: italic;
   line-height: 1.4;
@@ -1132,13 +1132,13 @@ body {
 
 .memo__name {
   margin: 0;
-  font-size: 22px;
+  font-size: 24.64px;
   font-weight: 500;
 }
 
 .memo__years {
   margin: 4px 0 14px;
-  font-size: 11px;
+  font-size: 12.32px;
   color: var(--ink-2);
 }
 
@@ -1176,13 +1176,13 @@ body {
   display: grid;
   gap: 2px;
   padding: 8px 0 0;
-  font-size: 14px;
+  font-size: 15.68px;
   color: var(--ink-2);
 }
 
 .post--image figcaption .mono,
 .post--diary time {
-  font-size: 13.5px;
+  font-size: 15.12px;
   letter-spacing: 0.04em;
   text-transform: none;
   font-family: var(--sc);
@@ -1199,7 +1199,7 @@ body {
 
 .post--diary h2 {
   margin: 6px 0 8px;
-  font-size: 21px;
+  font-size: 23.52px;
   font-weight: 500;
   line-height: 1.2;
 }
@@ -1211,7 +1211,7 @@ body {
 .post--fragment {
   padding: 22px 20px;
   border-left: 3px solid var(--accent);
-  font-size: 22px;
+  font-size: 24.64px;
   font-weight: 300;
   font-style: italic;
   line-height: 1.3;
@@ -1277,7 +1277,7 @@ body {
   letter-spacing: 0.03em;
   font-weight: 500;
 }
-.wordmark { font-size: 21px; }
+.wordmark { font-size: 23.52px; }
 
 .inspector__title,
 .dict-entry__word,
@@ -1313,7 +1313,7 @@ body {
 .reset-order {
   margin-top: 12px;
   padding: 4px 10px;
-  font-size: 14px;
+  font-size: 15.68px;
   pointer-events: auto;
   border-color: var(--red);
   color: var(--red);
@@ -1358,14 +1358,14 @@ body {
 }
 .inspector__media { display: flex; justify-content: center; }
 
-/* Footer menu in Edition International thin */
+/* Footer menu in Geist light */
 .footer__link {
-  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-weight: 300;
   font-style: normal;
   font-variant-caps: normal;
   letter-spacing: 0.01em;
-  font-size: 15px;
+  font-size: 16.8px;
 }
 
 .reset-order--float {
@@ -1392,7 +1392,7 @@ body {
   line-height: 1.1;
   text-align: left;
 }
-.asset-text--chapter.asset-text--full { min-height: 32vh; font-size: clamp(28px, 3.2vw, 54px); }
+.asset-text--chapter.asset-text--full { min-height: 32vh; font-size: clamp(31.36px, 3.58vw, 60.48px); }
 .asset-chapter__num { font-style: normal; font-size: 0.7em; letter-spacing: 0.12em; color: var(--pink); }
 .asset-text--word.asset-text--thumb {
   display: block;
@@ -1408,9 +1408,9 @@ body {
   white-space: nowrap;
   -webkit-line-clamp: unset;
 }
-.asset-text--word.asset-text--full { color: var(--blue); font-size: clamp(34px, 4.4vw, 72px); }
+.asset-text--word.asset-text--full { color: var(--blue); font-size: clamp(38.08px, 4.93vw, 80.64px); }
 .inspector__word { margin: -0.4em 0 1em; color: var(--blue); }
-.cluster-label { font-size: 12px; }
+.cluster-label { font-size: 13.44px; }
 .dict-entry__word a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--accent); }
 .dict-entry__word a:hover { color: var(--blue); }
 
@@ -1420,25 +1420,25 @@ body {
 .chapter__title:hover { color: var(--pink); }
 .chapter__title .mono { font-style: normal; font-size: 0.7em; margin-right: 0.3em; color: var(--pink); }
 .chapter__intro { margin: 0.35em 0 0.4em; }
-.chapter__subs { font-size: 12px; color: rgba(0, 0, 0, 0.6); }
+.chapter__subs { font-size: 13.44px; color: rgba(0, 0, 0, 0.6); }
 
 .gratitude { columns: 4 240px; column-gap: 18px; margin-top: 2.5em; }
 .gratitude__item, .gratitude__text { break-inside: avoid; margin: 0 0 18px; }
 .gratitude__item img, .gratitude__item video { display: block; width: 100%; height: auto; border: 1px solid var(--accent); }
-.gratitude__item figcaption { display: flex; flex-direction: column; gap: 0.2em; padding-top: 0.4em; font-size: 14px; }
+.gratitude__item figcaption { display: flex; flex-direction: column; gap: 0.2em; padding-top: 0.4em; font-size: 15.68px; }
 .gratitude__text {
   padding: 1em 1.1em;
   border-left: 4px solid var(--accent);
   background: var(--paper);
   font-family: var(--display);
   font-style: italic;
-  font-size: 18px;
+  font-size: 20.16px;
   line-height: 1.3;
   white-space: pre-line;
 }
-.gratitude__title { display: block; margin-bottom: 0.4em; font-style: normal; font-size: 12px; color: rgba(0, 0, 0, 0.6); }
+.gratitude__title { display: block; margin-bottom: 0.4em; font-style: normal; font-size: 13.44px; color: rgba(0, 0, 0, 0.6); }
 .gratitude__item figcaption, .gratitude__text { overflow-wrap: anywhere; }
-.post__label { display: block; margin-bottom: 0.5em; font-size: 12px; color: rgba(0, 0, 0, 0.6); }
+.post__label { display: block; margin-bottom: 0.5em; font-size: 13.44px; color: rgba(0, 0, 0, 0.6); }
 .post--diary p, .post--fragment { white-space: pre-line; overflow-wrap: anywhere; }
 .post--dream { border-left: 4px solid var(--accent); }
 .post--image figcaption { overflow-wrap: anywhere; }
@@ -1467,7 +1467,7 @@ body {
   width: 100%;
 }
 .story-nav button:focus-visible { outline: 1px solid var(--blue); outline-offset: 2px; }
-.story-nav__kicker { margin: 0; font-size: 11px; letter-spacing: 0.08em; color: rgba(0, 0, 0, 0.55); }
+.story-nav__kicker { margin: 0; font-size: 12.32px; letter-spacing: 0.08em; color: rgba(0, 0, 0, 0.55); }
 .story-nav__chapters { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .story-nav__chapter > button {
   display: flex;
@@ -1476,25 +1476,25 @@ body {
   padding: 4px 0;
   font-family: var(--display);
   font-style: italic;
-  font-size: 16px;
+  font-size: 17.92px;
   line-height: 1.2;
   color: var(--black);
   transition: color 0.25s, opacity 0.25s;
 }
 .story-nav__chapter > button:hover { color: var(--pink); }
-.story-nav__roman { flex: 0 0 26px; font-style: normal; font-size: 11px; color: var(--pink); }
+.story-nav__roman { flex: 0 0 26px; font-style: normal; font-size: 12.32px; color: var(--pink); }
 .story-nav__chapter.is-past > button { opacity: 0.45; }
-.story-nav__chapter.is-current > button { font-size: 20px; }
+.story-nav__chapter.is-current > button { font-size: 22.4px; }
 .story-nav__chapter.is-current > button .story-nav__title { border-bottom: 2px solid var(--pink); }
 .story-nav__intro {
   margin: 4px 0 6px 34px;
   font-family: var(--display);
   font-style: italic;
-  font-size: 13px;
-  line-height: 1.35;
+  font-size: 17.5px; /* the chapter descriptions in the story column, a few sizes up */
+  line-height: 1.32;
   color: rgba(0, 0, 0, 0.75);
 }
-.story-nav__subs { list-style: none; margin: 4px 0 8px 34px; padding: 0; display: grid; gap: 2px; font-size: 11px; }
+.story-nav__subs { list-style: none; margin: 4px 0 8px 34px; padding: 0; display: grid; gap: 2px; font-size: 12.32px; }
 .story-nav__subs button { padding: 2px 0; color: rgba(0, 0, 0, 0.6); }
 .story-nav__subs button:hover { color: var(--blue); }
 .story-nav__subs button:disabled { opacity: 0.3; cursor: default; }
@@ -1504,7 +1504,7 @@ body {
   margin-top: auto;
   padding-top: 8px !important;
   border-top: 1px solid rgba(0, 0, 0, 0.15);
-  font-size: 11px;
+  font-size: 12.32px;
   color: var(--blue);
 }
 .story-nav__next:hover { color: var(--pink); }
@@ -1521,7 +1521,7 @@ body {
   padding: 6px 10px;
   background: rgba(255, 255, 255, 0.92);
   border: 1px solid var(--hair, rgba(0, 0, 0, 0.15));
-  font-size: 11px;
+  font-size: 12.32px;
 }
 .story-bar button { all: unset; cursor: pointer; }
 .story-bar__next { color: var(--blue); }
@@ -1529,16 +1529,16 @@ body {
 
 /* ═══════════════════════ Stars (favourites) ═══════════════════════ */
 .star-box { margin: 2em 0 1em; padding-top: 1.2em; border-top: 1px solid rgba(0, 0, 0, 0.85); }
-.star-btn { font-size: 15px; }
+.star-btn { font-size: 16.8px; }
 .star-btn.is-on { background: var(--pink); border-color: var(--pink); color: var(--paper); }
-.star-box__note { margin-top: 0.7em; font-size: 14px; color: rgba(0, 0, 0, 0.6); }
+.star-box__note { margin-top: 0.7em; font-size: 15.68px; color: rgba(0, 0, 0, 0.6); }
 .star-box__note a { color: var(--blue); }
 .asset__star {
   position: absolute;
   top: -0.55em;
   right: -0.45em;
   z-index: 2;
-  font-size: 18px;
+  font-size: 20.16px;
   line-height: 1;
   color: var(--pink);
   text-shadow: 0 0 2px #fff, 0 0 4px #fff;
@@ -1550,12 +1550,12 @@ body {
 .star-card { margin: 0; break-inside: avoid; }
 .star-card__media { display: block; border: 1px solid var(--accent); background: var(--paper); text-decoration: none; color: inherit; }
 .star-card__media .asset-media--full { display: block; width: 100%; height: auto; }
-.star-card__media .asset-text--full { min-height: 0; font-size: 20px; padding: 18px; }
+.star-card__media .asset-text--full { min-height: 0; font-size: 22.4px; padding: 20.16px; }
 .star-card figcaption { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; padding-top: 8px; }
 .star-card__star { color: var(--pink); }
 .star-card__title { font-family: var(--display); font-style: italic; }
-.star-card__chapter, .star-card__remove { grid-column: 2; font-size: 11px; color: rgba(0, 0, 0, 0.55); }
-.star-card__remove { all: unset; grid-column: 2; font-size: 11px; color: var(--blue); cursor: pointer; justify-self: start; }
+.star-card__chapter, .star-card__remove { grid-column: 2; font-size: 12.32px; color: rgba(0, 0, 0, 0.55); }
+.star-card__remove { all: unset; grid-column: 2; font-size: 12.32px; color: var(--blue); cursor: pointer; justify-self: start; }
 .stars-sheet__print-head { display: none; }
 
 @media print {
@@ -1579,24 +1579,24 @@ body {
 }
 
 /* ═══════════════════════ The star spiral («Mitt stjernesystem») ═══════════════════════ */
-.stars-panel__title { margin: 0; font-family: var(--display); font-style: italic; font-weight: 400; font-size: 24px; line-height: 1.1; }
+.stars-panel__title { margin: 0; font-family: var(--display); font-style: italic; font-weight: 400; font-size: 26.88px; line-height: 1.1; }
 .stars-panel .stars-panel__intro { margin-left: 0; }
-.stars-panel__count { margin: 0; font-size: 12px; color: var(--pink); }
+.stars-panel__count { margin: 0; font-size: 13.44px; color: var(--pink); }
 .stars-panel__actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .stars-panel .btn {
   padding: 6px 10px;
   border: 1px solid var(--black);
   background: var(--paper);
   font-family: var(--sc, inherit);
-  font-size: 13px;
+  font-size: 14.56px;
   cursor: pointer;
   width: auto;
 }
 .stars-panel .btn--solid { background: var(--pink); border-color: var(--pink); color: var(--paper); }
 .stars-panel .btn:disabled { opacity: 0.5; cursor: default; }
 .stars-panel a.story-nav__next { text-decoration: none; }
-.stars-panel--compact h2 { font-size: 14px; margin: 0; }
-.stars-panel--compact .stars-panel__actions .btn { padding: 2px 6px; font-size: 11px; }
+.stars-panel--compact h2 { font-size: 15.68px; margin: 0; }
+.stars-panel--compact .stars-panel__actions .btn { padding: 2px 6px; font-size: 12.32px; }
 .stars-print { display: none; }
 
 @media print {
@@ -1606,9 +1606,9 @@ body {
   body.print-stars .stars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14pt; }
   body.print-stars .star-card { break-inside: avoid; page-break-inside: avoid; }
 }
-.inspector__source { display: inline-block; margin: 0.2em 0 1.2em; font-size: 13px; text-decoration: none; }
+.inspector__source { display: inline-block; margin: 0.2em 0 1.2em; font-size: 14.56px; text-decoration: none; }
 .inspector__media-link { display: block; cursor: alpha; cursor: pointer; }
-.dict-entry__link { font-size: 11px; margin-top: 0.4em; }
+.dict-entry__link { font-size: 12.32px; margin-top: 0.4em; }
 .dict-entry__link a { color: var(--blue); text-decoration: none; }
 
 /* ═══════════════════════ Landing film → fades into the spiral ═══════════════════════ */
@@ -1628,7 +1628,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.6);
   background: rgba(0, 0, 0, 0.35);
   color: #fff;
-  font-size: 11px;
+  font-size: 12.32px;
   letter-spacing: 0.06em;
   cursor: pointer;
 }
@@ -1644,7 +1644,7 @@ body {
   padding: 4px 8px;
   border: 1px solid var(--hair, rgba(0, 0, 0, 0.15));
   background: rgba(255, 255, 255, 0.92);
-  font-size: 11px;
+  font-size: 12.32px;
   letter-spacing: 0.04em;
   cursor: pointer;
   color: var(--black);
@@ -1658,17 +1658,17 @@ body {
 .band-key__swatch { width: 44px; height: 44px; border: 1px solid rgba(0, 0, 0, 0.2); }
 .band-key__body { display: grid; gap: 2px; }
 .band-key__label { font-family: var(--display); font-style: italic; font-size: 1.15em; }
-.band-key__meta { font-size: 11px; color: rgba(0, 0, 0, 0.55); }
+.band-key__meta { font-size: 12.32px; color: rgba(0, 0, 0, 0.55); }
 .band-key__text { font-size: 0.95em; }
 .bands__intro { margin: 0 0 1em; }
 
 .place { margin: 0 0 1.4em; }
-.place__coords { margin: 0 0 0.5em; font-size: 12px; }
+.place__coords { margin: 0 0 0.5em; font-size: 13.44px; }
 .place__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-.place__choose, .place__apps button { all: unset; cursor: pointer; font-size: 11px; color: var(--blue); }
+.place__choose, .place__apps button { all: unset; cursor: pointer; font-size: 12.32px; color: var(--blue); }
 .place__apps { list-style: none; margin: 0.5em 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .place__apps button[aria-current='true'] { color: var(--black); text-decoration: underline; }
-.place-link--compact { font-size: 11px; color: var(--blue); text-decoration: none; }
+.place-link--compact { font-size: 12.32px; color: var(--blue); text-decoration: none; }
 
 /* ── Nova's decayed star as the cursor on every page (content/landing/decayed star.png) ──
    A real system cursor, so it never lags. Bigger star over things you can click.
@@ -1704,12 +1704,12 @@ html input[type="text"], html input[type="email"], html input:not([type]), html 
 .spiral-stage.is-exporting .asset, .spiral-stage.is-exporting .asset * { transform: none !important; }
 
 /* ── source / credit line (kilde: and lenke: in the text files) ── */
-.source-line { display: flex; flex-wrap: wrap; gap: 0 0.8em; margin-top: 0.4em; font-size: 11px; letter-spacing: 0.04em; opacity: 0.75; font-style: normal; }
+.source-line { display: flex; flex-wrap: wrap; gap: 0 0.8em; margin-top: 0.4em; font-size: 12.32px; letter-spacing: 0.04em; opacity: 0.75; font-style: normal; }
 .source-line a { color: inherit; }
-.inspector__credit { margin: 0 0 1em; font-size: 12px; opacity: 0.8; }
+.inspector__credit { margin: 0 0 1em; font-size: 13.44px; opacity: 0.8; }
 
 /* the star badge follows the element's size (set per element as --star in Spiral.jsx) */
-.spiral-item .asset__star { font-size: var(--star, 18px); }
+.spiral-item .asset__star { font-size: var(--star, 20.16px); }
 .spiral-item .asset__star .star-icon { width: var(--star, 26px); height: var(--star, 26px); }
 
 /* «Mitt stjernesystem»: − / + under each element to make it smaller or bigger */
@@ -1730,9 +1730,9 @@ html input[type="text"], html input[type="email"], html input:not([type]), html 
 .asset-text--chapter { box-sizing: border-box; aspect-ratio: 1 / 1; overflow: hidden; }
 .asset-text--chapter.asset-text--full { width: min(100%, 62vh); min-height: 0; height: auto; flex: none; }
 
-/* the blog's heading: plain «Blogg» / «Blog» in Edition International thin */
+/* the blog's heading: plain «Blogg» / «Blog» in Geist light */
 .subpage__head h1.subpage__title--sans {
-  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-style: normal;
   font-weight: 400;
   letter-spacing: -0.01em;
@@ -1741,7 +1741,7 @@ html input[type="text"], html input[type="email"], html input:not([type]), html 
 /* the star in the corner of the picture in the sidebar, as on the blog — always visible there */
 .inspector__media { position: relative; }
 .inspector__media .star-toggle--inspector { opacity: 1; top: 12px; right: 12px; }
-.star-status { display: flex; align-items: center; gap: 8px; margin: 1.4em 0 0; font-size: 12px; letter-spacing: 0.08em; }
+.star-status { display: flex; align-items: center; gap: 8px; margin: 1.4em 0 0; font-size: 13.44px; letter-spacing: 0.08em; }
 .star-status .star-icon { width: 18px; height: 18px; }
 .star-status a { color: inherit; }
 .star-status.is-on { color: var(--pink); }
@@ -1768,13 +1768,13 @@ h2.dict-entry__word,
   font-style: normal !important; /* regular, not italic */
 }
 
-/* thin weight for the menu and the page headings set in Edition International */
+/* thin weight for the menu and the page headings set in Geist */
 .footer__link, .subpage__head h1.subpage__title--sans { font-weight: 300; }
 
-/* the Information page set entirely in Edition International (it has no italics, so everything stands upright) */
+/* the Information page set entirely in Geist (it has no italics, so everything stands upright) */
 .subpage--info,
 .subpage--info * {
-  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
   font-style: normal !important;
   font-variant: normal !important;
 }
@@ -1799,22 +1799,22 @@ h2.dict-entry__word,
 .asset-dictcard__word { font-family: 'Times New Roman', Times, serif; font-style: normal; font-size: 2.1em; line-height: 1.05; color: var(--black); }
 .asset-dictcard__pos { font-size: 0.8em; letter-spacing: 0.08em; color: var(--ink-2, #555); }
 .asset-dictcard__def { font-family: var(--display); font-style: italic; font-size: 1em; line-height: 1.3; }
-.asset-dictcard--full { padding: clamp(28px, 5vw, 64px); font-size: clamp(14px, 1.3vw, 20px); min-height: 32vh; }
+.asset-dictcard--full { padding: clamp(28px, 5vw, 64px); font-size: clamp(15.68px, 1.46vw, 22.4px); min-height: 35.84vh; }
 .asset-dictcard--full .asset-dictcard__word { font-size: 2.6em; }
 
-/* the story column: chapter titles and the sub-chapter menu in Edition International (the explanations stay in Baskerville,
+/* the story column: chapter titles and the sub-chapter menu in Geist (the explanations stay in Baskerville,
    «Fortellingen» stays in Garamond small caps) */
-.story-nav__title { font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-style: normal; font-weight: 400; }
+.story-nav__title { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-style: normal; font-weight: 400; }
 .story-nav__subs, .story-nav__subs button, .story-nav__subs a {
-  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-variant: normal; font-style: normal; font-weight: 400; text-transform: none; letter-spacing: 0.01em;
 }
 /* «Spiral» in the menu in the bold weight */
 .footer__link.footer__link--spiral { font-weight: 700; }
 
-/* dictionary definitions in Edition International 50 (on the dictionary page and on dictionary cards in the star system) */
+/* dictionary definitions in Geist (on the dictionary page and on dictionary cards in the star system) */
 .dict-entry__def, .asset-dictcard__def {
-  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
   font-style: normal !important;
   font-weight: 400;
 }
@@ -1826,17 +1826,70 @@ h2.dict-entry__word,
 .subpage--dict .subpage__head h1,
 .subpage--dict .subpage__subtitle { font-family: 'Times New Roman', Times, serif; font-style: normal; }
 
-/* the Information page's title «INCIDENTIA NOVA» in Edition International 70 */
+/* the Information page's title «INCIDENTIA NOVA» in Geist bold */
 .subpage--info .subpage__head h1 { font-weight: 700 !important; }
 
-/* a word's explanation in the sidebar looks like its definition on the dictionary page (Edition International 50) */
+/* a word's explanation in the sidebar looks like its definition on the dictionary page (Geist) */
 .inspector__desc.inspector__desc--def {
-  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
   font-style: normal !important;
   font-weight: 400;
 }
 /* the dictionary's subtitle a size up — still well below the title */
-.subpage--dict .subpage__subtitle { font-size: clamp(22px, 2.4vw, 32px); line-height: 1.2; }
+.subpage--dict .subpage__subtitle { font-size: clamp(24.64px, 2.69vw, 35.84px); line-height: 1.2; }
 
 /* single words are never cut off */
 .asset-text--word.asset-text--thumb { overflow: visible; text-overflow: clip; }
+
+/* element titles in the sidebar (inspector) in Geist */
+.inspector__title {
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400;
+}
+
+/* blog: a click on a picture shows it large */
+.post.is-zoomable { cursor: zoom-in; }
+.lightbox {
+  position: fixed; inset: 0; z-index: 500000;
+  display: flex; align-items: center; justify-content: center;
+  padding: 56px 72px;
+  background: rgba(255, 255, 255, 0.96);
+  cursor: zoom-out;
+}
+.lightbox__figure { margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; gap: 12px; cursor: default; }
+.lightbox__figure img, .lightbox__figure video { display: block; max-width: 100%; max-height: calc(100vh - 160px); object-fit: contain; }
+.lightbox__figure figcaption { max-width: 70ch; display: flex; flex-direction: column; gap: 4px; text-align: center; font-size: 15.68px; }
+.lightbox__close, .lightbox__nav {
+  position: absolute; width: 44px; height: 44px; border: 1px solid #000; background: #fff; color: #000;
+  font-size: 24.64px; line-height: 1; cursor: pointer;
+}
+.lightbox__close { top: 16px; right: 16px; }
+.lightbox__nav { top: 50%; transform: translateY(-50%); }
+.lightbox__nav--prev { left: 16px; }
+.lightbox__nav--next { right: 16px; }
+.lightbox__close:hover, .lightbox__nav:hover { background: #000; color: #fff; }
+body.has-lightbox { overflow: hidden; }
+@media (max-width: 640px) { .lightbox { padding: 56px 12px; } .lightbox__nav { top: auto; bottom: 16px; transform: none; } }
+
+/* the large picture closes on a click as well */
+.lightbox__figure { cursor: zoom-out; }
+
+/* the menu at the bottom: more room, on a green band */
+.footer { background: #00FF00; padding: 0 20px 0 12px; }
+.footer__link { padding: 0 20px; }
+.footer__link:hover { color: #000; border-bottom-color: #000; }
+.footer__link.is-active { color: #000; border-bottom-color: #FF00B3; border-bottom-width: 4px; }
+
+/* a little less room above the menu text than below it */
+.footer { align-items: stretch; }
+.footer__link { padding-top: 0; padding-bottom: 4px; }
+.footer .lang-toggle { align-self: center; }
+
+/* star system: − / + sit on top of the picture (bottom middle), always above it, so they can be pressed */
+.size-ctrl { top: auto; bottom: 6px; transform: translateX(-50%); z-index: 50; }
+.spiral-item:hover .size-ctrl, .spiral-item:focus-within .size-ctrl { opacity: 1; pointer-events: auto; }
+.size-ctrl button { box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); }
+
+/* «Mitt stjernesystem» heading in Geist */
+.stars-panel__title { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-style: normal; font-weight: 400; }

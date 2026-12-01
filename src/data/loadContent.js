@@ -159,7 +159,7 @@ function buildBand(folder, sidecar) {
   const colourKey = COLOUR_WORDS[first?.toLowerCase()];
   const labelFromFolder = colourKey ? name.slice(first.length).replace(/^[\s_—–-]+/, '') : name;
   const { meta } = parseSidecar(sidecar);
-  const key = colourKey && !meta.color ? colourKey : slug(name) || 'band';
+  const key = colourKey || slug(name) || 'band'; // the key stays the folder's colour word, even when _band.txt sets another colour
   const color = meta.color ? COLOURS[COLOUR_WORDS[meta.color.toLowerCase()]] || meta.color : COLOURS[colourKey] || COLOURS.black;
   return {
     key,

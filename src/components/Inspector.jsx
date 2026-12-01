@@ -103,6 +103,19 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
             ◆ {shown.chapter ? `${shown.chapter.roman}. ${tx(shown.chapter.title, lang)}${shown.isChapter ? '' : ` — ${shown.sub.key} ${tx(shown.sub.title, lang)}`}` : tx(band.label, lang)}
           </p>
           {!shown.untitled && <h2 className="inspector__title">{tx(shown.title, lang)}</h2>}
+
+          {/* the description first, above the facts */}
+          {shown.description && (
+            <>
+              <h3 className="section-label">{shown.isWord || shown.isTerm ? (lang === 'no' ? 'Definisjon' : 'Definition') : shown.isChapter ? (lang === 'no' ? 'Om kapittelet' : 'About the chapter') : t('description', lang)}</h3>
+              {tx(shown.description, lang)
+                .split(/\n\s*\n/)
+                .map((para, i) => (
+                  <p key={i} className={`inspector__desc ${shown.isWord || shown.isTerm ? 'inspector__desc--def' : ''}`}>{para}</p>
+                ))}
+            </>
+          )}
+
           {shown.link && (
             <a className="btn inspector__source" href={shown.link} target="_blank" rel="noopener noreferrer">
               {lang === 'no' ? 'Åpne kilden' : 'Open the source'}: {shown.link.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]} ↗
@@ -154,16 +167,6 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
 
           {shown.coords && <PlaceLink key={`place-${shown.id}`} coords={shown.coords} place={shown.place} lang={lang} />}
 
-          {shown.description && (
-            <>
-              <h3 className="section-label">{shown.isWord || shown.isTerm ? (lang === 'no' ? 'Definisjon' : 'Definition') : shown.isChapter ? (lang === 'no' ? 'Om kapittelet' : 'About the chapter') : t('description', lang)}</h3>
-              {tx(shown.description, lang)
-                .split(/\n\s*\n/)
-                .map((para, i) => (
-                  <p key={i} className={`inspector__desc ${shown.isWord || shown.isTerm ? 'inspector__desc--def' : ''}`}>{para}</p>
-                ))}
-            </>
-          )}
 
           <nav className="inspector__nav">
             <button type="button" className="btn" onClick={() => onNavigate(prev.id)}>

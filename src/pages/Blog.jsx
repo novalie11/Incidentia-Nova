@@ -7,6 +7,7 @@ import SubPage from '../components/SubPage.jsx';
 import PlaceLink from '../components/PlaceLink.jsx';
 import { StarToggle } from '../components/StarIcon.jsx';
 import { useStars } from '../lib/hooks.js';
+import { useEffect, useState } from 'react';
 
 const ACCENTS = ['#FF00B3', '#00FF00', '#0013FF', '#000000', '#FF0000'];
 
@@ -19,8 +20,47 @@ const fmt = (iso, lang) => {
 };
 
 /** Posts come from content/blog/ (images, blog texts and dream reports). Falls back to siteContent.js. */
+/** A click on a picture on the blog shows it large; ← → step through the pictures, Esc or a click closes it. */
+function Lightbox({ list, index, setIndex, lang }) {
+  const p = list[index];
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === 'Escape') setIndex(null);
+      if (e.key === 'ArrowRight') setIndex((i) => (i + 1) % list.length);
+      if (e.key === 'ArrowLeft') setIndex((i) => (i - 1 + list.length) % list.length);
+    };
+    window.addEventListener('keydown', onKey);
+    document.body.classList.add('has-lightbox');
+    return () => { window.removeEventListener('keydown', onKey); document.body.classList.remove('has-lightbox'); };
+  }, [list.length, setIndex]);
+  if (!p) return null;
+  const step = (d) => (e) => { e.stopPropagation(); setIndex((i) => (i + d + list.length) % list.length); };
+  return (
+    <div className="lightbox" role="dialog" aria-modal="true" aria-label={p.title ? tx(p.title, lang) : lang === 'no' ? 'Bilde' : 'Picture'} onClick={() => setIndex(null)}>
+      <button type="button" className="lightbox__close" onClick={() => setIndex(null)} aria-label={lang === 'no' ? 'Lukk' : 'Close'}>×</button>
+      {list.length > 1 && <button type="button" className="lightbox__nav lightbox__nav--prev" onClick={step(-1)} aria-label={lang === 'no' ? 'Forrige' : 'Previous'}>←</button>}
+      <figure className="lightbox__figure">{/* a click on the picture closes it too, like the × */}
+        {p.kind === 'video' ? (
+          <video key={p.id} src={p.src} muted loop autoPlay playsInline controls onClick={(e) => e.stopPropagation()} />
+        ) : (
+          <img key={p.id} src={p.src} alt={p.title ? tx(p.title, lang) : ''} />
+        )}
+        {(p.title || p.text) && (
+          <figcaption>
+            {p.title && <span className="mono">{tx(p.title, lang)}</span>}
+            {p.text && <span>{tx(p.text, lang)}</span>}
+          </figcaption>
+        )}
+      </figure>
+      {list.length > 1 && <button type="button" className="lightbox__nav lightbox__nav--next" onClick={step(1)} aria-label={lang === 'no' ? 'Neste' : 'Next'}>→</button>}
+    </div>
+  );
+}
+
 function FolderPosts({ lang }) {
   const stars = useStars();
+  const pictures = blogItems.filter((p) => p.kind === 'image' || p.kind === 'video');
+  const [open, setOpen] = useState(null); // index in `pictures`
   const star = (p) => <StarToggle on={stars.has(`blogg-${p.id}`)} onToggle={() => stars.toggle(`blogg-${p.id}`)} lang={lang} />;
   return (
     <div className="blog-grid">
@@ -28,7 +68,13 @@ function FolderPosts({ lang }) {
         const style = { '--accent': ACCENTS[i % ACCENTS.length] };
         if (p.kind === 'image' || p.kind === 'video') {
           return (
-            <figure key={p.id} className="post post--image" style={style}>
+            <figure
+              key={p.id}
+              className="post post--image is-zoomable"
+              style={style}
+              onClick={() => setOpen(pictures.indexOf(p))}
+              title={lang === 'no' ? 'Klikk for å se større' : 'Click to see it larger'}
+            >
               {star(p)}
               {p.kind === 'video' ? (
                 <video src={p.src} muted loop autoPlay playsInline />
@@ -64,6 +110,7 @@ function FolderPosts({ lang }) {
           </blockquote>
         );
       })}
+      {open !== null && <Lightbox list={pictures} index={open} setIndex={setOpen} lang={lang} />}
     </div>
   );
 }
