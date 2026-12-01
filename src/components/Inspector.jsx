@@ -4,7 +4,7 @@ import { t, tx, locale } from '../i18n.js';
 import { useStars } from '../lib/hooks.js';
 import AssetView from './AssetView.jsx';
 import PlaceLink from './PlaceLink.jsx';
-import StarIcon from './StarIcon.jsx';
+import StarIcon, { StarToggle } from './StarIcon.jsx';
 
 const mod = (k, n) => ((k % n) + n) % n;
 
@@ -16,19 +16,27 @@ function formatDate(iso, lang) {
   }
 }
 
-function StarButton({ item, lang }) {
-  const { has, toggle } = useStars();
+/** Under the caption: only says whether the element has a star (the star itself sits in the picture's corner). */
+function StarStatus({ item, lang }) {
+  const { has } = useStars();
   const on = has(item.id);
   return (
-    <section className="star-box">
-      <button type="button" className={`btn star-btn ${on ? 'is-on' : ''}`} onClick={() => toggle(item.id)} aria-pressed={on}>
-        <StarIcon off={!on} /> {t(on ? 'starred' : 'giveStar', lang)}
-      </button>
-      <p className="star-box__note">
-        {t('starNote', lang)} <a href="#/stars">{t('stars', lang)}</a>
-      </p>
-    </section>
+    <p className={`star-status mono ${on ? 'is-on' : ''}`}>
+      <StarIcon off={!on} />{' '}
+      {on ? (
+        <>
+          {lang === 'no' ? 'Stjernet – ligger i ' : 'Starred – in '}
+          <a href="#/stars">{t('stars', lang)}</a>
+        </>
+      ) : lang === 'no' ? 'Ikke stjernet' : 'Not starred'}
+    </p>
   );
+}
+
+/** The same star toggle as on the blog, in the top right corner of the picture. */
+function CornerStar({ item, lang }) {
+  const { has, toggle } = useStars();
+  return <StarToggle on={has(item.id)} onToggle={() => toggle(item.id)} lang={lang} className="star-toggle--inspector" />;
 }
 
 /** Interface 3 — the right-hand 50vw sidebar showing one asset. */
@@ -78,6 +86,7 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
 
       <div className="inspector__scroll" ref={scrollRef}>
         <figure className="inspector__media">
+          <div className="inspector__media-frame">
           {shown.link ? (
             <a href={shown.link} target="_blank" rel="noopener noreferrer" className="inspector__media-link" title={lang === 'no' ? 'Åpne kilden' : 'Open the source'}>
               <AssetView key={shown.id} item={shown} lang={lang} variant="full" />
@@ -85,13 +94,15 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
           ) : (
             <AssetView key={shown.id} item={shown} lang={lang} variant="full" />
           )}
+          <CornerStar item={shown} lang={lang} />
+          </div>
         </figure>
 
         <div className="inspector__body">
           <p className="kicker mono" style={{ color: band.color }}>
             ◆ {shown.chapter ? `${shown.chapter.roman}. ${tx(shown.chapter.title, lang)}${shown.isChapter ? '' : ` — ${shown.sub.key} ${tx(shown.sub.title, lang)}`}` : tx(band.label, lang)}
           </p>
-          <h2 className="inspector__title">{tx(shown.title, lang)}</h2>
+          {!shown.untitled && <h2 className="inspector__title">{tx(shown.title, lang)}</h2>}
           {shown.link && (
             <a className="btn inspector__source" href={shown.link} target="_blank" rel="noopener noreferrer">
               {lang === 'no' ? 'Åpne kilden' : 'Open the source'}: {shown.link.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]} ↗
@@ -149,7 +160,7 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
               {tx(shown.description, lang)
                 .split(/\n\s*\n/)
                 .map((para, i) => (
-                  <p key={i} className="inspector__desc">{para}</p>
+                  <p key={i} className={`inspector__desc ${shown.isWord || shown.isTerm ? 'inspector__desc--def' : ''}`}>{para}</p>
                 ))}
             </>
           )}
@@ -163,7 +174,7 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
             </button>
           </nav>
 
-          <StarButton key={shown.id} item={shown} lang={lang} />
+          <StarStatus key={shown.id} item={shown} lang={lang} />
         </div>
       </div>
     </aside>

@@ -5,7 +5,7 @@ import StarIcon from '../components/StarIcon.jsx';
 import { exportSpiral } from '../lib/exportSpiral.js';
 
 const c = {
-  kicker: { no: '05 — Stjerner', en: '05 — Stars' },
+  kicker: { no: '04 — Stjerner', en: '04 — Stars' },
   title: { no: 'Mitt stjernesystem', en: 'My Star System' },
   subtitle: {
     no: 'Blokkene du har gitt en stjerne, i din egen spiral. Dra dem for å endre rekkefølgen, gjør dem større eller mindre med + og −, og lagre spiralen din som bilde (JPG, eller PNG uten bakgrunn).',

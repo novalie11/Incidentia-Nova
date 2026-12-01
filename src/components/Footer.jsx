@@ -6,7 +6,6 @@ const LINKS = [
   ['spiral', '/spiral'],
   ['information', '/information'],
   ['dictionary', '/dictionary'],
-  ['memorabilia', '/memorabilia'],
   ['blog', '/blog'],
   ['stars', '/stars'],
 ];

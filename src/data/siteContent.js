@@ -17,7 +17,7 @@ export const LANDING_VIDEO = landingVideoFromFolder || '';
 /* ───────────────────────────── Information ───────────────────────────── */
 export const information = {
   kicker: { no: '01 — Informasjon', en: '01 — Information' },
-  title: { no: 'Om INCIDENTIA NOVA', en: 'About INCIDENTIA NOVA' },
+  title: { no: 'INCIDENTIA NOVA', en: 'INCIDENTIA NOVA' },
   subtitle: {
     no: 'En levende indeks og en tegneplate: en kosmografi over vanlige ting.',
     en: 'A living index and a drawing board: a cosmography of ordinary things.',
@@ -52,16 +52,16 @@ export const information = {
   contact: {
     title: { no: 'Kontakt', en: 'Contact' },
     lines: [
-      { label: { no: 'E-post', en: 'Email' }, value: '[din@epost.no]' },
-      { label: { no: 'Instagram', en: 'Instagram' }, value: '[@brukernavn]' },
+      { label: { no: 'E-post', en: 'Email' }, value: 'novamarialie11@gmail.com' },
+      { label: { no: 'Instagram', en: 'Instagram' }, value: '@nova.lie.11' },
       { label: { no: 'Sted', en: 'Location' }, value: 'Oslo, Norge' },
     ],
   },
   colophon: {
     title: { no: 'Kolofon', en: 'Colophon' },
     text: {
-      no: 'Satt i EB Garamond SC, Baskerville Italic og Adobe Garamond Pro Italic. Farger: grønn #00FF00 og rosa #FF00B3 med svart #000000 på helt hvitt #FFFFFF; aksenter i blått #0013FF og rødt #FF0000.',
-      en: 'Set in EB Garamond SC, Baskerville Italic and Adobe Garamond Pro Italic. Colours: green #00FF00 and pink #FF00B3 with black #000000 on pure white #FFFFFF; accents in blue #0013FF and red #FF0000.',
+      no: 'Satt i EB Garamond SC, Baskerville Italic, Adobe Garamond Pro Italic, Edition International og Times New Roman (ordboken). Farger: grønn #00FF00 og rosa #FF00B3 med svart #000000 på helt hvitt #FFFFFF; aksenter i blått #0013FF og rødt #FF0000.',
+      en: 'Set in EB Garamond SC, Baskerville Italic, Adobe Garamond Pro Italic, Edition International and Times New Roman (the dictionary). Colours: green #00FF00 and pink #FF00B3 with black #000000 on pure white #FFFFFF; accents in blue #0013FF and red #FF0000.',
     },
   },
 };
@@ -76,10 +76,6 @@ export const dictionary = {
   subtitle: {
     no: 'Glossar for Fremtidig Materiell Gjenstridighet & Avantgardistisk Estetikk',
     en: 'Glossary for Future Material Recalcitrance & Vanguard Aesthetics',
-  },
-  intro: {
-    no: 'Et voksende leksikon av ord for ting som ennå ikke har navn. Ordene ligger også spredt langs spiralen – klikk på et ord der eller her for å se hvor det hører hjemme.',
-    en: 'A growing lexicon of words for things that do not yet have names. The words are also scattered along the spiral – click a word there or here to see where it belongs.',
   },
   entries: [
     {

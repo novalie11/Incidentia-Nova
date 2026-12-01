@@ -1,11 +1,6 @@
-tittel: Decay Decor
-title: Decay Decor
 koordinater: 59.913647, 10.774906
 sted: Oslo
 kapittel: 1.2
 lenke: https://www.are.na/nova-lie/decay-decor
 
-Visuelt bevis fra Decay Decor-arkivet.
 
---- EN ---
-Visual evidence

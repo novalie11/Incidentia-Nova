@@ -1358,9 +1358,9 @@ body {
 }
 .inspector__media { display: flex; justify-content: center; }
 
-/* Footer menu in Helvetica Light */
+/* Footer menu in Edition International thin */
 .footer__link {
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-weight: 300;
   font-style: normal;
   font-variant-caps: normal;
@@ -1730,10 +1730,113 @@ html input[type="text"], html input[type="email"], html input:not([type]), html 
 .asset-text--chapter { box-sizing: border-box; aspect-ratio: 1 / 1; overflow: hidden; }
 .asset-text--chapter.asset-text--full { width: min(100%, 62vh); min-height: 0; height: auto; flex: none; }
 
-/* the blog's heading: plain «Blogg» / «Blog» in Helvetica Neue */
+/* the blog's heading: plain «Blogg» / «Blog» in Edition International thin */
 .subpage__head h1.subpage__title--sans {
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-style: normal;
   font-weight: 400;
   letter-spacing: -0.01em;
 }
+
+/* the star in the corner of the picture in the sidebar, as on the blog — always visible there */
+.inspector__media { position: relative; }
+.inspector__media .star-toggle--inspector { opacity: 1; top: 12px; right: 12px; }
+.star-status { display: flex; align-items: center; gap: 8px; margin: 1.4em 0 0; font-size: 12px; letter-spacing: 0.08em; }
+.star-status .star-icon { width: 18px; height: 18px; }
+.star-status a { color: inherit; }
+.star-status.is-on { color: var(--pink); }
+
+/* the × sits at the right of the sidebar bar, not in the middle */
+.inspector__bar { grid-template-columns: 1fr auto; }
+
+/* the star sits in the corner of the picture itself, not of the whole sidebar */
+.inspector__media { position: static; }
+.inspector__media-frame { position: relative; display: inline-flex; max-width: 100%; }
+
+/* the corner star sits inside the picture's top right corner, a little in from both edges */
+.inspector__media .star-toggle--inspector { top: 14px; right: 14px; }
+
+/* dictionary words in Times New Roman: on the spiral, in the sidebar and on the dictionary page */
+.asset-text.asset-text--word,
+.asset-text.asset-text--word .asset-text__body,
+.asset-text--word.asset-text--thumb,
+.asset-text--word.asset-text--full,
+.inspector__word,
+h2.dict-entry__word,
+.dict-entry__word a {
+  font-family: 'Times New Roman', Times, serif !important;
+  font-style: normal !important; /* regular, not italic */
+}
+
+/* thin weight for the menu and the page headings set in Edition International */
+.footer__link, .subpage__head h1.subpage__title--sans { font-weight: 300; }
+
+/* the Information page set entirely in Edition International (it has no italics, so everything stands upright) */
+.subpage--info,
+.subpage--info * {
+  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-style: normal !important;
+  font-variant: normal !important;
+}
+.subpage--info h1, .subpage--info .lede { font-weight: 300; }
+.subpage--info .section-label, .subpage--info h2, .subpage--info h3 { font-weight: 700; }
+
+/* star toggle on each dictionary entry: right side, left of the number */
+.dict-entry .star-toggle--dict { top: 14px; right: 30px; opacity: 1; }
+
+/* a word starred in the dictionary, shown in the star system as a small dictionary entry */
+.asset-dictcard {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+  padding: 0.7em 0.8em;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.95);
+  border-top: 2px solid var(--accent, var(--blue));
+  text-align: left;
+}
+.asset-dictcard__word { font-family: 'Times New Roman', Times, serif; font-style: normal; font-size: 2.1em; line-height: 1.05; color: var(--black); }
+.asset-dictcard__pos { font-size: 0.8em; letter-spacing: 0.08em; color: var(--ink-2, #555); }
+.asset-dictcard__def { font-family: var(--display); font-style: italic; font-size: 1em; line-height: 1.3; }
+.asset-dictcard--full { padding: clamp(28px, 5vw, 64px); font-size: clamp(14px, 1.3vw, 20px); min-height: 32vh; }
+.asset-dictcard--full .asset-dictcard__word { font-size: 2.6em; }
+
+/* the story column: chapter titles and the sub-chapter menu in Edition International (the explanations stay in Baskerville,
+   «Fortellingen» stays in Garamond small caps) */
+.story-nav__title { font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-style: normal; font-weight: 400; }
+.story-nav__subs, .story-nav__subs button, .story-nav__subs a {
+  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-variant: normal; font-style: normal; font-weight: 400; text-transform: none; letter-spacing: 0.01em;
+}
+/* «Spiral» in the menu in the bold weight */
+.footer__link.footer__link--spiral { font-weight: 700; }
+
+/* dictionary definitions in Edition International 50 (on the dictionary page and on dictionary cards in the star system) */
+.dict-entry__def, .asset-dictcard__def {
+  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400;
+}
+
+/* star system: long texts (from the blog, among others) show every word — no cut-off after seven lines */
+.asset-text--thumb.asset-text--whole { display: block; -webkit-line-clamp: unset; overflow: visible; max-height: none; line-height: 1.25; }
+
+/* the dictionary page's title and subtitle in Times New Roman */
+.subpage--dict .subpage__head h1,
+.subpage--dict .subpage__subtitle { font-family: 'Times New Roman', Times, serif; font-style: normal; }
+
+/* the Information page's title «INCIDENTIA NOVA» in Edition International 70 */
+.subpage--info .subpage__head h1 { font-weight: 700 !important; }
+
+/* a word's explanation in the sidebar looks like its definition on the dictionary page (Edition International 50) */
+.inspector__desc.inspector__desc--def {
+  font-family: 'Edition International', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400;
+}
+/* the dictionary's subtitle a size up — still well below the title */
+.subpage--dict .subpage__subtitle { font-size: clamp(22px, 2.4vw, 32px); line-height: 1.2; }
+
+/* single words are never cut off */
+.asset-text--word.asset-text--thumb { overflow: visible; text-overflow: clip; }

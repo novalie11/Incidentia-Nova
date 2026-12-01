@@ -13,7 +13,6 @@ export default function Landing({ onEnter, lang }) {
   const [missing, setMissing] = useState(!LANDING_IMAGE);
   const [videoFailed, setVideoFailed] = useState(false);
   const [leaving, setLeaving] = useState(false);
-  const [muted, setMuted] = useState(true);
   const videoRef = useRef(null);
   const useVideo = Boolean(LANDING_VIDEO) && !videoFailed;
 
@@ -29,14 +28,7 @@ export default function Landing({ onEnter, lang }) {
     if (v.duration && v.duration - v.currentTime < FADE_MS / 1000) enter();
   };
 
-  const toggleSound = (e) => {
-    e.stopPropagation();
-    const v = videoRef.current;
-    if (!v) return;
-    v.muted = !v.muted;
-    setMuted(v.muted);
-    if (v.paused) v.play().catch(() => {});
-  };
+  // the site has no sound: the film always plays muted
 
   return (
     <div
@@ -62,9 +54,6 @@ export default function Landing({ onEnter, lang }) {
             onEnded={enter}
             onError={() => setVideoFailed(true)}
           />
-          <button type="button" className="landing__sound mono" onClick={toggleSound} aria-pressed={!muted}>
-            {muted ? (lang === 'no' ? 'Lyd på' : 'Sound on') : lang === 'no' ? 'Lyd av' : 'Sound off'}
-          </button>
           <p className="landing__hint landing__hint--video mono">
             {lang === 'no' ? 'Klikk for å hoppe over' : 'Click to skip'}
           </p>

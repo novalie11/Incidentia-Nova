@@ -1,8 +1,6 @@
 tittel: Novalis om eventyret
 title: Novalis on the fairy tale
 kapittel: 8.2
+lenke: https://www.youtube.com/watch?v=itapOj2PNMY
 
-Skjermbilde fra en video med sitater fra Novalis: eventyret som all poesis prøvestein.
 
---- EN ---
-Screenshot from a video with Novalis quotes: the fairy tale as the touchstone of all poetry.

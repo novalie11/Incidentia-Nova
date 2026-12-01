@@ -24,7 +24,7 @@ const PHI_G = (1 + Math.sqrt(5)) / 2;
 export const SPIRAL = {
   b: Math.log(PHI_G) / (Math.PI / 2), // golden spiral: ×φ per quarter turn (≈0.306)
   step: Math.PI / 20, // (fallback) angle between slots — items are now spaced by their own size, see `gap`
-  gap: 0.8, // space between neighbours, as a multiple of what they need to just touch — raise to spread out, lower to pack
+  gap: 0.7, // space between neighbours, as a multiple of what they need to just touch — raise to spread out, lower to pack
   sizeRatio: 0.32, // average item size relative to its distance from the eye
   sizeMin: 0.2, // automatic size variation: smallest …
   sizeMax: 2.1, // … and largest, as a multiple of the average (per item, stable)
@@ -65,7 +65,13 @@ function sizeFactor(item) {
   return SPIRAL.sizeMin + (SPIRAL.sizeMax - SPIRAL.sizeMin) * curved;
 }
 
-const ALONG = Math.sqrt(1 + SPIRAL.b ** 2); // arc length per radian, relative to the radius
+const ALONG = Math.sqrt(1 + SPIRAL.b ** 2);
+/** Stable 0…1 number per id (same star → same nudge every time). */
+function hashUnit(id) {
+  let h = 2166136261;
+  for (let i = 0; i < id.length; i++) h = Math.imul(h ^ id.charCodeAt(i), 16777619);
+  return ((h >>> 0) % 10007) / 10007;
+} // arc length per radian, relative to the radius
 const mod = (k, n) => ((k % n) + n) % n;
 /** Which item sits in slot k: the list starts at the outer end and continues inward toward the eye,
  *  so scrolling reads the story forward (chapter I first). */
@@ -161,10 +167,26 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
 
   /* ── Items are spaced along the curve by their own size, so neighbours don't hide each other ── */
   const layout = useMemo(() => {
-    const f = items.map((it) => sizeFactor(it) * (sizes?.[it.id] || 1));
+    const f = items.map((it) => sizeFactor(it) * (sizes?.[it.id] || 1) * (repeat ? 1 : 0.75));
     const along = Math.sqrt(1 + SPIRAL.b ** 2); // arc length per radian, relative to the radius
-    const gapK = repeat ? SPIRAL.gap : SPIRAL.gap * 1.6; // a few stars get more room
-    const gaps = f.map((fi, i) => (gapK * SPIRAL.sizeRatio * (fi + f[(i + 1) % f.length])) / 2 / along);
+    const gapK = repeat ? SPIRAL.gap : 1.0; // the star system: stars sit edge to edge along the stroke, no gaps between them
+    let gaps = f.map((fi, i) => (gapK * SPIRAL.sizeRatio * (fi + f[(i + 1) % f.length])) / 2 / along);
+    // the element(s) before the story (kapittel: 0) get open space on both sides,
+    // so they stand out as the marker where the spiral starts — and where it ends and begins again
+    if (repeat) {
+      items.forEach((it, i) => {
+        if (!it.prologue) return;
+        const before = (i - 1 + gaps.length) % gaps.length;
+        gaps[before] *= 2.6;
+        gaps[i] *= 2.6;
+      });
+    }
+    if (!repeat && f.length > 1) {
+      // star system: packed from the outer end; up to 20 stars never take more than ¾ of a turn of the spiral
+      const used = gaps.slice(0, -1).reduce((a, g) => a + g, 0) || 1;
+      const limit = 1.5 * Math.PI;
+      if (f.length <= 20 && used > limit) gaps = gaps.map((g) => (g * limit) / used);
+    }
     const start = [];
     let acc = 0;
     gaps.forEach((g) => { start.push(acc); acc += g; });
@@ -180,7 +202,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     s.target = repeat ? m * total + start[i] - 0.8 : start[i] - 0.8;
   };
   // Without repetition (e.g. the star spiral) you can't scroll past the first or the last item
-  if (!repeat) opts.current.bounds = [-0.8, Math.max(-0.8, (layout.start[N - 1] || 0) - 0.8)];
+  // (the star system used to stop at its first and last star; now it scrolls freely both ways)
 
   /* ── The spiral follows the side panel: opening an element, or pressing next/previous, travels to it ── */
   const goToRef = useRef(goTo);
@@ -401,12 +423,64 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       }
 
       const base = Math.min(cap, p.r * sizeRatio);
-      const size = Math.min(SPIRAL.maxSizePx * (sizes ? 1.6 : 1), base * sizeFactor(item) * (sizes?.[item.id] || 1));
+      const size = Math.min(SPIRAL.maxSizePx * (sizes ? 1.6 : 1), base * sizeFactor(item) * (sizes?.[item.id] || 1) * (repeat ? 1 : 0.75)); // stars start a little smaller
       if (size < minSize) continue;
+      // star system: some stars are nudged off the stroke (inward or outward, chosen per star and stable),
+      // so the tightly packed elements sit beside each other instead of hiding one another
+      let px = p.x;
+      let py = p.y;
+      if (false) { // (nudging stars off the stroke — switched off: they sit on the stroke)
+        const h = hashUnit(item.id);
+        if (h > 0.35) {
+          const q = spiralPoint(fit, t + 0.001);
+          const len = Math.hypot(q.x - p.x, q.y - p.y) || 1;
+          const nx = -(q.y - p.y) / len;
+          const ny = (q.x - p.x) / len;
+          // mostly inward, toward the open middle of the page (outward they'd only be squeezed back by the page edge)
+          const inward = (fit.ex - p.x) * nx + (fit.ey - p.y) * ny > 0 ? 1 : -1;
+          const side = idx % 3 === 2 ? -inward : inward;
+          const push = size * (idx % 3 === 2 ? 0.25 : 0.55 + 0.4 * ((h - 0.35) / 0.65)) * side;
+          px += nx * push;
+          py += ny * push;
+        }
+      }
       // keep the whole item on the page: squeeze it back inside the edges
-      const x = clamp(p.x, area.x0 + size / 2, Math.max(area.x0 + size / 2, area.x1 - size / 2));
-      const y = clamp(p.y, area.y0 + size / 2, Math.max(area.y0 + size / 2, area.y1 - size / 2));
+      const x = clamp(px, area.x0 + size / 2, Math.max(area.x0 + size / 2, area.x1 - size / 2));
+      const y = clamp(py, area.y0 + size / 2, Math.max(area.y0 + size / 2, area.y1 - size / 2));
       nodes.push({ k, th: t + fit.al, r: p.r, base, size, x, y, item, idx, fade: clamp(-t / SPIRAL.fadeIn, 0, 1), key: `${m}:${item.id}` });
+    }
+  }
+
+  // Star system: gently push overlapping stars apart, so they lie side by side near the stroke
+  // instead of hiding behind each other (a few rounds of a simple spring relaxation; the bigger one moves less)
+  if (false && !repeat && nodes.length > 1) { // (pushing overlapping stars apart — switched off)
+    const gapPx = 8;
+    for (let round = 0; round < 40; round++) {
+      let moved = false;
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const c = nodes[j];
+          const ox = (a.size + c.size) / 2 + gapPx - Math.abs(a.x - c.x);
+          const oy = (a.size + c.size) / 2 + gapPx - Math.abs(a.y - c.y);
+          if (ox <= 0 || oy <= 0) continue;
+          moved = true;
+          const wa = c.size / (a.size + c.size); // the smaller one takes more of the move
+          const wc = 1 - wa;
+          if (ox < oy) {
+            const d = (a.x < c.x ? -1 : 1) * ox * 0.5;
+            a.x += d * wa * 2; c.x -= d * wc * 2;
+          } else {
+            const d = (a.y < c.y ? -1 : 1) * oy * 0.5;
+            a.y += d * wa * 2; c.y -= d * wc * 2;
+          }
+        }
+      }
+      for (const n of nodes) {
+        n.x = clamp(n.x, area.x0 + n.size / 2, Math.max(area.x0 + n.size / 2, area.x1 - n.size / 2));
+        n.y = clamp(n.y, area.y0 + n.size / 2, Math.max(area.y0 + n.size / 2, area.y1 - n.size / 2));
+      }
+      if (!moved) break;
     }
   }
 
@@ -548,7 +622,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 width: size,
                 height: size,
                 transform: `translate3d(${(x - size / 2).toFixed(1)}px, ${(y - size / 2).toFixed(1)}px, 0)`,
-                zIndex: dragging ? 200000 : Math.round(size),
+                zIndex: dragging ? 200000 : item.prologue ? 90000 : Math.round(size), // the start marker always lies on top
                 opacity,
                 '--band': BANDS[item.band].color,
                 '--hover-scale': hoverScale.toFixed(2),
@@ -562,7 +636,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 onPointerDown={(e) => onItemPointerDown(e, node)}
                 onClick={() => handleSelect(item.id)}
                 aria-label={tx(item.title, lang)}
-                title={tx(item.title, lang)}
+                title={item.untitled ? undefined : tx(item.title, lang)}
               >
                 <AssetView item={item} lang={lang} size={size} />
                 {stars.has(item.id) && <span className="asset__star"><StarIcon /></span>}

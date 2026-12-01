@@ -36,7 +36,7 @@ const thumbFor = (path) =>
 
 const spiralText = import.meta.glob('/content/spiral/**/*.{txt,TXT,md}', { eager: true, query: '?raw', import: 'default' });
 // the cursor («DU ER HER…») and the star («decayed star…») are not landing images – they are made into src/assets/
-const landingMedia = import.meta.glob(['/content/landing/*.{jpg,jpeg,png,gif,webp,avif,svg,JPG,JPEG,PNG,GIF,WEBP}', '!**/DU ER HER*', '!**/decayed*'], {
+const landingMedia = import.meta.glob(['/content/landing/*.{jpg,jpeg,png,gif,webp,avif,svg,JPG,JPEG,PNG,GIF,WEBP}', '!**/DU ER HER*', '!**/decayed*', '!**/favicon*'], {
   eager: true,
   query: '?url',
   import: 'default',
@@ -326,6 +326,7 @@ function load() {
         order: Number(String(meta.order || '').replace(',', '.')) || undefined, // «rekkefølge: 1» → first in its sub-chapter
         alt: meta.alt ? { no: meta.alt, en: meta.alt } : undefined,
         source: `${folder}/${media?.file || text?.file}`,
+        untitled: !meta.title_no && !meta.title_en, // no title in the sheet: the picture speaks for itself
       };
       if (isWord) {
         const word = meta.title_en || meta.title_no || nice;
@@ -363,6 +364,12 @@ function load() {
 
       // ── which sub-chapter? 1) kapittel: in the text file 2) content/kapittel-plassering.txt 3) keywords 4) the folder's standard
       let sub = null;
+      // «kapittel: 0» → before the story starts: the very first element on the spiral, ahead of chapter I
+      if (/^0([.,]0*)?$/.test(String(meta.chapter || '').trim())) {
+        item.prologue = true;
+        items.push(item);
+        return;
+      }
       if (meta.chapter) {
         const k = meta.chapter.replace(',', '.').trim();
         sub = subByKey[k] || chapterByNum[k.split('.')[0]]?.subs[0] || null;
@@ -430,6 +437,10 @@ function load() {
 
   if (!chapters.length) return { items, bands: bandDefs, chapters };
 
+  // elements before the story (kapittel: 0) stay out of the chapters and open the spiral
+  const prologue = items.filter((it) => it.prologue);
+  for (let i = items.length - 1; i >= 0; i--) if (items[i].prologue) items.splice(i, 1);
+
   // ── Elements no keyword placed are spread through all the chapters, each where its colour is rarest,
   //    so the folders meet one another along the whole spiral.
   const count = Object.fromEntries(subs.map((s) => [s.key, { total: 0 }]));
@@ -466,7 +477,7 @@ function load() {
 
   // ── Tell the spiral chapter by chapter: a chapter card first, then each sub-chapter with its colours mixed
   bandDefs.kapittel = { color: '#000000', label: { no: 'Kapittel', en: 'Chapter' } };
-  const ordered = [];
+  const ordered = [...prologue.sort((a, b) => (a.order || 0) - (b.order || 0))];
   chapters.forEach((c) => {
     ordered.push({
       id: `kapittel-${c.num}`,
@@ -570,7 +581,20 @@ export const dictionaryWords = (() => {
   });
 })();
 export const memorabiliaItems = loadMemorabilia();
-export const blogItems = loadBlog();
+// The blog and Memorabilia are one page («Blogg»): the posts of both folders, woven evenly into one stream
+export const blogItems = (() => {
+  const a = loadBlog();
+  const b = loadMemorabilia().map((m) => ({ ...m, id: `memo-${m.id}`, fromMemorabilia: true }));
+  const out = [];
+  let i = 0;
+  let j = 0;
+  while (i < a.length || j < b.length) {
+    // take from whichever list is further behind, relative to its own length
+    if (j >= b.length || (i < a.length && i / a.length <= j / b.length)) out.push(a[i++]);
+    else out.push(b[j++]);
+  }
+  return out;
+})();
 // The same blog posts in the shape of spiral items, so they can be starred and shown in «Mitt stjernesystem»
 export const blogAsItems = blogItems.map((p, i) => {
   const isMedia = p.kind === 'image' || p.kind === 'video';

@@ -151,6 +151,9 @@ const STAR_LANG_KEY = 'nova-cosmografia:starLang:v1';
 
 /** The language each star was given in ({ id: 'no' | 'en' }). */
 export const readStarLangs = () => readStore(STAR_LANG_KEY, {});
+/** Where each star was given ({ id: 'dict' | 'spiral' }): a word starred in the dictionary looks like a dictionary entry in the star system. */
+const STAR_FROM_KEY = 'nova-cosmografia:starFrom:v1';
+export const readStarFroms = () => readStore(STAR_FROM_KEY, {});
 
 export function useStars() {
   const [ids, setIds] = useState(() => readStore(STARS_KEY, []));
@@ -168,16 +171,20 @@ export function useStars() {
     setIds(next);
     window.dispatchEvent(new Event(STARS_EVENT));
   };
-  const toggle = useCallback((id) => {
+  const toggle = useCallback((id, from = 'spiral') => {
     const cur = readStore(STARS_KEY, []);
     // remember the language the star was given in: the star system shows it in that language, untranslated
     const langs = readStore(STAR_LANG_KEY, {});
     if (cur.includes(id)) delete langs[id];
     else langs[id] = document.documentElement.lang === 'en' ? 'en' : 'no';
     writeStore(STAR_LANG_KEY, langs);
+    const froms = readStore(STAR_FROM_KEY, {});
+    if (cur.includes(id)) delete froms[id];
+    else froms[id] = from;
+    writeStore(STAR_FROM_KEY, froms);
     save(cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]);
   }, []);
-  const clear = useCallback(() => { writeStore(STAR_LANG_KEY, {}); save([]); }, []);
+  const clear = useCallback(() => { writeStore(STAR_LANG_KEY, {}); writeStore(STAR_FROM_KEY, {}); save([]); }, []);
   /** Move the star at index `from` so it ends up at index `to` (the order of the star spiral). */
   const move = useCallback((from, to) => {
     const cur = [...readStore(STARS_KEY, [])];

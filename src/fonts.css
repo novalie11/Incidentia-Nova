@@ -14,3 +14,26 @@
   font-style: italic;
   font-display: swap;
 }
+
+/* Edition International (30 = thin, 50 = regular, 70 = bold) – menu, page headings and the Information page */
+@font-face {
+  font-family: 'Edition International';
+  src: url('./fonts/Edition-International30.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Edition International';
+  src: url('./fonts/Edition-International50.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Edition International';
+  src: url('./fonts/Edition-International70.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
