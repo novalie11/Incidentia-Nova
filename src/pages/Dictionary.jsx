@@ -2,6 +2,8 @@ import { dictionary as c } from '../data/siteContent.js';
 import { dictionaryWords } from '../data/loadContent.js';
 import { tx, locale } from '../i18n.js';
 import SubPage from '../components/SubPage.jsx';
+import { StarToggle } from '../components/StarIcon.jsx';
+import { useStars } from '../lib/hooks.js';
 
 const ACCENTS = ['#FF00B3', '#00FF00', '#000000', '#0013FF'];
 
@@ -24,6 +26,7 @@ function useEntries() {
 }
 
 export default function Dictionary({ lang }) {
+  const stars = useStars();
   const other = lang === 'no' ? 'en' : 'no';
   const label = (e) => e.shown || tx(e.word, lang);
   const entries = [...useEntries()].sort((x, y) => label(x).localeCompare(label(y), locale(lang)));
@@ -35,8 +38,8 @@ export default function Dictionary({ lang }) {
   };
 
   return (
-    <SubPage content={c} lang={lang} wide>
-      <p className="lede">{tx(c.intro, lang)}</p>
+    <SubPage content={c} lang={lang} wide className="subpage--dict">
+      {c.intro && <p className="lede">{tx(c.intro, lang)}</p>}
 
       <nav className="letter-index mono" aria-label="A–Ø">
         {letters.map((l) => (
@@ -58,6 +61,9 @@ export default function Dictionary({ lang }) {
               style={{ '--accent': ACCENTS[i % ACCENTS.length] }}
             >
               <span className="dict-entry__num mono">{String(i + 1).padStart(2, '0')}</span>
+              {e.id && (
+                <StarToggle on={stars.has(e.id)} onToggle={() => stars.toggle(e.id, `dict|${ACCENTS[i % ACCENTS.length]}`)} lang={lang} className="star-toggle--dict" />
+              )}
               <h2 className="dict-entry__word">
                 {e.id ? <a href={`#/spiral/${encodeURIComponent(e.id)}`}>{label(e)}</a> : label(e)}
               </h2>

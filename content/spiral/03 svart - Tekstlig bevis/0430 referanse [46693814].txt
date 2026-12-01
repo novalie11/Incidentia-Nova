@@ -1,10 +1,5 @@
 koordinater: 59.905517, 10.801333
 sted: Oslo
-tittel: Tankekart
-title: Mind map
 kapittel: 7.1
 
-Håndskrevne notater og piler som kobler sammen begreper for prosjektet – tenkning på papir.
 
---- EN ---
-Handwritten notes and arrows linking concepts for the project – thinking on paper.

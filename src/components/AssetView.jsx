@@ -16,8 +16,25 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
       </div>
     );
   }
+  if ((item.isWord || item.isTerm) && item.starFrom === 'dict') {
+    // starred on the dictionary page: shown as a dictionary entry
+    const style = {
+      ...(variant === 'thumb' ? { width: size, height: size, fontSize: Math.max(4, size * 0.075) } : {}),
+      ...(item.starAccent ? { '--accent': item.starAccent } : {}), // the same colour as the entry had on the dictionary page
+    };
+    const word = item.word?.en || tx(item.text, lang) || tx(item.title, lang);
+    return (
+      <div className={`asset-dictcard asset-dictcard--${variant}`} style={style}>
+        <span className="asset-dictcard__word">{word}</span>
+        {item.pos && <span className="asset-dictcard__pos mono">{tx(item.pos, lang)}</span>}
+        {item.description && <span className="asset-dictcard__def">{tx(item.description, lang)}</span>}
+      </div>
+    );
+  }
   if (item.isWord) {
-    const style = variant === 'thumb' ? { fontSize: Math.max(4, size * 0.16), maxWidth: size * 1.6 } : undefined;
+    // the whole word is always visible: long words get a smaller size instead of being cut off
+    const chars = (tx(item.text, lang) || '').length || 1;
+    const style = variant === 'thumb' ? { fontSize: Math.max(4, Math.min(size * 0.16, (size * 1.6) / (chars * 0.52))), maxWidth: 'none' } : undefined;
     return (
       <div className={`asset-text asset-text--${variant} asset-text--word band-${item.band}`} style={style}>
         <span className="asset-text__body">{tx(item.text, lang)}</span>
@@ -25,12 +42,19 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
     );
   }
   if (item.type === 'text') {
+    // in the star system the whole text is shown, every word: the type is set so the text just fills its square
+    const whole = variant === 'thumb' && Boolean(item.starFrom);
+    const raw = tx(item.text, lang) || '';
+    const chars = raw.length + (raw.match(/\n/g) || []).length * 45 || 1; // each line break takes about a line's worth of room
+    const k = whole ? Math.min(0.07, Math.sqrt(0.95 / chars)) : 0.07;
     const style =
       variant === 'thumb'
-        ? { width: size, maxHeight: size, fontSize: Math.max(4, size * 0.07) }
+        ? whole
+          ? { width: size, minHeight: size, fontSize: Math.max(3, size * k) }
+          : { width: size, maxHeight: size, fontSize: Math.max(4, size * 0.07) }
         : undefined;
     return (
-      <div className={`asset-text asset-text--${variant} band-${item.band}`} style={style}>
+      <div className={`asset-text asset-text--${variant} band-${item.band} ${whole ? 'asset-text--whole' : ''}`} style={style}>
         <span className="asset-text__mark" aria-hidden="true">“</span>
         <span className="asset-text__body">{tx(item.text, lang)}</span>
       </div>

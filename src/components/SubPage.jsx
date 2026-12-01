@@ -2,9 +2,9 @@ import { t, tx } from '../i18n.js';
 import DraftingGrid from './DraftingGrid.jsx';
 
 /** Interface 4 — shared scrollable layout for the four sub-pages. */
-export default function SubPage({ content, lang, wide = false, children }) {
+export default function SubPage({ content, lang, wide = false, className = '', children }) {
   return (
-    <div className="subpage">
+    <div className={`subpage ${className}`}>
       <div className="subpage__grid" aria-hidden="true">
         <DraftingGrid variant="page" />
       </div>

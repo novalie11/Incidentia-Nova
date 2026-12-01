@@ -24,7 +24,7 @@ const SWATCHES = [
 
 export default function Information({ lang }) {
   return (
-    <SubPage content={c} lang={lang}>
+    <SubPage className="subpage--info" content={c} lang={lang}>
       <div className="info-grid">
         <section className="info-about">
           {c.about.map((p, i) => (
@@ -105,7 +105,15 @@ export default function Information({ lang }) {
               {c.contact.lines.map((line, i) => (
                 <div key={i}>
                   <dt>{tx(line.label, lang)}</dt>
-                  <dd>{line.value}</dd>
+                  <dd>
+                    {/@/.test(line.value) && line.value.includes('.') && !line.value.startsWith('@') ? (
+                      <a href={`mailto:${line.value}`}>{line.value}</a>
+                    ) : line.value.startsWith('@') ? (
+                      <a href={`https://www.instagram.com/${line.value.slice(1)}/`} target="_blank" rel="noopener noreferrer">{line.value}</a>
+                    ) : (
+                      line.value
+                    )}
+                  </dd>
                 </div>
               ))}
             </dl>

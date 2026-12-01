@@ -1,10 +1,5 @@
-tittel: Decay Decor
-title: Decay Decor
 kapittel: 1.1
 størrelse: XXS
 lenke: https://www.are.na/nova-lie/decay-decor
 
-Visuelt bevis fra Decay Decor-arkivet.
 
---- EN ---
-Visual evidence

@@ -1,7 +1,8 @@
 import { useCallback, useMemo } from 'react';
+import { tx } from './i18n.js';
 import { archiveItems } from './data/archiveItems.js';
 import { blogAsItems } from './data/loadContent.js';
-import { useHashRoute, useLang, useOrder, useStars, useStarSizes, useViewport, navigate, readStarLangs } from './lib/hooks.js';
+import { useHashRoute, useLang, useOrder, useStars, useStarSizes, useViewport, navigate, readStarLangs, readStarFroms } from './lib/hooks.js';
 
 /** Fix every { no, en } text of an item to one language, so a starred element stays in the language it was starred in. */
 function inLang(value, l, depth = 0) {
@@ -21,14 +22,13 @@ import Inspector from './components/Inspector.jsx';
 import Footer from './components/Footer.jsx';
 import Information from './pages/Information.jsx';
 import Dictionary from './pages/Dictionary.jsx';
-import Memorabilia from './pages/Memorabilia.jsx';
 import Blog from './pages/Blog.jsx';
 import { StarsPanel } from './pages/Stars.jsx';
 
 const PAGE_COMPONENTS = {
   information: Information,
   dictionary: Dictionary,
-  memorabilia: Memorabilia,
+  memorabilia: Blog, // Memorabilia is now part of the blog
   blog: Blog,
 };
 
@@ -48,9 +48,13 @@ export default function App() {
   const vp = useViewport();
   const byId = useMemo(() => Object.fromEntries([...archiveItems, ...blogAsItems].map((i) => [i.id, i])), []);
   const starLangs = useMemo(() => readStarLangs(), [stars.ids]); // eslint-disable-line react-hooks/exhaustive-deps
+  const starFroms = useMemo(() => readStarFroms(), [stars.ids]); // eslint-disable-line react-hooks/exhaustive-deps
   const starItems = useMemo(
-    () => stars.ids.map((id) => byId[id] && { ...inLang(byId[id], starLangs[id] || 'no'), starLang: starLangs[id] || 'no' }).filter(Boolean),
-    [stars.ids, starLangs, byId]
+    () => stars.ids.map((id) => byId[id] && { ...inLang(byId[id], starLangs[id] || 'no'), starLang: starLangs[id] || 'no', starFrom: (starFroms[id] || 'spiral').split('|')[0], starAccent: (starFroms[id] || '').split('|')[1], ...(String(starFroms[id]).startsWith('dict') ? { scale: Math.max(byId[id].scale || 0, 1.5) } : {}),
+        ...(byId[id].type === 'text' && !byId[id].isWord && !byId[id].isChapter
+          ? { scale: Math.max(byId[id].scale || 0, Math.min(2.1, 1 + ((tx(byId[id].text, starLangs[id] || 'no') || '').length / 500))) }
+          : {}) }).filter(Boolean),
+    [stars.ids, starLangs, starFroms, byId]
   );
   const isStars = route.view === 'stars';
   const list = isStars ? starItems : order.ordered;
@@ -102,7 +106,7 @@ export default function App() {
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
       {Page && <Page key={route.view} lang={lang} />}
-      <Footer current={isLanding ? 'spiral' : route.view} lang={lang} setLang={setLang} />
+      <Footer current={isLanding ? 'spiral' : route.view === 'memorabilia' ? 'blog' : route.view} lang={lang} setLang={setLang} />
       {isLanding && <Landing lang={lang} onEnter={() => navigate('/spiral')} />}
     </>
   );
