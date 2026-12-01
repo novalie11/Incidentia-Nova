@@ -198,7 +198,7 @@ export function useStars() {
 
 /* ───────── Size of each element in «Mitt stjernesystem» (a multiplier per star, chosen by the visitor) ───────── */
 const STAR_SIZES_KEY = 'nova-cosmografia:starSizes:v1';
-export const STAR_SIZE = { step: 1.25, min: 0.4, max: 3.2 };
+export const STAR_SIZE = { step: 1.25, min: 0.5, max: 8 };
 
 export function useStarSizes() {
   const [sizes, setSizes] = useState(() => readStore(STAR_SIZES_KEY, {}));

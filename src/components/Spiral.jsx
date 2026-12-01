@@ -422,8 +422,14 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
         if (arcLen > 1.5) bandArcs[item.band] += ribbon(fit, t0, t1, bandWidth, Math.max(0.03, (t1 - t0) / Math.max(2, arcLen / 5)));
       }
 
-      const base = Math.min(cap, p.r * sizeRatio);
-      const size = Math.min(SPIRAL.maxSizePx * (sizes ? 1.6 : 1), base * sizeFactor(item) * (sizes?.[item.id] || 1) * (repeat ? 1 : 0.75)); // stars start a little smaller
+      const base = Math.min(repeat ? cap : cap * 3, p.r * sizeRatio);
+      let size;
+      if (repeat) size = Math.min(SPIRAL.maxSizePx, base * sizeFactor(item));
+      else {
+        // star system: never tiny (at least ~56 px, even near the eye), and with + they can grow to most of the page height
+        const want = base * Math.max(0.6, sizeFactor(item)) * (sizes?.[item.id] || 1) * 0.75;
+        size = clamp(want, Math.min(56, Math.min(w, h) * 0.08) * (sizes?.[item.id] || 1) ** 0.5, Math.min(w, h) * 0.8);
+      }
       if (size < minSize) continue;
       // star system: some stars are nudged off the stroke (inward or outward, chosen per star and stable),
       // so the tightly packed elements sit beside each other instead of hiding one another
