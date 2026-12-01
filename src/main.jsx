@@ -4,6 +4,8 @@ import '@fontsource/libre-baskerville/latin-400-italic.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
+import PasswordGate, { isUnlocked } from './components/PasswordGate.jsx';
+import { useState } from 'react';
 
 /* Every visit — and every reload — starts the story from the beginning, with an empty star system.
    A reload also goes back to the front page; a shared link to an element still opens that element. */
@@ -20,8 +22,14 @@ if (reloaded && window.location.hash) {
   window.history.replaceState(null, '', window.location.pathname + window.location.search);
 }
 
+/** The preview password comes first; then the site as usual. */
+function Root() {
+  const [ok, setOk] = useState(isUnlocked);
+  return ok ? <App /> : <PasswordGate onUnlock={() => setOk(true)} />;
+}
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <Root />
   </StrictMode>
 );
