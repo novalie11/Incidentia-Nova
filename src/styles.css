@@ -1980,3 +1980,6 @@ body.has-lightbox { overflow: hidden; }
 
 /* only the chosen element is framed: no leftover blue focus frame on an element clicked earlier */
 .asset:focus-visible:not(.is-selected) { outline: none !important; }
+
+/* sidebar: more air between the description and Type / Kapittel / Fargebånd */
+.inspector dl.meta { margin-top: 2.4em !important; }
