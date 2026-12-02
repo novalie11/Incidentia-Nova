@@ -1931,3 +1931,22 @@ body.has-lightbox { overflow: hidden; }
 
 /* number of stars next to «Stjerner» in the menu */
 .footer__count { margin-left: 2px; font-variant-numeric: tabular-nums; }
+
+/* definitions: Times New Roman, upright, with comfortable line spacing (dictionary page, sidebar, starred dictionary cards) */
+.dict-entry__def,
+.inspector__desc.inspector__desc--def,
+.asset-dictcard__def {
+  font-family: 'Times New Roman', Times, serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+}
+.dict-entry__def, .inspector__desc.inspector__desc--def { font-size: 17px !important; }
+
+/* the story / chapter sidebar: everything in Geist, upright */
+.story-nav, .story-nav *, .story-bar, .story-bar * {
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-style: normal !important;
+}
+.story-nav__intro { font-size: 15px !important; line-height: 1.45 !important; font-weight: 300 !important; }
+.story-nav__kicker, .story-nav__next { letter-spacing: 0.02em !important; text-transform: none; }
