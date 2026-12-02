@@ -1,0 +1,12 @@
+tittel: Flâneuse
+title: Flâneuse
+norsk: Flâneuse
+ordklasse: substantiv
+class: noun
+kapittel: 2.1
+type: ord
+
+Den kvinnelige flanøren: en kvinne som vandrer gjennom byen uten mål, og ser. Lenge var det å drive omkring i byen forbeholdt menn; flâneusen tar gatene tilbake. Lauren Elkin ga ordet nytt liv i boken Flâneuse (2016).
+
+--- EN ---
+The female flâneur: a woman who wanders through the city without a goal, and looks. For a long time drifting through the city was reserved for men; the flâneuse takes the streets back. Lauren Elkin gave the word new life in her book Flâneuse (2016).

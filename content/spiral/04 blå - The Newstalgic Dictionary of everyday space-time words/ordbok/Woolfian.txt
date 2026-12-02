@@ -1,0 +1,12 @@
+tittel: Woolfian
+title: Woolfian
+norsk: Woolfsk
+ordklasse: adjektiv
+class: adjective
+kapittel: 2.2
+type: ord
+
+I Virginia Woolfs ånd: oppmerksom på de små øyeblikkene, der tanker og inntrykk flyter sammen mens man går. Et woolfsk blikk ser hele livet i en gatelykt, et utstillingsvindu eller en blyant.
+
+--- EN ---
+In the spirit of Virginia Woolf: attentive to small moments, where thoughts and impressions flow together as you walk. A Woolfian gaze sees a whole life in a street lamp, a shop window or a pencil.

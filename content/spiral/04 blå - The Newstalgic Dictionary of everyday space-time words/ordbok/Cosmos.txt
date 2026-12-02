@@ -1,0 +1,12 @@
+tittel: Cosmos
+title: Cosmos
+norsk: Kosmos
+ordklasse: substantiv
+class: noun
+kapittel: 4.3
+type: ord
+
+Fra gresk kosmos, «orden» og «pynt». Universet sett som en ordnet helhet. Samme ord ga oss «kosmetikk»: kosmos er både verdensordningen og dekoren.
+
+--- EN ---
+From the Greek kosmos, 'order' and 'ornament'. The universe seen as an ordered whole. The same word gave us 'cosmetics': the cosmos is both the order of the world and its decoration.
