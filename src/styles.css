@@ -2006,3 +2006,8 @@ body.has-lightbox { overflow: hidden; }
 .footer__nav { align-items: flex-end; height: 100%; }
 .footer__link { height: calc(100% - 8px) !important; align-self: flex-end; }
 .lang-toggle, .lang-toggle button { border: 0 !important; box-shadow: none !important; outline: 0; }
+
+/* NO / EN: same boxes as the menu buttons, reaching the bottom of the screen */
+.footer .lang-toggle { align-self: flex-end !important; height: calc(100% - 8px); display: flex; gap: 6px; background: transparent; }
+.footer .lang-toggle button { height: 100%; padding: 0 16px 2px; background: #FFFFFF; color: #000; }
+.footer .lang-toggle button.is-active { background: #000; color: #FFFFFF; }
