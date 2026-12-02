@@ -208,6 +208,9 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   const goToRef = useRef(goTo);
   goToRef.current = goTo;
   useEffect(() => {
+    // an element clicked earlier keeps no frame once another one is chosen (Neste/Forrige, arrow keys, closing the panel)
+    const el = document.activeElement;
+    if (el?.classList?.contains('asset') && el.dataset.id !== selectedId) el.blur();
     if (!selectedId) return;
     const i = items.findIndex((it) => it.id === selectedId);
     if (i >= 0) goToRef.current(i);

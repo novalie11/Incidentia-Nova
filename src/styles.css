@@ -1977,3 +1977,6 @@ body.has-lightbox { overflow: hidden; }
   .blog-grid { column-width: auto; column-count: 2; column-gap: 14px; }
   .blog-grid .post { margin-bottom: 14px; }
 }
+
+/* only the chosen element is framed: no leftover blue focus frame on an element clicked earlier */
+.asset:focus-visible:not(.is-selected) { outline: none !important; }
