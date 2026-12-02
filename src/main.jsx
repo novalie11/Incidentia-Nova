@@ -7,10 +7,10 @@ import App from './App.jsx';
 import PasswordGate, { isUnlocked } from './components/PasswordGate.jsx';
 import { useState } from 'react';
 
-/* Every visit — and every reload — starts the story from the beginning, with an empty star system.
+/* Every visit — and every reload — starts the story from the beginning. The star system is kept: the stars you gave stay ready.
    A reload also goes back to the front page; a shared link to an element still opens that element. */
 try {
-  ['nova-cosmografia:order:v2', 'nova-cosmografia:stars:v1', 'nova-cosmografia:storyHidden', 'nova-cosmografia:starSizes:v1', 'nova-cosmografia:starLang:v1', 'nova-cosmografia:starFrom:v1'].forEach((k) => window.localStorage.removeItem(k));
+  ['nova-cosmografia:order:v2', 'nova-cosmografia:storyHidden'].forEach((k) => window.localStorage.removeItem(k));
 } catch { /* storage blocked: nothing to reset */ }
 // a reload = this tab has loaded the site before (sessionStorage lives as long as the tab), or the browser says so
 let reloaded = performance.getEntriesByType?.('navigation')?.[0]?.type === 'reload';

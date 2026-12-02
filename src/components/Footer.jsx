@@ -11,7 +11,7 @@ const LINKS = [
 ];
 
 /** Persistent bottom menu. */
-export default function Footer({ current, lang, setLang }) {
+export default function Footer({ current, lang, setLang, starCount = 0 }) {
   return (
     <footer className="footer">
       <nav className="footer__nav" aria-label="INCIDENTIA NOVA">
@@ -23,7 +23,7 @@ export default function Footer({ current, lang, setLang }) {
             aria-current={current === key ? 'page' : undefined}
           >
             {t(key, lang)}
-            {key === 'stars' && <> <StarIcon /></>}
+            {key === 'stars' && <> <StarIcon />{starCount > 0 && <span className="footer__count">({starCount})</span>}</>}
           </a>
         ))}
       </nav>

@@ -106,7 +106,7 @@ export default function App() {
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
       {Page && <Page key={route.view} lang={lang} />}
-      <Footer current={isLanding ? 'spiral' : route.view === 'memorabilia' ? 'blog' : route.view} lang={lang} setLang={setLang} />
+      <Footer current={isLanding ? 'spiral' : route.view === 'memorabilia' ? 'blog' : route.view} lang={lang} setLang={setLang} starCount={starItems.length} />
       {isLanding && <Landing lang={lang} onEnter={() => navigate('/spiral')} />}
     </>
   );
