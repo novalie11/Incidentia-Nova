@@ -2001,3 +2001,8 @@ body.has-lightbox { overflow: hidden; }
 .footer__link.footer__link--spiral { border-right: 0; margin-right: 6px !important; }
 .footer__link:hover { border-bottom-color: #000 !important; }
 .footer__link.is-active { border-bottom-color: #FF00B3 !important; }
+
+/* menu buttons: the white box reaches down to the bottom of the screen; no black frame on NO / EN */
+.footer__nav { align-items: flex-end; height: 100%; }
+.footer__link { height: calc(100% - 8px) !important; align-self: flex-end; }
+.lang-toggle, .lang-toggle button { border: 0 !important; box-shadow: none !important; outline: 0; }
