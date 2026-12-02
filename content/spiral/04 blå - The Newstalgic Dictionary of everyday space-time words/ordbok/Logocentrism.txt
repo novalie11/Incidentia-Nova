@@ -1,4 +1,4 @@
-tittel: Logocentrism
+tittel: Logosentrisme
 title: Logocentrism
 norsk: Logosentrisme
 ordklasse: substantiv

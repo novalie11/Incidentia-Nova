@@ -1,4 +1,4 @@
-tittel: Recalcitrance
+tittel: Gjenstridighet
 title: Recalcitrance
 norsk: Gjenstridighet
 ordklasse: substantiv

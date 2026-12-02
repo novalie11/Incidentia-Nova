@@ -1,4 +1,4 @@
-tittel: Phallogocentrism
+tittel: Fallogosentrisme
 title: Phallogocentrism
 norsk: Fallogosentrisme
 ordklasse: substantiv

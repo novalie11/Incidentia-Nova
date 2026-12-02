@@ -1,4 +1,4 @@
-tittel: Synchronicity
+tittel: Synkronisitet
 title: Synchronicity
 norsk: Synkronisitet
 ordklasse: substantiv

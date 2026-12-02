@@ -1,4 +1,4 @@
-tittel: Poptimism
+tittel: Poptimisme
 title: Poptimism
 norsk: Poptimisme
 ordklasse: substantiv

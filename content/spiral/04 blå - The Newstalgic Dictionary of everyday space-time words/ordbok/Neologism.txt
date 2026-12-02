@@ -1,4 +1,4 @@
-tittel: Neologism
+tittel: Neologisme
 title: Neologism
 norsk: Neologisme
 ordklasse: substantiv

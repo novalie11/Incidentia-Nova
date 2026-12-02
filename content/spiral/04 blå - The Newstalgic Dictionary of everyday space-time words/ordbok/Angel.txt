@@ -1,4 +1,4 @@
-tittel: Angel
+tittel: Engel
 title: Angel
 norsk: Engel
 ordklasse: substantiv

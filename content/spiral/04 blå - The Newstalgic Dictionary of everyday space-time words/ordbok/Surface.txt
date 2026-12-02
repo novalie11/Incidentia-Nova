@@ -1,4 +1,4 @@
-tittel: Surface
+tittel: Overflate
 title: Surface
 norsk: Overflate
 ordklasse: substantiv

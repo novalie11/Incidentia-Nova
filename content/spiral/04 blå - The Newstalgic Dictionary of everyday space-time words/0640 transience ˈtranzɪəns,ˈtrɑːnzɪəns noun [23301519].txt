@@ -1,4 +1,4 @@
-tittel: Transience
+tittel: Forgjengelighet
 title: Transience
 norsk: Forgjengelighet
 ordklasse: substantiv

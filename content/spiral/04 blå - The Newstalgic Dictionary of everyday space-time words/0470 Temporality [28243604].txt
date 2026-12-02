@@ -1,4 +1,4 @@
-tittel: Temporality
+tittel: Tidslighet
 title: Temporality
 norsk: Tidslighet
 ordklasse: substantiv

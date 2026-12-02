@@ -1,4 +1,4 @@
-tittel: Metonym
+tittel: Metonymi
 title: Metonym
 norsk: Metonymi
 ordklasse: substantiv

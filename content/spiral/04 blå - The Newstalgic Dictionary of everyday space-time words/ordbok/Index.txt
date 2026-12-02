@@ -1,4 +1,4 @@
-tittel: Index
+tittel: Indeks
 title: Index
 norsk: Indeks
 ordklasse: substantiv

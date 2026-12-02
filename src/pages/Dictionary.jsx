@@ -13,7 +13,7 @@ function useEntries() {
     return dictionaryWords.map((w) => ({
       id: w.id,
       word: w.word,
-      shown: w.word?.en || w.text.en, // the word as written, the same in both languages
+      shown: w.word || w.text, // {no, en}: the word follows the chosen language
       link: w.link,
       pos: w.pos,
       pron: w.pron,
@@ -28,7 +28,7 @@ function useEntries() {
 export default function Dictionary({ lang }) {
   const stars = useStars();
   const other = lang === 'no' ? 'en' : 'no';
-  const label = (e) => e.shown || tx(e.word, lang);
+  const label = (e) => tx(e.shown || e.word, lang);
   const entries = [...useEntries()].sort((x, y) => label(x).localeCompare(label(y), locale(lang)));
   const letters = [...new Set(entries.map((e) => label(e)[0].toUpperCase()))];
   const firstOf = (letter) => entries.findIndex((e) => label(e)[0].toUpperCase() === letter);
@@ -52,7 +52,7 @@ export default function Dictionary({ lang }) {
       <div className="dict">
         {entries.map((e, i) => {
           const letter = label(e)[0].toUpperCase();
-          const translated = e.shown ? (lang === 'no' ? e.word.no : null) : e.word[other];
+          const translated = e.word?.[other];
           return (
             <article
               key={e.id || e.word.en}
@@ -83,7 +83,7 @@ export default function Dictionary({ lang }) {
               )}
               {translated && translated !== label(e) && (
                 <p className="dict-entry__alt mono">
-                  {e.shown ? 'NO' : other.toUpperCase()}: {translated}
+                  {other.toUpperCase()}: {translated}
                 </p>
               )}
             </article>

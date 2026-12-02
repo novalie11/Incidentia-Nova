@@ -1,4 +1,4 @@
-tittel: Quintessential
+tittel: Kvintessensiell
 title: Quintessential
 norsk: Kvintessensiell
 ordklasse: adjektiv

@@ -1,5 +1,5 @@
 tittel: Tentativt
-title: Tentativt
+title: Tentative
 norsk: Tentativt
 ordklasse: adjektiv
 class: adjective

@@ -1,4 +1,4 @@
-tittel: Magical realism
+tittel: Magisk realisme
 title: Magical realism
 norsk: Magisk realisme
 ordklasse: substantiv

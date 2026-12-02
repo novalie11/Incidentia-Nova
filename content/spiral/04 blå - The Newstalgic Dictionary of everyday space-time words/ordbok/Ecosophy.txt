@@ -1,4 +1,4 @@
-tittel: Ecosophy
+tittel: Økosofi
 title: Ecosophy
 norsk: Økosofi
 ordklasse: substantiv

@@ -1,4 +1,4 @@
-tittel: Object-oriented ontology
+tittel: Objektorientert ontologi
 title: Object-oriented ontology
 norsk: Objektorientert ontologi
 ordklasse: substantiv

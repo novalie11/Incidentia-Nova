@@ -1,9 +1,9 @@
 tittel: Kirsebærplukking
-title: Kirsebærplukking
+title: Cherry-picking
 norsk: Kirsebærplukking
 ordklasse: substantiv
 class: noun
-ordbok: Kirsebærplukking
+ordbok: Cherry-picking
 lenke: https://en.wikipedia.org/wiki/Cherry_picking
 kapittel: 7.3
 

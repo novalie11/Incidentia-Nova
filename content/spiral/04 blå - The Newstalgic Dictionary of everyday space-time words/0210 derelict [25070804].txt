@@ -1,4 +1,4 @@
-tittel: Derelict
+tittel: Forfallen
 title: Derelict
 norsk: Forfallen
 ordklasse: adjektiv

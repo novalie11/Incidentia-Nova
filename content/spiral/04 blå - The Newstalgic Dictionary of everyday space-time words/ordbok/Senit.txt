@@ -1,5 +1,5 @@
 tittel: Senit
-title: Senit
+title: Zenith
 norsk: Senit
 ordklasse: substantiv
 class: noun

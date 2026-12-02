@@ -1,4 +1,4 @@
-tittel: Lenticular surface
+tittel: Lentikulær overflate
 title: Lenticular surface
 norsk: Lentikulær overflate
 ordklasse: substantiv

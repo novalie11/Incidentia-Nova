@@ -1,4 +1,4 @@
-tittel: Luminous
+tittel: Lysende
 title: Luminous
 norsk: Lysende
 ordklasse: adjektiv

@@ -1,4 +1,4 @@
-tittel: Star
+tittel: Stjerne
 title: Star
 norsk: Stjerne
 ordklasse: substantiv

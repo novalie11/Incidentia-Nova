@@ -1,4 +1,4 @@
-tittel: Visual ecology
+tittel: Visuell økologi
 title: Visual ecology
 norsk: Visuell økologi
 ordklasse: substantiv

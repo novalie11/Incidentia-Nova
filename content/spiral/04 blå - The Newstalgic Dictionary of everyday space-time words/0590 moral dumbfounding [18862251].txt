@@ -1,4 +1,4 @@
-tittel: Moral dumbfounding
+tittel: Moralsk målløshet
 title: Moral dumbfounding
 norsk: Moralsk målløshet
 ordklasse: substantiv

@@ -1,4 +1,4 @@
-tittel: Superficial
+tittel: Overfladisk
 title: Superficial
 norsk: Overfladisk
 ordklasse: adjektiv

@@ -1,6 +1,6 @@
-tittel: Gramarye
+tittel: Trolldomskunst
 title: Gramarye
-norsk: Gramarye
+norsk: Trolldomskunst
 ordklasse: substantiv
 class: noun
 type: ord

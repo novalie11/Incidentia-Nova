@@ -1,4 +1,4 @@
-tittel: Newstalgia
+tittel: Nystalgi
 title: Newstalgia
 norsk: Nystalgi
 ordklasse: substantiv

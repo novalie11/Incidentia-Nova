@@ -1,4 +1,4 @@
-tittel: Geoglyph
+tittel: Geoglyf
 title: Geoglyph
 norsk: Geoglyf
 ordklasse: substantiv

@@ -1,4 +1,4 @@
-tittel: Entanglement
+tittel: Sammenfiltring
 title: Entanglement
 norsk: Sammenfiltring
 ordklasse: substantiv

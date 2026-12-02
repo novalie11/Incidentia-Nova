@@ -1,4 +1,4 @@
-tittel: Metaphysics
+tittel: Metafysikk
 title: Metaphysics
 norsk: Metafysikk
 ordklasse: substantiv

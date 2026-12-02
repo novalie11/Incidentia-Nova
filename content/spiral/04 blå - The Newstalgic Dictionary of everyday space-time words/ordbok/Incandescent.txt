@@ -1,4 +1,4 @@
-tittel: Incandescent
+tittel: Glødende
 title: Incandescent
 norsk: Glødende
 ordklasse: adjektiv

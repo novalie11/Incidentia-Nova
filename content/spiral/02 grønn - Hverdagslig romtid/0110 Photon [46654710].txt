@@ -1,4 +1,4 @@
-tittel: Photon
+tittel: Foton
 title: Photon
 norsk: Foton
 ordklasse: substantiv

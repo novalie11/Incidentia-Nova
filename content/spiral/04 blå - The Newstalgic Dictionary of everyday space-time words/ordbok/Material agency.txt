@@ -1,4 +1,4 @@
-tittel: Material agency
+tittel: Materiell agens
 title: Material agency
 norsk: Materiell agens
 ordklasse: substantiv

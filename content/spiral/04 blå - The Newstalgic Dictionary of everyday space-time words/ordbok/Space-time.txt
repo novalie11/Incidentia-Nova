@@ -1,4 +1,4 @@
-tittel: Space-time
+tittel: Romtid
 title: Space-time
 norsk: Romtid
 ordklasse: substantiv

@@ -1,4 +1,4 @@
-tittel: Sparkle
+tittel: Funkling
 title: Sparkle
 norsk: Funkling
 ordklasse: substantiv

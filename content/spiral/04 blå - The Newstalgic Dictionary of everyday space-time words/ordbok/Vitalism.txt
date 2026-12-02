@@ -1,4 +1,4 @@
-tittel: Vitalism
+tittel: Vitalisme
 title: Vitalism
 norsk: Vitalisme
 ordklasse: substantiv

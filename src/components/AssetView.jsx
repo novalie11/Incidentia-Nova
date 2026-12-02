@@ -22,7 +22,7 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
       ...(variant === 'thumb' ? { width: size, height: size, fontSize: Math.max(4, size * 0.075) } : {}),
       ...(item.starAccent ? { '--accent': item.starAccent } : {}), // the same colour as the entry had on the dictionary page
     };
-    const word = item.word?.en || tx(item.text, lang) || tx(item.title, lang);
+    const word = tx(item.word, lang) || tx(item.text, lang) || tx(item.title, lang);
     return (
       <div className={`asset-dictcard asset-dictcard--${variant}`} style={style}>
         <span className="asset-dictcard__word">{word}</span>

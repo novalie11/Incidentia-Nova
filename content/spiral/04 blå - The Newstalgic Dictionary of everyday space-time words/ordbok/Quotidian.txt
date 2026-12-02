@@ -1,6 +1,6 @@
-tittel: Quotidian
+tittel: Hverdagslig
 title: Quotidian
-norsk: Kvotidian
+norsk: Hverdagslig
 ordklasse: adjektiv
 class: adjective
 kapittel: 2.4

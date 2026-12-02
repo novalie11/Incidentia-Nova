@@ -1,4 +1,4 @@
-tittel: Hauntology
+tittel: Hauntologi
 title: Hauntology
 norsk: Hauntologi
 ordklasse: substantiv

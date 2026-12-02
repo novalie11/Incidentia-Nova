@@ -1,4 +1,4 @@
-tittel: Cosmos
+tittel: Kosmos
 title: Cosmos
 norsk: Kosmos
 ordklasse: substantiv

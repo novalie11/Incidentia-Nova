@@ -1,4 +1,4 @@
-tittel: Theophany
+tittel: Teofani
 title: Theophany
 norsk: Teofani
 ordklasse: substantiv

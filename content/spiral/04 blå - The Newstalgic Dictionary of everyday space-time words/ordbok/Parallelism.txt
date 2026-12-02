@@ -1,4 +1,4 @@
-tittel: Parallelism
+tittel: Parallellisme
 title: Parallelism
 norsk: Parallellisme
 ordklasse: substantiv

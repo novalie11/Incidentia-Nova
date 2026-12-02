@@ -1,4 +1,4 @@
-tittel: Gobbledegook
+tittel: Kaudervelsk
 title: Gobbledegook
 norsk: Kaudervelsk
 ordklasse: substantiv

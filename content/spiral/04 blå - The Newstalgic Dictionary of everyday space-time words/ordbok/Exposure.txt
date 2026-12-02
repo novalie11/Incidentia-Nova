@@ -1,4 +1,4 @@
-tittel: Exposure
+tittel: Eksponering
 title: Exposure
 norsk: Eksponering
 ordklasse: substantiv

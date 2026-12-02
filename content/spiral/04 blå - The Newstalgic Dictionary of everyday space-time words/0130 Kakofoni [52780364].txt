@@ -1,5 +1,5 @@
 tittel: Kakofoni
-title: Kakofoni
+title: Cacophony
 norsk: Kakofoni
 ordklasse: substantiv
 class: noun
