@@ -7,7 +7,17 @@ import SubPage from '../components/SubPage.jsx';
 import PlaceLink from '../components/PlaceLink.jsx';
 import { StarToggle } from '../components/StarIcon.jsx';
 import { useStars } from '../lib/hooks.js';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+
+/** Fisher–Yates: a fresh random order. */
+const shuffle = (list) => {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
 
 const ACCENTS = ['#FF00B3', '#00FF00', '#0013FF', '#000000', '#FF0000'];
 
@@ -59,12 +69,14 @@ function Lightbox({ list, index, setIndex, lang }) {
 
 function FolderPosts({ lang }) {
   const stars = useStars();
-  const pictures = blogItems.filter((p) => p.kind === 'image' || p.kind === 'video');
+  // a new, random order every time the blog is opened
+  const items = useMemo(() => shuffle(blogItems), []);
+  const pictures = items.filter((p) => p.kind === 'image' || p.kind === 'video');
   const [open, setOpen] = useState(null); // index in `pictures`
   const star = (p) => <StarToggle on={stars.has(`blogg-${p.id}`)} onToggle={() => stars.toggle(`blogg-${p.id}`)} lang={lang} />;
   return (
     <div className="blog-grid">
-      {blogItems.map((p, i) => {
+      {items.map((p, i) => {
         const style = { '--accent': ACCENTS[i % ACCENTS.length] };
         if (p.kind === 'image' || p.kind === 'video') {
           return (
