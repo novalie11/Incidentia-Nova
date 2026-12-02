@@ -1,0 +1,12 @@
+tittel: Incidentia
+title: Incidentia
+norsk: Incidentia
+ordklasse: substantiv
+class: noun
+kapittel: 7.2
+type: ord
+
+Latin for det som faller inn eller hender – av incidere, «å falle på». Roten til «insident» og til «innfallsvinkel», vinkelen lyset treffer en flate med. Her: de små hendelsene i byen, og blikket som faller på dem.
+
+--- EN ---
+Latin for that which falls upon or happens – from incidere, 'to fall upon'. The root of 'incident' and of 'angle of incidence', the angle at which light strikes a surface. Here: the small events of the city, and the gaze that falls on them.

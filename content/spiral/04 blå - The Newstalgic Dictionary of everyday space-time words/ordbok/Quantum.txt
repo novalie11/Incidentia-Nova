@@ -1,0 +1,12 @@
+tittel: Quantum
+title: Quantum
+norsk: Kvante
+ordklasse: substantiv
+class: noun
+kapittel: 4.1
+type: ord
+
+Fra latin quantum, «hvor mye». Den minste udelelige mengden av noe, som energi eller lys. I kvantefysikken oppfører verden seg underlig: partikler kan være flere steder samtidig og henge sammen over avstand.
+
+--- EN ---
+From the Latin quantum, 'how much'. The smallest indivisible amount of something, such as energy or light. In quantum physics the world behaves strangely: particles can be in several places at once and stay connected across distance.

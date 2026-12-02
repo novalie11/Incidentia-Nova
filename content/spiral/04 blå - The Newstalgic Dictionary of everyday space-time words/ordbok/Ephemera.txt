@@ -1,0 +1,12 @@
+tittel: Ephemera
+title: Ephemera
+norsk: Efemera
+ordklasse: substantiv
+class: noun
+kapittel: 3.4
+type: ord
+
+Fra gresk ephēmeros, «som varer en dag». Ting laget for å brukes og kastes: billetter, flygeblader, klistremerker, kvitteringer. Det flyktige som likevel blir igjen – og som forteller mer om en tid enn monumentene.
+
+--- EN ---
+From the Greek ephēmeros, 'lasting a day'. Things made to be used and thrown away: tickets, flyers, stickers, receipts. The fleeting that stays behind after all – and tells more about an era than its monuments.

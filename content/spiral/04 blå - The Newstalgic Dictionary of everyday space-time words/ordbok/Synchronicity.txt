@@ -1,0 +1,12 @@
+tittel: Synchronicity
+title: Synchronicity
+norsk: Synkronisitet
+ordklasse: substantiv
+class: noun
+kapittel: 8.2
+type: ord
+
+Carl Jungs begrep for meningsfulle sammentreff: hendelser som ikke henger sammen gjennom årsak og virkning, men som likevel føles forbundet. Når verden ser ut til å svare deg.
+
+--- EN ---
+Carl Jung's term for meaningful coincidences: events not linked by cause and effect that nevertheless feel connected. When the world seems to answer you.

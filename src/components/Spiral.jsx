@@ -642,7 +642,6 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 onPointerDown={(e) => onItemPointerDown(e, node)}
                 onClick={() => handleSelect(item.id)}
                 aria-label={tx(item.title, lang)}
-                title={item.untitled ? undefined : tx(item.title, lang)}
               >
                 <AssetView item={item} lang={lang} size={size} />
                 {stars.has(item.id) && <span className="asset__star"><StarIcon /></span>}
