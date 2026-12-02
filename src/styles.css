@@ -1983,3 +1983,6 @@ body.has-lightbox { overflow: hidden; }
 
 /* sidebar: more air between the description and Type / Kapittel / Fargebånd */
 .inspector dl.meta { margin-top: 2.4em !important; }
+
+/* colophon: one line per item */
+.colophon-text { white-space: pre-line; }

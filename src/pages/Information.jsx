@@ -121,7 +121,7 @@ export default function Information({ lang }) {
 
           <div className="panel">
             <h2 className="section-label">{tx(c.colophon.title, lang)}</h2>
-            <p>{tx(c.colophon.text, lang)}</p>
+            <p className="colophon-text">{tx(c.colophon.text, lang)}</p>
             <ul className="swatches">
               {SWATCHES.map(([name, hex]) => (
                 <li key={hex}>
