@@ -1950,3 +1950,15 @@ body.has-lightbox { overflow: hidden; }
 }
 .story-nav__intro { font-size: 15px !important; line-height: 1.45 !important; font-weight: 300 !important; }
 .story-nav__kicker, .story-nav__next { letter-spacing: 0.02em !important; text-transform: none; }
+
+/* the chosen picture gets a clear stroke in its band colour, following the picture's own outline (also PNGs) */
+.asset.is-selected .asset-media--thumb {
+  outline: 0;
+  filter:
+    drop-shadow(2px 0 0 var(--band, var(--pink)))
+    drop-shadow(-2px 0 0 var(--band, var(--pink)))
+    drop-shadow(0 2px 0 var(--band, var(--pink)))
+    drop-shadow(0 -2px 0 var(--band, var(--pink)));
+}
+/* the chosen element already has its own stroke: no extra blue focus frame on top */
+.asset.is-selected:focus-visible { outline: none !important; }

@@ -537,7 +537,18 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     if (!N) return;
     if (selectedId) {
       const i = items.findIndex((it) => it.id === selectedId);
-      if (i >= 0) { onSelect(items[mod(i + dir, N)].id); return; }
+      if (i >= 0) {
+        const next = items[mod(i + dir, N)].id;
+        onSelect(next);
+        // the frame follows: move the keyboard focus to the newly chosen element once it is drawn
+        const focusNext = (tries) => {
+          const el = stageRef.current?.querySelector(`.asset[data-id="${CSS.escape(next)}"]`);
+          if (el) el.focus({ preventScroll: true });
+          else if (tries > 0) requestAnimationFrame(() => focusNext(tries - 1));
+        };
+        requestAnimationFrame(() => focusNext(20));
+        return;
+      }
     }
     // from where the spiral is heading (not where it is right now), so quick presses keep stepping
     // (goTo puts item i exactly at target + 0.8, so that is where to read which item we're on)
@@ -639,6 +650,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
               <button
                 type="button"
                 className={`asset band-${item.band} ${selected ? 'is-selected' : ''} type-${item.type}`}
+                data-id={item.id}
                 onPointerDown={(e) => onItemPointerDown(e, node)}
                 onClick={() => handleSelect(item.id)}
                 aria-label={tx(item.title, lang)}
