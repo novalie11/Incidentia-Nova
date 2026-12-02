@@ -2011,3 +2011,6 @@ body.has-lightbox { overflow: hidden; }
 .footer .lang-toggle { align-self: flex-end !important; height: calc(100% - 8px); display: flex; gap: 6px; background: transparent; }
 .footer .lang-toggle button { height: 100%; padding: 0 16px 2px; background: #FFFFFF; color: #000; }
 .footer .lang-toggle button.is-active { background: #000; color: #FFFFFF; }
+
+/* titles in the sidebar: Times New Roman, upright */
+.inspector__title { font-family: 'Times New Roman', Times, serif !important; font-style: normal !important; font-weight: 400 !important; }
