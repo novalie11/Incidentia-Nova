@@ -628,7 +628,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 width: size,
                 height: size,
                 transform: `translate3d(${(x - size / 2).toFixed(1)}px, ${(y - size / 2).toFixed(1)}px, 0)`,
-                zIndex: dragging ? 200000 : item.prologue ? 90000 : Math.round(size), // the start marker always lies on top
+                zIndex: dragging ? 200000 : selected ? 150000 : item.prologue ? 90000 : Math.round(size), // the chosen element lies in front of everything; the start marker on top of the rest
                 opacity,
                 '--band': BANDS[item.band].color,
                 '--hover-scale': hoverScale.toFixed(2),

@@ -1928,3 +1928,6 @@ body.has-lightbox { overflow: hidden; }
   font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
   font-style: normal !important;
 }
+
+/* number of stars next to «Stjerner» in the menu */
+.footer__count { margin-left: 2px; font-variant-numeric: tabular-nums; }
