@@ -1,4 +1,4 @@
-tittel: Woolfian
+tittel: Woolfsk
 title: Woolfian
 norsk: Woolfsk
 ordklasse: adjektiv

@@ -1,4 +1,4 @@
-tittel: Designer positivism
+tittel: Designerpositivisme
 title: Designer positivism
 norsk: Designerpositivisme
 ordklasse: substantiv

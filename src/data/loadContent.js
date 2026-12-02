@@ -329,10 +329,13 @@ function load() {
         untitled: !meta.title_no && !meta.title_en, // no title in the sheet: the picture speaks for itself
       };
       if (isWord) {
+        // the word follows the language chosen on the site: «norsk:» in Norwegian, «title:» in English
         const word = meta.title_en || meta.title_no || nice;
+        const wordNo = meta.word_no || meta.title_no || word;
         item.isWord = true;
-        item.text = { no: word, en: word };
-        item.word = { no: meta.word_no || word, en: word };
+        item.text = { no: wordNo, en: word };
+        item.word = { no: wordNo, en: word };
+        item.title = { no: wordNo, en: word };
         item.pos = both(meta.pos_no, meta.pos_en);
         item.pron = meta.pron || undefined;
         item.description = both(no, en) || undefined;

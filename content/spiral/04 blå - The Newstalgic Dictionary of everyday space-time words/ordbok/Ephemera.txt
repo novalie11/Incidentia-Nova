@@ -1,4 +1,4 @@
-tittel: Ephemera
+tittel: Efemera
 title: Ephemera
 norsk: Efemera
 ordklasse: substantiv

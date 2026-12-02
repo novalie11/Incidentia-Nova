@@ -1,4 +1,4 @@
-tittel: Epochal moment
+tittel: Epokalt øyeblikk
 title: Epochal moment
 norsk: Epokalt øyeblikk
 ordklasse: substantiv

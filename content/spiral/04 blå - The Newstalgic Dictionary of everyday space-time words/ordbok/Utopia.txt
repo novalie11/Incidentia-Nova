@@ -1,4 +1,4 @@
-tittel: Utopia
+tittel: Utopi
 title: Utopia
 norsk: Utopi
 ordklasse: substantiv

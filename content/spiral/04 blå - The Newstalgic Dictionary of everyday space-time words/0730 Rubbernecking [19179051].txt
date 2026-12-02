@@ -1,6 +1,6 @@
-tittel: Rubbernecking
+tittel: Glaning
 title: Rubbernecking
-norsk: Rubbernecking
+norsk: Glaning
 ordklasse: substantiv
 class: noun
 ordbok: Rubbernecking

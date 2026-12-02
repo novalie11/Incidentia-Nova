@@ -1,6 +1,6 @@
-tittel: Debris
+tittel: Rusk
 title: Debris
-norsk: Debris (rusk)
+norsk: Rusk
 ordklasse: substantiv
 class: noun
 kapittel: 1.5

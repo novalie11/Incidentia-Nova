@@ -1,4 +1,4 @@
-tittel: Noumenon and phenomenon
+tittel: Noumenon og fenomen
 title: Noumenon and phenomenon
 norsk: Noumenon og fenomen
 ordklasse: substantiv

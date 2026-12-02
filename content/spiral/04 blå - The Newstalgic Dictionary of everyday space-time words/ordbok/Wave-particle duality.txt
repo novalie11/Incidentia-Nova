@@ -1,4 +1,4 @@
-tittel: Wave-particle duality
+tittel: Bølge–partikkel-dualitet
 title: Wave-particle duality
 norsk: Bølge–partikkel-dualitet
 ordklasse: substantiv

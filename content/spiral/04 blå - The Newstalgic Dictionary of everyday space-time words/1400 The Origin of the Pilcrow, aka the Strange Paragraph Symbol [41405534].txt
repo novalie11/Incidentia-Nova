@@ -1,4 +1,4 @@
-tittel: Rubricator
+tittel: Rubrikator
 title: Rubricator
 norsk: Rubrikator
 ordklasse: substantiv

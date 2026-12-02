@@ -1,4 +1,4 @@
-tittel: Quantum
+tittel: Kvante
 title: Quantum
 norsk: Kvante
 ordklasse: substantiv

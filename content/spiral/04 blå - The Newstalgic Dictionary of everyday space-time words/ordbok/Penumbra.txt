@@ -1,4 +1,4 @@
-tittel: Penumbra
+tittel: Halvskygge
 title: Penumbra
 norsk: Halvskygge
 ordklasse: substantiv

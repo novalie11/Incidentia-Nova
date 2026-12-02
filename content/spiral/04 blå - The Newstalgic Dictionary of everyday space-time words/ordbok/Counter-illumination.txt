@@ -1,4 +1,4 @@
-tittel: Counter-illumination
+tittel: Motbelysning
 title: Counter-illumination
 norsk: Motbelysning
 ordklasse: substantiv

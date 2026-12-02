@@ -1,4 +1,4 @@
-tittel: Timescape
+tittel: Tidslandskap
 title: Timescape
 norsk: Tidslandskap
 ordklasse: substantiv

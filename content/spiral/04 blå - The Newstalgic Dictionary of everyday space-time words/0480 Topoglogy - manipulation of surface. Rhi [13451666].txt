@@ -1,4 +1,4 @@
-tittel: Topology
+tittel: Topologi
 title: Topology
 norsk: Topologi
 ordklasse: substantiv

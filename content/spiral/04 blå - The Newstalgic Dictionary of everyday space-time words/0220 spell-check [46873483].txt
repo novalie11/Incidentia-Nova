@@ -1,4 +1,4 @@
-tittel: Spell-check
+tittel: Stavekontroll
 title: Spell-check
 norsk: Stavekontroll
 ordklasse: substantiv

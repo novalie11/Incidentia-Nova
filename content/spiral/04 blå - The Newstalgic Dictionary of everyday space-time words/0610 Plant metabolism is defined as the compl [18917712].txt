@@ -1,4 +1,4 @@
-tittel: Plant metabolism
+tittel: Plantemetabolisme
 title: Plant metabolism
 norsk: Plantemetabolisme
 ordklasse: substantiv

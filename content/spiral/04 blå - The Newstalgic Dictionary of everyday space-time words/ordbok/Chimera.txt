@@ -1,4 +1,4 @@
-tittel: Chimera
+tittel: Kimære
 title: Chimera
 norsk: Kimære
 ordklasse: substantiv

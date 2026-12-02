@@ -1,4 +1,4 @@
-tittel: Polytonic
+tittel: Polytonisk
 title: Polytonic
 norsk: Polytonisk
 ordklasse: adjektiv

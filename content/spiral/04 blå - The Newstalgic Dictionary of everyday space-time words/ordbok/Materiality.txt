@@ -1,4 +1,4 @@
-tittel: Materiality
+tittel: Materialitet
 title: Materiality
 norsk: Materialitet
 ordklasse: substantiv

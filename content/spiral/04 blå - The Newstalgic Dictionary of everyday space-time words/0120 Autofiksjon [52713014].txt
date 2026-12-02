@@ -1,5 +1,5 @@
 tittel: Autofiksjon
-title: Autofiksjon
+title: Autofiction
 norsk: Autofiksjon
 ordklasse: substantiv
 class: noun

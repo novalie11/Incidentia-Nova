@@ -1,4 +1,4 @@
-tittel: Extraordinary
+tittel: Ekstraordinær
 title: Extraordinary
 norsk: Ekstraordinær
 ordklasse: adjektiv

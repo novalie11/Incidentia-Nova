@@ -1,4 +1,4 @@
-tittel: Enchantment
+tittel: Fortryllelse
 title: Enchantment
 norsk: Fortryllelse
 ordklasse: substantiv

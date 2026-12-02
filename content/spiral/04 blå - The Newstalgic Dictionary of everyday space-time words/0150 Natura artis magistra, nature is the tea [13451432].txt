@@ -1,4 +1,4 @@
-tittel: Natura artis magistra
+tittel: Naturen er kunstens læremester
 title: Natura artis magistra
 norsk: Naturen er kunstens læremester
 ordklasse: uttrykk

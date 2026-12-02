@@ -1,4 +1,4 @@
-tittel: Phallocentrism
+tittel: Fallosentrisme
 title: Phallocentrism
 norsk: Fallosentrisme
 ordklasse: substantiv

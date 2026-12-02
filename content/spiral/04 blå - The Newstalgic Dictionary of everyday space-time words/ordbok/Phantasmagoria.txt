@@ -1,4 +1,4 @@
-tittel: Phantasmagoria
+tittel: Fantasmagori
 title: Phantasmagoria
 norsk: Fantasmagori
 ordklasse: substantiv

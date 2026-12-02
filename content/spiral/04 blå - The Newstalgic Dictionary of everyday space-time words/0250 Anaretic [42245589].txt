@@ -1,4 +1,4 @@
-tittel: Anaretic
+tittel: Anaretisk
 title: Anaretic
 norsk: Anaretisk
 ordklasse: adjektiv

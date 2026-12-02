@@ -1,4 +1,4 @@
-tittel: Spectrum
+tittel: Spekter
 title: Spectrum
 norsk: Spekter
 ordklasse: substantiv

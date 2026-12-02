@@ -1,4 +1,4 @@
-tittel: Fabulation
+tittel: Fabulering
 title: Fabulation
 norsk: Fabulering
 ordklasse: substantiv

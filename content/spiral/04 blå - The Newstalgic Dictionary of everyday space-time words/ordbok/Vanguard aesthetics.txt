@@ -1,4 +1,4 @@
-tittel: Vanguard aesthetics
+tittel: Avantgardistisk estetikk
 title: Vanguard aesthetics
 norsk: Avantgardistisk estetikk
 ordklasse: substantiv

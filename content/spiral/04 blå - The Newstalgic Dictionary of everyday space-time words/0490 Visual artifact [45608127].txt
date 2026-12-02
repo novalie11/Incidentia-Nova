@@ -1,4 +1,4 @@
-tittel: Visual artifact
+tittel: Visuell artefakt
 title: Visual artifact
 norsk: Visuell artefakt
 ordklasse: substantiv

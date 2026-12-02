@@ -1,4 +1,4 @@
-tittel: Neuro-angel
+tittel: Nevroengel
 title: Neuro-angel
 norsk: Nevroengel
 ordklasse: substantiv

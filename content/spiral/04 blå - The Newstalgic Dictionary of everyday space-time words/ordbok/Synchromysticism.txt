@@ -1,4 +1,4 @@
-tittel: Synchromysticism
+tittel: Synkromystikk
 title: Synchromysticism
 norsk: Synkromystikk
 ordklasse: substantiv

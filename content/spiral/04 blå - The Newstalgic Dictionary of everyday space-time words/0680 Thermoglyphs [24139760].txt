@@ -1,4 +1,4 @@
-tittel: Thermoglyphs
+tittel: Termoglyfer
 title: Thermoglyphs
 norsk: Termoglyfer
 ordklasse: substantiv

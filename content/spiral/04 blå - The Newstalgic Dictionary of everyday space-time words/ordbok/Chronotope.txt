@@ -1,4 +1,4 @@
-tittel: Chronotope
+tittel: Kronotop
 title: Chronotope
 norsk: Kronotop
 ordklasse: substantiv

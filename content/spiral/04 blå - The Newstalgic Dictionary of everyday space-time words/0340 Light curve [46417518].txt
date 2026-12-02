@@ -1,4 +1,4 @@
-tittel: Light curve
+tittel: Lyskurve
 title: Light curve
 norsk: Lyskurve
 ordklasse: substantiv

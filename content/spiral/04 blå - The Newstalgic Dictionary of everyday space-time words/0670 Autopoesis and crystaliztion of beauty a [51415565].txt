@@ -1,4 +1,4 @@
-tittel: Autopoiesis
+tittel: Autopoiese
 title: Autopoiesis
 norsk: Autopoiese
 ordklasse: substantiv

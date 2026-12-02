@@ -1,9 +1,9 @@
 tittel: Kontrafaktisk historie
-title: Kontrafaktisk historie
+title: Counterfactual history
 norsk: Kontrafaktisk historie
 ordklasse: substantiv
 class: noun
-ordbok: Kontrafaktisk historie
+ordbok: Counterfactual history
 lenke: https://lokalhistoriewiki.no/wiki/Kontrafaktisk_historie
 kapittel: 3.2
 
