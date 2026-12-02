@@ -1986,3 +1986,18 @@ body.has-lightbox { overflow: hidden; }
 
 /* colophon: one line per item */
 .colophon-text { white-space: pre-line; }
+
+/* the menu buttons: white boxes on the green band */
+.footer__nav { gap: 6px; align-items: center; }
+.footer__link {
+  background: #FFFFFF;
+  height: calc(100% - 16px);
+  margin: 0 !important;
+  padding: 0 16px 2px !important;
+  border-top: 0 !important;
+  border-bottom: 3px solid #FFFFFF !important;
+  box-sizing: border-box;
+}
+.footer__link.footer__link--spiral { border-right: 0; margin-right: 6px !important; }
+.footer__link:hover { border-bottom-color: #000 !important; }
+.footer__link.is-active { border-bottom-color: #FF00B3 !important; }
