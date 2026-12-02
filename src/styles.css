@@ -1962,3 +1962,8 @@ body.has-lightbox { overflow: hidden; }
 }
 /* the chosen element already has its own stroke: no extra blue focus frame on top */
 .asset.is-selected:focus-visible { outline: none !important; }
+
+/* dictionary entries: a line of air between the word (with its coloured underline and word class) and the definition; tighter lines in the definition */
+.dict-entry__pos { margin-bottom: 0 !important; }
+.dict-entry__def { margin-top: 1.3em !important; line-height: 1.3 !important; }
+.inspector__desc.inspector__desc--def, .asset-dictcard__def { line-height: 1.3 !important; }

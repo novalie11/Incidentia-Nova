@@ -70,7 +70,7 @@ export const information = {
 export const dictionary = {
   kicker: { no: '02 — Ordbok', en: '02 — Dictionary' },
   title: {
-    no: 'Den nystalgiske ordboken over hverdagslige romtid-ord',
+    no: 'Den Nystalgiske Ordboken over Hverdagslige Romtid-Ord',
     en: 'The Newstalgic Dictionary of Everyday Space-Time Words',
   },
   subtitle: {
