@@ -252,3 +252,21 @@ export function useStarPlaces() {
   const remix = useCallback(() => { const m = Math.floor(Math.random() * 1e6) + 1; setMix(m); writeStore(STAR_MIX_KEY, m); }, []);
   return { places, place, reset, any: Object.keys(places).length > 0, mix, remix };
 }
+
+/* Which star lies on top in «Mitt stjernesystem»: { id: layer } — «Foran» puts a star above all others, «Bak» below. */
+const STAR_LAYERS_KEY = 'nova-cosmografia:starLayers:v1';
+export function useStarLayers() {
+  const [layers, setLayers] = useState(() => readStore(STAR_LAYERS_KEY, {}));
+  const shift = useCallback((id, dir) => {
+    setLayers((prev) => {
+      const vals = Object.values(prev);
+      const top = vals.length ? Math.max(...vals) : 0;
+      const bottom = vals.length ? Math.min(...vals) : 0;
+      const next = { ...prev, [id]: dir > 0 ? Math.max(0, top) + 1 : Math.min(0, bottom) - 1 };
+      writeStore(STAR_LAYERS_KEY, next);
+      return next;
+    });
+  }, []);
+  const reset = useCallback(() => { setLayers({}); writeStore(STAR_LAYERS_KEY, {}); }, []);
+  return { layers, shift, reset };
+}
