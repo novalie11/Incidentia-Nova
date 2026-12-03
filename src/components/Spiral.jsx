@@ -311,7 +311,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     // an element clicked earlier keeps no frame once another one is chosen (Neste/Forrige, arrow keys, closing the panel)
     const el = document.activeElement;
     if (el?.classList?.contains('asset') && el.dataset.id !== selectedId) el.blur();
-    if (!selectedId) return;
+    if (!selectedId || !repeat) return; // the star system stays where it is when a star is opened
     const i = items.findIndex((it) => it.id === selectedId);
     if (i >= 0) goToRef.current(i);
   }, [selectedId, items]);
@@ -520,7 +520,8 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   };
   // The star system is laid out ONCE (for the spiral as it rests, at its starting point) and then only follows the
   // scrolling: each star keeps its distance along the curve and its lane. Working it out again every frame made it stutter.
-  const restFit = fitSpiral(w, h, inspectorOpen, navHidden);
+  // (worked out for the page without the side panel: opening a star only makes the spiral smaller, nothing moves around)
+  const restFit = fitSpiral(w, h, false, navHidden);
   const restTMin = Math.log(rMin / restFit.s) / b;
   const starKey = repeat ? '' : `${mix}#${items.map((it) => it.id).join('|')}#${JSON.stringify(sizes || {})}#${JSON.stringify(places || {})}#${restFit.ex.toFixed(0)},${restFit.ey.toFixed(0)},${restFit.s.toFixed(0)}#${w}x${h}`;
   const starFit = useMemo(() => {
@@ -542,24 +543,8 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     // per star: how far along the curve from φ (c), and its lane
     return { k, c: ok.map((n) => n.t - phiRef), lane: ok.map((n) => (n.manual ? null : n.lane || 0)), start: ok.map((n) => phiRef - n.t) };
   }, [starKey]); // eslint-disable-line react-hooks/exhaustive-deps
-  // …and once the scrolling has come to rest, the stars are laid out again right there and glide into place,
-  // so that none of them covers another, whatever turn of the spiral is in view
-  const [restPack, setRestPack] = useState(null); // { key, c, lane }
-  const restWhere = `${starKey}@${phi.toFixed(3)}@${fit.s.toFixed(0)},${fit.ex.toFixed(0)}`;
-  useEffect(() => {
-    if (repeat || !starFit || drag) return undefined;
-    const id = window.setTimeout(() => {
-      const o = packStars({ items, sizeOf: starSizeOf, fit, area, phi, tMin, k: starFit.k, mix, places });
-      const c = o.map((n) => n.t - phi);
-      const same = restPack && restPack.key === starKey && c.every((v, i) => Math.abs(v - restPack.c[i]) < 1e-4);
-      if (same) return;
-      setSettling(true);
-      window.setTimeout(() => setSettling(false), 480);
-      setRestPack({ key: starKey, c, lane: o.map((n) => n.lane || 0) });
-    }, 220);
-    return () => window.clearTimeout(id);
-  }, [restWhere, Boolean(drag)]); // eslint-disable-line react-hooks/exhaustive-deps
-  const useRest = restPack && restPack.key === starKey ? restPack : null;
+  // (the layout is kept as it is while scrolling and when a star is opened: the visitor's arrangement never reshuffles)
+  const useRest = null;
   starStart.current = starFit ? starFit.start : null;
   starSizeRef.current = (it, r) => starSizeOf(it, r, starFit?.k || 1);
 
