@@ -218,3 +218,19 @@ export function useStarSizes() {
   const reset = useCallback(() => { setSizes({}); writeStore(STAR_SIZES_KEY, {}); }, []);
   return { sizes, resize, reset };
 }
+
+/* Stars placed by hand in «Mitt stjernesystem»: { id: { rel, lane } } — rel = place on the spiral relative to φ,
+   lane = on the stroke (0) or over / under it (±1, ±2). Stars without a place are laid out automatically. */
+const STAR_PLACES_KEY = 'nova-cosmografia:starPlaces:v1';
+export function useStarPlaces() {
+  const [places, setPlaces] = useState(() => readStore(STAR_PLACES_KEY, {}));
+  const place = useCallback((id, where) => {
+    setPlaces((prev) => {
+      const next = { ...prev, [id]: where };
+      writeStore(STAR_PLACES_KEY, next);
+      return next;
+    });
+  }, []);
+  const reset = useCallback(() => { setPlaces({}); writeStore(STAR_PLACES_KEY, {}); }, []);
+  return { places, place, reset, any: Object.keys(places).length > 0 };
+}

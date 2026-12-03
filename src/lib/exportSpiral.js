@@ -16,12 +16,14 @@ const loadImg = (src) =>
     img.src = src;
   });
 
-function svgToImage(svg) {
+function svgToImage(svg, scale = 1) {
   const clone = svg.cloneNode(true);
   clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
   const r = svg.getBoundingClientRect();
-  clone.setAttribute('width', r.width);
-  clone.setAttribute('height', r.height);
+  // drawn at the picture's own resolution, so the lines stay sharp in large prints
+  if (!clone.getAttribute('viewBox')) clone.setAttribute('viewBox', `0 0 ${r.width} ${r.height}`);
+  clone.setAttribute('width', r.width * scale);
+  clone.setAttribute('height', r.height * scale);
   const blob = new Blob([new XMLSerializer().serializeToString(clone)], { type: 'image/svg+xml' });
   const url = URL.createObjectURL(blob);
   return loadImg(url).finally(() => setTimeout(() => URL.revokeObjectURL(url), 2000));
@@ -103,7 +105,7 @@ export async function exportSpiral(stage, options = {}) {
   }
 }
 
-async function draw(stage, { withBackground = true, type = 'image/jpeg' } = {}) {
+async function draw(stage, { withBackground = true, type = 'image/jpeg', longSide = 0 } = {}) {
   const sr = stage.getBoundingClientRect();
   const items = [...stage.querySelectorAll('.spiral-item')].filter((el) => parseFloat(getComputedStyle(el).opacity) > 0.02);
   const guides = stage.querySelector('svg.spiral-guides');
@@ -128,7 +130,8 @@ async function draw(stage, { withBackground = true, type = 'image/jpeg' } = {}) 
   const w = Math.round(x1 - x0);
   const h = Math.round(y1 - y0);
 
-  const scale = Math.min(3, Math.max(2, window.devicePixelRatio || 1));
+  // longSide: the picture's longest side in pixels (e.g. 3840 for print); otherwise 2–3× the screen
+  const scale = longSide ? longSide / Math.max(w, h) : Math.min(3, Math.max(2, window.devicePixelRatio || 1));
   const cv = document.createElement('canvas');
   cv.width = Math.round(w * scale);
   cv.height = Math.round(h * scale);
@@ -143,19 +146,30 @@ async function draw(stage, { withBackground = true, type = 'image/jpeg' } = {}) 
     const grid = stage.querySelector('svg.drafting-grid');
     if (grid) {
       const g = grid.getBoundingClientRect();
-      const img = await svgToImage(grid).catch(() => null);
+      const img = await svgToImage(grid, scale).catch(() => null);
       if (img) ctx.drawImage(img, g.left - x0, g.top - y0, g.width, g.height);
     }
   }
   // The spiral line itself
   if (guides) {
     const g = guides.getBoundingClientRect();
-    const img = await svgToImage(guides).catch(() => null);
+    const img = await svgToImage(guides, scale).catch(() => null);
     if (img) ctx.drawImage(img, g.left - x0, g.top - y0, g.width, g.height);
   }
 
   // The elements, smallest first so the large ones lie on top, as on the page
   const star = await loadImg(STAR_SRC).catch(() => null);
+  // large pictures: use the full-size image instead of the small preview shown on screen
+  const full = new Map();
+  await Promise.all(items.map(async (el) => {
+    const m = el.querySelector('img.asset-media[data-full]');
+    if (!m) return;
+    const need = m.getBoundingClientRect().width * scale;
+    if (need > (m.naturalWidth || 0) * 1.1) {
+      const big = await loadImg(m.dataset.full).catch(() => null);
+      if (big) full.set(m, big);
+    }
+  }));
   items
     .map((el) => ({ el, z: parseInt(el.style.zIndex, 10) || 0 })) // the item's own place, not the hover lift
     .sort((a, b) => a.z - b.z)
@@ -165,7 +179,7 @@ async function draw(stage, { withBackground = true, type = 'image/jpeg' } = {}) 
       const media = el.querySelector('img.asset-media, video.asset-media, .asset img:not(.star-icon), .asset video');
       if (media) {
         const r = media.getBoundingClientRect();
-        if (r.width > 0) ctx.drawImage(media, r.left - x0, r.top - y0, r.width, r.height);
+        if (r.width > 0) ctx.drawImage(full.get(media) || media, r.left - x0, r.top - y0, r.width, r.height);
       } else {
         const box = el.querySelector('.asset-text') || el.querySelector('.asset');
         if (box) drawTextBox(ctx, box, x0, y0);

@@ -91,6 +91,7 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
     <img
       className={`asset-media asset-media--${variant} band-${item.band}`}
       src={variant === 'full' ? item.src : item.thumb || item.src}
+      data-full={variant === 'full' ? undefined : item.src}
       alt={tx(item.alt ?? item.title, lang)}
       style={style}
       draggable={false}

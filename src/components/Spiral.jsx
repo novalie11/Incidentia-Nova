@@ -128,27 +128,91 @@ function fitSpiral(w, h, inspectorOpen, navHidden = false) {
  * Sizes follow the spiral (smaller toward the eye); `k` scales them all, so that every star fits.
  */
 const STAR_GAP = 6; // px between neighbouring stars
-function packStars({ items, sizeOf, fit, area, phi, tMin, k }) {
-  const out = [];
+const LANE = 0.62; // a lane beside the stroke: this many star-sizes off the line (over or under)
+
+/** Unit normal of the spiral at t (the same side every time, so lanes stay put). */
+function spiralNormal(fit, t) {
+  const p = spiralPoint(fit, t);
+  const q = spiralPoint(fit, t + 0.001);
+  const len = Math.hypot(q.x - p.x, q.y - p.y) || 1;
+  return { p, nx: -(q.y - p.y) / len, ny: (q.x - p.x) / len };
+}
+
+/** Where a star sits: on the stroke (lane 0) or a lane over / under it, kept inside the page. */
+function starAt(fit, area, t, lane, size) {
+  const { p, nx, ny } = spiralNormal(fit, t);
+  const off = lane * LANE * size;
+  const x = clamp(p.x + nx * off, area.x0 + size / 2, Math.max(area.x0 + size / 2, area.x1 - size / 2));
+  const y = clamp(p.y + ny * off, area.y0 + size / 2, Math.max(area.y0 + size / 2, area.y1 - size / 2));
+  return { x, y, r: p.r };
+}
+
+const overlaps = (placed, x, y, size) =>
+  placed.some((q) => Math.abs(q.x - x) < (q.size + size) / 2 + STAR_GAP && Math.abs(q.y - y) < (q.size + size) / 2 + STAR_GAP);
+
+/**
+ * The star system: stars the visitor has placed by hand stay where they were put (`places`: t relative to φ, and a lane);
+ * every other star is laid along the stroke from the outer end inward, as close to the one before as it can be —
+ * on the line, or else just over or under it — without overlapping ANY star already there.
+ * Sizes follow the spiral (smaller toward the eye); `k` scales them all, so that every star fits.
+ */
+function packStars({ items, sizeOf, fit, area, phi, tMin, k, places = null }) {
+  const out = new Array(items.length);
   const placed = [];
+  const visibleAt = (t) => t <= 0 && t >= tMin;
+  // 1) the hand-placed ones
+  items.forEach((it, i) => {
+    const pl = places?.[it.id];
+    if (!pl) return;
+    const t = phi + pl.rel;
+    const r0 = spiralPoint(fit, t).r;
+    const size = sizeOf(it, r0, k);
+    const { x, y, r } = starAt(fit, area, t, pl.lane || 0, size);
+    const visible = visibleAt(t);
+    out[i] = { idx: i, t, x, y, size, r, visible, manual: true };
+    if (visible) placed.push({ x, y, size });
+  });
+  // 2) the rest, in order
   let t = phi;
   for (let i = 0; i < items.length; i++) {
-    let p, size, x, y, visible;
+    if (out[i]) continue;
+    let size, pos, lane = 0;
     for (let guard = 0; guard < 3000; guard++) {
-      p = spiralPoint(fit, t);
-      size = sizeOf(items[i], p.r, k);
-      visible = t <= 0 && t >= tMin;
-      x = visible ? clamp(p.x, area.x0 + size / 2, Math.max(area.x0 + size / 2, area.x1 - size / 2)) : p.x;
-      y = visible ? clamp(p.y, area.y0 + size / 2, Math.max(area.y0 + size / 2, area.y1 - size / 2)) : p.y;
-      const hit = visible && placed.some((q) => Math.abs(q.x - x) < (q.size + size) / 2 + STAR_GAP && Math.abs(q.y - y) < (q.size + size) / 2 + STAR_GAP);
-      if (!hit || t < tMin) break;
-      t -= Math.max(0.0015, (size * 0.06) / (p.r * ALONG + 1e-6));
+      const r0 = spiralPoint(fit, t).r;
+      size = sizeOf(items[i], r0, k);
+      if (!visibleAt(t)) { pos = starAt(fit, area, t, 0, size); if (t < tMin) break; t -= Math.max(0.002, (size * 0.5) / (Math.min(r0, fit.s) * ALONG + 1e-6)); continue; }
+      let found = false;
+      for (const ln of [0, 1, -1]) {
+        pos = starAt(fit, area, t, ln, size);
+        if (!overlaps(placed, pos.x, pos.y, size)) { lane = ln; found = true; break; }
+      }
+      if (found) break;
+      t -= Math.max(0.0015, (size * 0.06) / (r0 * ALONG + 1e-6));
     }
-    out.push({ idx: i, t, x, y, size, r: p.r, visible: t <= 0 && t >= tMin });
-    if (t <= 0 && t >= tMin) placed.push({ x, y, size });
-    t -= Math.max(0.0015, (size * 0.5) / (p.r * ALONG + 1e-6)); // the next one starts half a star further in
+    const visible = visibleAt(t);
+    out[i] = { idx: i, t, x: pos.x, y: pos.y, size, r: pos.r, visible, lane };
+    if (visible) placed.push({ x: pos.x, y: pos.y, size });
+    if (lane === 0) t -= Math.max(0.0015, (size * 0.5) / (Math.min(pos.r, fit.s) * ALONG + 1e-6)); // the next one starts half a star further in
   }
   return out;
+}
+
+/** The snapped place (t on the spiral, and a lane: on the stroke or over / under it) whose star lands nearest a point. */
+function snapToSpiral(fit, area, x, y, sizeAtR, tMin) {
+  let best = { t: 0, lane: 0, d: Infinity };
+  const test = (t) => {
+    const r = spiralPoint(fit, t).r;
+    const size = sizeAtR(r);
+    for (let lane = -2; lane <= 2; lane++) {
+      const at = starAt(fit, area, t, lane, size);
+      const d = (at.x - x) ** 2 + (at.y - y) ** 2;
+      if (d < best.d) best = { t, lane, d };
+    }
+  };
+  for (let t = 0; t >= tMin; t -= 0.006) test(t);
+  const t0 = best.t;
+  for (let t = t0 + 0.006; t >= t0 - 0.006; t -= 0.0006) test(t);
+  return best;
 }
 
 /** Point on the spiral at parameter t (t = 0 is the outer end). */
@@ -176,7 +240,7 @@ function ribbon(f, t0, t1, widthAt, dt = 0.04) {
   return `M${left.join('L')}L${right.reverse().join('L')}Z`;
 }
 
-export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null }) {
+export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null, places = null, onPlace = null }) {
   const N = items.length;
   const vp = useViewport();
   const stars = useStars();
@@ -214,7 +278,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       // star system: packed from the outer end; up to 20 stars never take more than ¾ of a turn of the spiral
       const used = gaps.slice(0, -1).reduce((a, g) => a + g, 0) || 1;
       const limit = 1.5 * Math.PI;
-      if (f.length <= 20 && used > limit) gaps = gaps.map((g) => (g * limit) / used);
+      if (f.length <= 25 && used > limit) gaps = gaps.map((g) => (g * limit) / used);
     }
     const start = [];
     let acc = 0;
@@ -222,6 +286,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     return { gaps, start, total: acc || 1 };
   }, [items, repeat, sizes]);
 
+  const starSizeRef = useRef(() => 56); // the star system's size rule, for snapping a dropped star
   const starStart = useRef(null); // the star system's own spacing (from packStars), for travelling to a star
   /** Travel along the spiral so that item i sits at the outer end, in full view. */
   const goTo = (i) => {
@@ -389,7 +454,14 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       if (!started) return; // a plain click — handled by onClick
       const d = dragRef.current;
       const target = dropTargetRef.current;
-      if (d && target != null && target !== d.k) {
+      if (!repeat && onPlace && d) {
+        // the star system: the star is put where it was dropped, snapped to the nearest place along the spiral
+        const f = live.current.fit;
+        const tMinNow = Math.log(SPIRAL.minSize / (SPIRAL.sizeRatio * SPIRAL.sizeMax) / f.s) / SPIRAL.b;
+        const it = items[slotIndex(d.k, N)];
+        const snap = snapToSpiral(f, f.area, d.x, d.y, (r) => starSizeRef.current(it, r), tMinNow);
+        onPlace(d.id, { rel: snap.t - live.current.phi, lane: snap.lane });
+      } else if (d && target != null && target !== d.k) {
         onMove(slotIndex(d.k, N), slotIndex(target, N));
       }
       dragRef.current = null;
@@ -442,7 +514,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   const starFit = useMemo(() => {
     if (repeat || !N) return null;
     const phiRef = SPIRAL.initialPhi;
-    const turns = N <= 20 ? 1.5 * Math.PI : Math.min(4 * Math.PI, (1.5 * Math.PI * N) / 20);
+    const turns = N <= 25 ? 1.5 * Math.PI : Math.min(4 * Math.PI, (1.5 * Math.PI * N) / 25);
     const limit = Math.max(tMin, phiRef - turns);
     const fits = (k) => { const o = packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k }); return o[o.length - 1].t >= limit ? o : null; };
     let k = 1;
@@ -456,13 +528,14 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     return { k, start: ok.map((n) => phiRef - n.t) };
   }, [starKey]); // eslint-disable-line react-hooks/exhaustive-deps
   starStart.current = starFit ? starFit.start : null;
+  starSizeRef.current = (it, r) => starSizeOf(it, r, starFit?.k || 1);
 
   const nodes = [];
   const bandArcs = Object.fromEntries(Object.keys(BANDS).map((key) => [key, '']));
   const bandWidth = strokeAt(SPIRAL.bandStrokeMax);
   // Item i (in loop m) sits at s = m·total + start[i] along the curve, i.e. at t = φ − s.
   if (!repeat && starFit) {
-    const packed = packStars({ items, sizeOf: starSizeOf, fit, area, phi, tMin, k: starFit.k });
+    const packed = packStars({ items, sizeOf: starSizeOf, fit, area, phi, tMin, k: starFit.k, places });
     packed.forEach((n, i) => {
       if (!n.visible || n.size < minSize) return;
       const item = items[n.idx];
@@ -576,7 +649,15 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   // While dragging: lift the dragged item out of its slot and find the nearest free slot
   let dropTarget = null;
   let rendered = nodes;
-  if (drag) {
+  if (drag && !repeat && onPlace) {
+    // star system: show where the star will land (snapped to the spiral, on the stroke or a lane over / under it)
+    const it = items[slotIndex(drag.k, N)];
+    const sizeAt = (r) => starSizeOf(it, r, starFit?.k || 1);
+    const snap = snapToSpiral(fit, area, drag.x, drag.y, sizeAt, tMin);
+    const sz = sizeAt(spiralPoint(fit, snap.t).r);
+    const at = starAt(fit, area, snap.t, snap.lane, sz);
+    dropTarget = { x: at.x, y: at.y, size: sz, k: null };
+  } else if (drag) {
     let best = Infinity;
     for (const n of nodes) {
       if (n.k === drag.k) continue;

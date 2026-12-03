@@ -8,8 +8,8 @@ const c = {
   kicker: { no: '04 — Stjerner', en: '04 — Stars' },
   title: { no: 'Mitt stjernesystem', en: 'My Star System' },
   subtitle: {
-    no: 'Blokkene du har gitt en stjerne, i din egen spiral. Dra dem for å endre rekkefølgen, gjør dem større eller mindre med + og −, og lagre spiralen din som bilde (JPG, eller PNG uten bakgrunn).',
-    en: 'The blocks you have given a star, in a spiral of your own. Drag them to change the order, make them bigger or smaller with + and −, and save your spiral as an image (JPG, or PNG without background).',
+    no: 'Blokkene du har gitt en stjerne, i din egen spiral. Dra dem dit du vil ha dem: de fester seg langs spiralen, på streken eller over og under den. Gjør dem større eller mindre med + og −, og lagre stjernesystemet ditt som bilde (JPG, eller PNG uten bakgrunn).',
+    en: 'The blocks you have given a star, in a spiral of your own. Drag them where you want them: they snap to the spiral, on the line or above and below it. Make them bigger or smaller with + and −, and save your star system as an image (JPG, or PNG without background).',
   },
 };
 
@@ -21,6 +21,8 @@ const L = {
   jpg: { no: 'Last ned bilde (JPG)', en: 'Download image (JPG)' },
   png: { no: 'Last ned PNG uten bakgrunn', en: 'Download PNG without background' },
   clear: { no: 'Fjern alle', en: 'Remove all' },
+  tidy: { no: 'Rydd automatisk', en: 'Arrange automatically' },
+  quality: { no: 'Kvalitet', en: 'Quality' },
   remove: { no: 'Fjern stjerne', en: 'Remove star' },
   open: { no: 'Vis på spiralen', en: 'Show on the spiral' },
   back: { no: '← Tilbake til fortellingen', en: '← Back to the story' },
@@ -33,16 +35,24 @@ const L = {
 };
 
 /** Left column of the star spiral: what it is, how many, and the downloads. */
-export function StarsPanel({ lang, items, compact, onClearSizes }) {
+const QUALITIES = [
+  { key: 'screen', longSide: 1600, no: 'Skjerm', en: 'Screen' },
+  { key: 'large', longSide: 2560, no: 'Stor', en: 'Large' },
+  { key: 'print', longSide: 3840, no: 'Print (4K)', en: 'Print (4K)' },
+];
+
+export function StarsPanel({ lang, items, compact, onClearSizes, onTidy }) {
   const { clear } = useStars();
   const [status, setStatus] = useState(null);
+  const [quality, setQuality] = useState('large');
   const stop = (e) => e.stopPropagation();
 
   const downloadImage = async (png) => {
     setStatus(png ? 'making-png' : 'making');
     try {
       const stage = document.querySelector('.spiral-stage[data-own-spiral="true"]');
-      const blob = await exportSpiral(stage, { withBackground: !png, type: png ? 'image/png' : 'image/jpeg' });
+      const longSide = QUALITIES.find((q) => q.key === quality)?.longSide || 0;
+      const blob = await exportSpiral(stage, { withBackground: !png, type: png ? 'image/png' : 'image/jpeg', longSide });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
       a.download = `${lang === 'no' ? 'mitt-stjernesystem' : 'my-star-system'}-incidentia-nova.${png ? 'png' : 'jpg'}`;
@@ -66,12 +76,21 @@ export function StarsPanel({ lang, items, compact, onClearSizes }) {
         <p className="story-nav__intro stars-panel__intro">{tx(L.empty, lang)}</p>
       ) : (
         <div className="stars-panel__actions">
+          <div className="stars-panel__quality" role="group" aria-label={tx(L.quality, lang)}>
+            <span className="mono">{tx(L.quality, lang)}</span>
+            {QUALITIES.map((q) => (
+              <button key={q.key} type="button" className={`btn btn--small ${quality === q.key ? 'is-on' : ''}`} aria-pressed={quality === q.key} onClick={() => setQuality(q.key)}>
+                {q[lang]}
+              </button>
+            ))}
+          </div>
           <button type="button" className="btn btn--solid" onClick={() => downloadImage(false)} disabled={Boolean(status && status !== 'fail')}>
             {status === 'making' ? tx(L.making, lang) : tx(L.jpg, lang)}
           </button>
           <button type="button" className="btn" onClick={() => downloadImage(true)} disabled={Boolean(status && status !== 'fail')}>
             {status === 'making-png' ? tx(L.making, lang) : tx(L.png, lang)}
           </button>
+          {onTidy && <button type="button" className="btn btn--small" onClick={onTidy}>{tx(L.tidy, lang)}</button>}
           <button type="button" className="btn btn--small" onClick={() => { clear(); onClearSizes?.(); }}>{tx(L.clear, lang)}</button>
         </div>
       )}
