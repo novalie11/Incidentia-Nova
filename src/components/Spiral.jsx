@@ -512,7 +512,9 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     const base = Math.min(cap * 3, r * sizeRatio);
     const u = sizes?.[item.id] || 1;
     const want = base * Math.max(0.6, sizeFactor(item)) * u * 0.75 * k;
-    return clamp(want, Math.min(56, Math.min(w, h) * 0.08) * u ** 0.5 * Math.max(0.45, k), Math.min(w, h) * 0.8);
+    // a floor so stars are never tiny out in the open — but toward the eye they shrink away, as on the main spiral
+    const deep = clamp(r / (0.3 * fit.s), 0, 1);
+    return clamp(want, Math.min(56, Math.min(w, h) * 0.08) * u ** 0.5 * Math.max(0.45, k) * deep, Math.min(w, h) * 0.8);
   };
   // The star system is laid out ONCE (for the spiral as it rests, at its starting point) and then only follows the
   // scrolling: each star keeps its distance along the curve and its lane. Working it out again every frame made it stutter.
@@ -822,7 +824,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
             ? subStart[idx] ? `${item.sub.key} ${tx(item.sub.title, lang)}` : null
             : clusterStart[idx] ? tx(BANDS[item.band].label, lang) : null;
           const showLabel = repeat && !dragging && labelText && (hasChapters ? base > 28 : size > 90);
-          const opacity = dragging ? 0.92 : repeat ? clamp((base - 10) / 18, 0, 1) * fade : 1; // the star system: every star at full strength
+          const opacity = dragging ? 0.92 : repeat ? clamp((base - 10) / 18, 0, 1) * fade : clamp((size - 8) / 22, 0, 1); // the star system: full strength, fading only as they shrink toward the eye
           const hoverScale = clamp(SPIRAL.hoverSize / size, SPIRAL.hoverScaleMin, SPIRAL.hoverScaleMax);
           const selected = item.id === selectedId;
           return (
