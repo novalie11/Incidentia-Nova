@@ -2040,3 +2040,11 @@ body.has-lightbox { overflow: hidden; }
 
 /* − / + in the middle of the element, so they can be reached also on PNGs with empty, see-through edges */
 .size-ctrl { top: 50% !important; bottom: auto !important; left: 50% !important; transform: translate(-50%, -50%) !important; }
+
+/* «Fjern alle»: asks first, and only deletes when «ja jeg vil slette» is typed */
+.stars-panel__confirm { display: flex; flex-direction: column; gap: 6px; padding: 8px; border: 1px solid #FF0000; background: #fff; }
+.stars-panel__confirm p { margin: 0; font-size: 13px; line-height: 1.35; }
+.stars-panel__confirm input { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid #000; border-radius: 0; }
+.stars-panel__confirm-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.btn--danger:not(:disabled) { background: #FF0000; color: #fff; border-color: #FF0000; }
+.btn--danger:disabled { opacity: 0.35; cursor: not-allowed; }
