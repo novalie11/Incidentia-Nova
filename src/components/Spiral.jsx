@@ -219,6 +219,9 @@ function snapToSpiral(fit, area, x, y, sizeAtR, tMin) {
   return best;
 }
 
+/** Star system stacking: «Foran» above every star, «Bak» below every star, the rest by size (bigger on top). */
+const starZ = (layer, size) => (layer > 0 ? 60000 + layer : layer < 0 ? Math.max(1, 1000 + layer) : 2000 + Math.round(size));
+
 /** Point on the spiral at parameter t (t = 0 is the outer end). */
 function spiralPoint(f, t) {
   const r = f.s * Math.exp(SPIRAL.b * t);
@@ -244,7 +247,7 @@ function ribbon(f, t0, t1, widthAt, dt = 0.04) {
   return `M${left.join('L')}L${right.reverse().join('L')}Z`;
 }
 
-export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null, places = null, onPlace = null, mix = 0 }) {
+export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null, places = null, onPlace = null, mix = 0, layers = null, onLayer = null }) {
   const N = items.length;
   const vp = useViewport();
   const stars = useStars();
@@ -822,7 +825,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 width: size,
                 height: size,
                 transform: `translate3d(${(x - size / 2).toFixed(1)}px, ${(y - size / 2).toFixed(1)}px, 0)`,
-                zIndex: dragging ? 200000 : selected ? 150000 : item.prologue ? 90000 : Math.round(size), // the chosen element lies in front of everything; the start marker on top of the rest
+                zIndex: dragging ? 200000 : selected ? 150000 : item.prologue ? 90000 : !repeat ? starZ(layers?.[item.id], size) : Math.round(size), // the chosen element lies in front of everything; the start marker on top of the rest
                 opacity,
                 '--band': BANDS[item.band].color,
                 '--hover-scale': hoverScale.toFixed(2),
@@ -852,6 +855,12 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 >
                   <button type="button" onClick={() => onResize(item.id, -1)} aria-label={lang === 'no' ? 'Mindre' : 'Smaller'} title={lang === 'no' ? 'Mindre' : 'Smaller'}>−</button>
                   <button type="button" onClick={() => onResize(item.id, 1)} aria-label={lang === 'no' ? 'Større' : 'Bigger'} title={lang === 'no' ? 'Større' : 'Bigger'}>+</button>
+                  {onLayer && (
+                    <>
+                      <button type="button" className="size-ctrl__layer" onClick={() => onLayer(item.id, 1)} title={lang === 'no' ? 'Foran de andre' : 'In front of the others'}>{lang === 'no' ? 'Foran' : 'Front'}</button>
+                      <button type="button" className="size-ctrl__layer" onClick={() => onLayer(item.id, -1)} title={lang === 'no' ? 'Bak de andre' : 'Behind the others'}>{lang === 'no' ? 'Bak' : 'Back'}</button>
+                    </>
+                  )}
                 </span>
               )}
               {showLabel && (

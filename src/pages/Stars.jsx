@@ -8,8 +8,8 @@ const c = {
   kicker: { no: '04 — Stjerner', en: '04 — Stars' },
   title: { no: 'Mitt stjernesystem', en: 'My Star System' },
   subtitle: {
-    no: 'Blokkene du har gitt en stjerne, i din egen spiral. Dra dem dit du vil ha dem: de fester seg langs spiralen, på streken eller over og under den. Gjør dem større eller mindre med + og −, og lagre stjernesystemet ditt som bilde (JPG, eller PNG uten bakgrunn).',
-    en: 'The blocks you have given a star, in a spiral of your own. Drag them where you want them: they snap to the spiral, on the line or above and below it. Make them bigger or smaller with + and −, and save your star system as an image (JPG, or PNG without background).',
+    no: 'Blokkene du har gitt en stjerne, i din egen spiral. Dra dem dit du vil ha dem: de fester seg langs spiralen, på streken eller over og under den. Gjør dem større eller mindre med + og −, legg dem foran eller bak de andre, og lagre stjernesystemet ditt som bilde (JPG, eller PNG uten bakgrunn).',
+    en: 'The blocks you have given a star, in a spiral of your own. Drag them where you want them: they snap to the spiral, on the line or above and below it. Make them bigger or smaller with + and −, put them in front of or behind the others, and save your star system as an image (JPG, or PNG without background).',
   },
 };
 
