@@ -21,6 +21,10 @@ const L = {
   jpg: { no: 'Last ned bilde (JPG)', en: 'Download image (JPG)' },
   png: { no: 'Last ned PNG uten bakgrunn', en: 'Download PNG without background' },
   clear: { no: 'Fjern alle', en: 'Remove all' },
+  confirmQ: { no: 'Er du sikker på at du vil slette stjernesystemet ditt? Skriv «ja jeg vil slette» for å slette.', en: 'Are you sure you want to delete your star system? Type «yes I want to delete» to delete it.' },
+  confirmWord: { no: 'ja jeg vil slette', en: 'yes I want to delete' },
+  confirmDo: { no: 'Slett stjernesystemet', en: 'Delete the star system' },
+  cancel: { no: 'Avbryt', en: 'Cancel' },
   shuffle: { no: 'Tilfeldig rekkefølge', en: 'Random order' },
   tidy: { no: 'Rydd automatisk', en: 'Arrange automatically' },
   quality: { no: 'Kvalitet', en: 'Quality' },
@@ -46,6 +50,10 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
   const { clear } = useStars();
   const [status, setStatus] = useState(null);
   const [quality, setQuality] = useState('large');
+  const [asking, setAsking] = useState(false);
+  const [typed, setTyped] = useState('');
+  const norm = (v) => v.trim().toLowerCase().replace(/\s+/g, ' ');
+  const confirmed = norm(typed) === norm(tx(L.confirmWord, lang));
   const stop = (e) => e.stopPropagation();
 
   const downloadImage = async (png) => {
@@ -93,7 +101,21 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
           </button>
           {onShuffle && items.length > 1 && <button type="button" className="btn btn--small" onClick={onShuffle}>{tx(L.shuffle, lang)}</button>}
           {onTidy && <button type="button" className="btn btn--small" onClick={onTidy}>{tx(L.tidy, lang)}</button>}
-          <button type="button" className="btn btn--small" onClick={() => { clear(); onClearSizes?.(); }}>{tx(L.clear, lang)}</button>
+          {!asking ? (
+            <button type="button" className="btn btn--small" onClick={() => { setAsking(true); setTyped(''); }}>{tx(L.clear, lang)}</button>
+          ) : (
+            <form
+              className="stars-panel__confirm"
+              onSubmit={(e) => { e.preventDefault(); if (!confirmed) return; clear(); onClearSizes?.(); setAsking(false); setTyped(''); }}
+            >
+              <p>{tx(L.confirmQ, lang)}</p>
+              <input type="text" value={typed} onChange={(e) => setTyped(e.target.value)} placeholder={tx(L.confirmWord, lang)} autoFocus aria-label={tx(L.confirmWord, lang)} />
+              <div className="stars-panel__confirm-row">
+                <button type="submit" className="btn btn--small btn--danger" disabled={!confirmed}>{tx(L.confirmDo, lang)}</button>
+                <button type="button" className="btn btn--small" onClick={() => { setAsking(false); setTyped(''); }}>{tx(L.cancel, lang)}</button>
+              </div>
+            </form>
+          )}
         </div>
       )}
       {status === 'fail' && <p className="stars__fail">{tx(L.jpgFail, lang)}</p>}
