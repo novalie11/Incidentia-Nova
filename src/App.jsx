@@ -104,8 +104,9 @@ export default function App() {
         onResize={starSizes.resize}
         places={starPlaces.places}
         onPlace={starPlaces.place}
+        mix={starPlaces.mix}
         onBackground={closeAsset}
-        side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={() => { starSizes.reset(); starPlaces.reset(); }} onTidy={starPlaces.any ? starPlaces.reset : null} />}
+        side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={() => { starSizes.reset(); starPlaces.reset(); }} onTidy={starPlaces.any ? starPlaces.reset : null} onShuffle={() => { stars.shuffle(); starPlaces.reset(); starPlaces.remix(); }} />}
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
       {Page && <Page key={route.view} lang={lang} />}

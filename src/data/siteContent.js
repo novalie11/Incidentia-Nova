@@ -54,6 +54,7 @@ export const information = {
     lines: [
       { label: { no: 'E-post', en: 'Email' }, value: 'novamarialie11@gmail.com' },
       { label: { no: 'Instagram', en: 'Instagram' }, value: '@nova.lie.11' },
+      { label: { no: 'Are.na', en: 'Are.na' }, value: 'Decay Decor', href: 'https://www.are.na/nova-lie/decay-decor' },
       { label: { no: 'Sted', en: 'Location' }, value: 'Oslo, Norge' },
     ],
   },

@@ -1,6 +1,5 @@
 kapittel: 1.2
 størrelse: L
-lenke: https://www.are.na/nova-lie/decay-decor
 sted: Vår Frelsers Gravlund
 koordinater: 59.92154906967991, 10.744101438946414
 

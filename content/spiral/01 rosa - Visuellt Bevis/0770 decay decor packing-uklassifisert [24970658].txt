@@ -1,6 +1,5 @@
 koordinater: 52.104644, 4.284939
 sted: Den Haag
 kapittel: 1.2
-lenke: https://www.are.na/nova-lie/decay-decor
 
 

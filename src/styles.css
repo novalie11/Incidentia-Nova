@@ -2037,3 +2037,6 @@ body.has-lightbox { overflow: hidden; }
 .stars-panel__quality { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 4px; }
 .stars-panel__quality .mono { width: 100%; font-size: 12px; color: rgba(0, 0, 0, 0.6); }
 .stars-panel__quality .btn.is-on { background: #000; color: #fff; }
+
+/* − / + in the middle of the element, so they can be reached also on PNGs with empty, see-through edges */
+.size-ctrl { top: 50% !important; bottom: auto !important; left: 50% !important; transform: translate(-50%, -50%) !important; }

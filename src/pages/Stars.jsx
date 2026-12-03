@@ -21,6 +21,7 @@ const L = {
   jpg: { no: 'Last ned bilde (JPG)', en: 'Download image (JPG)' },
   png: { no: 'Last ned PNG uten bakgrunn', en: 'Download PNG without background' },
   clear: { no: 'Fjern alle', en: 'Remove all' },
+  shuffle: { no: 'Tilfeldig rekkefølge', en: 'Random order' },
   tidy: { no: 'Rydd automatisk', en: 'Arrange automatically' },
   quality: { no: 'Kvalitet', en: 'Quality' },
   remove: { no: 'Fjern stjerne', en: 'Remove star' },
@@ -41,7 +42,7 @@ const QUALITIES = [
   { key: 'print', longSide: 3840, no: 'Print (4K)', en: 'Print (4K)' },
 ];
 
-export function StarsPanel({ lang, items, compact, onClearSizes, onTidy }) {
+export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuffle }) {
   const { clear } = useStars();
   const [status, setStatus] = useState(null);
   const [quality, setQuality] = useState('large');
@@ -55,7 +56,7 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy }) {
       const blob = await exportSpiral(stage, { withBackground: !png, type: png ? 'image/png' : 'image/jpeg', longSide });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `${lang === 'no' ? 'mitt-stjernesystem' : 'my-star-system'}-incidentia-nova.${png ? 'png' : 'jpg'}`;
+      a.download = `Incidentia_Nova_${new Date().toISOString().replace(/\D/g, '').slice(0, 14)}.${png ? 'png' : 'jpg'}`;
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -90,6 +91,7 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy }) {
           <button type="button" className="btn" onClick={() => downloadImage(true)} disabled={Boolean(status && status !== 'fail')}>
             {status === 'making-png' ? tx(L.making, lang) : tx(L.png, lang)}
           </button>
+          {onShuffle && items.length > 1 && <button type="button" className="btn btn--small" onClick={onShuffle}>{tx(L.shuffle, lang)}</button>}
           {onTidy && <button type="button" className="btn btn--small" onClick={onTidy}>{tx(L.tidy, lang)}</button>}
           <button type="button" className="btn btn--small" onClick={() => { clear(); onClearSizes?.(); }}>{tx(L.clear, lang)}</button>
         </div>

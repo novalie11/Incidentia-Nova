@@ -193,7 +193,13 @@ export function useStars() {
     cur.splice(to, 0, id);
     save(cur);
   }, []);
-  return { ids, has: (id) => ids.includes(id), toggle, clear, move };
+  /** A new, random order for the star system. */
+  const shuffle = useCallback(() => {
+    const cur = [...readStore(STARS_KEY, [])];
+    for (let i = cur.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [cur[i], cur[j]] = [cur[j], cur[i]]; }
+    save(cur);
+  }, []);
+  return { ids, has: (id) => ids.includes(id), toggle, clear, move, shuffle };
 }
 
 /* ───────── Size of each element in «Mitt stjernesystem» (a multiplier per star, chosen by the visitor) ───────── */
@@ -222,6 +228,7 @@ export function useStarSizes() {
 /* Stars placed by hand in «Mitt stjernesystem»: { id: { rel, lane } } — rel = place on the spiral relative to φ,
    lane = on the stroke (0) or over / under it (±1, ±2). Stars without a place are laid out automatically. */
 const STAR_PLACES_KEY = 'nova-cosmografia:starPlaces:v1';
+const STAR_MIX_KEY = 'nova-cosmografia:starMix:v1';
 export function useStarPlaces() {
   const [places, setPlaces] = useState(() => readStore(STAR_PLACES_KEY, {}));
   const place = useCallback((id, where) => {
@@ -232,5 +239,8 @@ export function useStarPlaces() {
     });
   }, []);
   const reset = useCallback(() => { setPlaces({}); writeStore(STAR_PLACES_KEY, {}); }, []);
-  return { places, place, reset, any: Object.keys(places).length > 0 };
+  // «mix»: a number that decides, star by star, whether a star tries the line, over or under it first
+  const [mix, setMix] = useState(() => readStore(STAR_MIX_KEY, 0));
+  const remix = useCallback(() => { const m = Math.floor(Math.random() * 1e6) + 1; setMix(m); writeStore(STAR_MIX_KEY, m); }, []);
+  return { places, place, reset, any: Object.keys(places).length > 0, mix, remix };
 }
