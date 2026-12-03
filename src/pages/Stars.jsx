@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { tx, locale } from '../i18n.js';
 import { useStars } from '../lib/hooks.js';
 import StarIcon from '../components/StarIcon.jsx';
@@ -54,6 +54,14 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
   const [typed, setTyped] = useState('');
   const norm = (v) => v.trim().toLowerCase().replace(/\s+/g, ' ');
   const confirmed = norm(typed) === norm(tx(L.confirmWord, lang));
+  // a click anywhere outside the question puts the «Fjern alle» button back, as it was
+  const askRef = useRef(null);
+  useEffect(() => {
+    if (!asking) return undefined;
+    const away = (e) => { if (askRef.current && !askRef.current.contains(e.target)) { setAsking(false); setTyped(''); } };
+    document.addEventListener('pointerdown', away, true);
+    return () => document.removeEventListener('pointerdown', away, true);
+  }, [asking]);
   const stop = (e) => e.stopPropagation();
 
   const downloadImage = async (png) => {
@@ -105,6 +113,7 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
             <button type="button" className="btn btn--small" onClick={() => { setAsking(true); setTyped(''); }}>{tx(L.clear, lang)}</button>
           ) : (
             <form
+              ref={askRef}
               className="stars-panel__confirm"
               onSubmit={(e) => { e.preventDefault(); if (!confirmed) return; clear(); onClearSizes?.(); setAsking(false); setTyped(''); }}
             >
