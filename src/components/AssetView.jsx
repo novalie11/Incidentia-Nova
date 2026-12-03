@@ -71,6 +71,19 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
       : isSvg
         ? { width: '100%', height: 'auto' }
         : undefined;
+  if (item.type === 'pdf') {
+    // a PDF: its first page as a picture (made with the other previews), or a plain card; clicking opens the PDF
+    return (
+      <span className={`asset-pdf asset-pdf--${variant}`} style={variant === 'thumb' ? { width: size, height: size } : undefined}>
+        {item.thumb ? (
+          <img className={`asset-media asset-media--${variant}`} src={item.thumb} alt={tx(item.alt ?? item.title, lang)} draggable={false} decoding="async" loading="lazy" />
+        ) : (
+          <span className="pdf-card">PDF</span>
+        )}
+        <span className="pdf-badge mono">PDF ↗</span>
+      </span>
+    );
+  }
   if (item.type === 'video') {
     return (
       <video

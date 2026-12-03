@@ -19,10 +19,10 @@
 
 import { parseCoords } from '../lib/maps.js';
 
-const MEDIA_EXT = /\.(jpe?g|png|gif|webp|avif|svg|mp4|webm|mov|m4v)$/i;
+const MEDIA_EXT = /\.(jpe?g|png|gif|webp|avif|svg|mp4|webm|mov|m4v|pdf)$/i;
 const VIDEO_EXT = /\.(mp4|webm|mov|m4v)$/i;
 
-const spiralMedia = import.meta.glob('/content/spiral/**/*.{jpg,jpeg,png,gif,webp,avif,svg,mp4,webm,mov,m4v,JPG,JPEG,PNG,GIF,WEBP,MP4,MOV,M4V}', {
+const spiralMedia = import.meta.glob('/content/spiral/**/*.{jpg,jpeg,png,gif,webp,avif,svg,mp4,webm,mov,m4v,JPG,JPEG,PNG,GIF,WEBP,MP4,MOV,M4V,pdf,PDF}', {
   eager: true,
   query: '?url',
   import: 'default',
@@ -46,7 +46,7 @@ const landingVideo = import.meta.glob('/content/landing/*.{mp4,webm,mov,m4v,MP4,
   query: '?url',
   import: 'default',
 });
-const memoMedia = import.meta.glob('/content/memorabilia/**/*.{jpg,jpeg,png,gif,webp,avif,svg,mp4,JPG,JPEG,PNG,GIF,WEBP,MP4}', {
+const memoMedia = import.meta.glob('/content/memorabilia/**/*.{jpg,jpeg,png,gif,webp,avif,svg,mp4,JPG,JPEG,PNG,GIF,WEBP,MP4,pdf,PDF}', {
   eager: true,
   query: '?url',
   import: 'default',
@@ -54,7 +54,7 @@ const memoMedia = import.meta.glob('/content/memorabilia/**/*.{jpg,jpeg,png,gif,
 const memoText = import.meta.glob('/content/memorabilia/**/*.{txt,TXT,md}', { eager: true, query: '?raw', import: 'default' });
 const chapterFile = import.meta.glob('/content/kapitler.txt', { eager: true, query: '?raw', import: 'default' });
 const placementFile = import.meta.glob('/content/kapittel-plassering.txt', { eager: true, query: '?raw', import: 'default' });
-const blogMedia = import.meta.glob('/content/blog/**/*.{jpg,jpeg,png,gif,webp,avif,svg,mp4,JPG,JPEG,PNG,GIF,WEBP,MP4}', {
+const blogMedia = import.meta.glob('/content/blog/**/*.{jpg,jpeg,png,gif,webp,avif,svg,mp4,JPG,JPEG,PNG,GIF,WEBP,MP4,pdf,PDF}', {
   eager: true,
   query: '?url',
   import: 'default',
@@ -139,6 +139,7 @@ export function parseSidecar(raw = '') {
 const both = (no, en) => (no || en ? { no: no || en, en: en || no } : null);
 
 function guessType(file, meta) {
+  if (/\.pdf$/i.test(file)) return 'pdf'; // a PDF opens in its own window
   if (meta.type) {
     const t = meta.type.toLowerCase();
     if (/skjerm|screen/.test(t)) return 'screenshot';
@@ -147,6 +148,7 @@ function guessType(file, meta) {
     if (/tekst|text/.test(t)) return 'text';
     return 'image';
   }
+  if (/\.pdf$/i.test(file)) return 'pdf';
   if (VIDEO_EXT.test(file)) return 'video';
   if (/\.gif$/i.test(file)) return 'gif';
   if (/skjermbilde|screenshot|screen shot/i.test(file)) return 'screenshot';
@@ -527,6 +529,7 @@ function loadMemorabilia() {
       out.push({
         id: slug(base) || base,
         kind: media ? (VIDEO_EXT.test(media.file) ? 'video' : 'image') : 'text',
+        pdf: Boolean(media && /\.pdf$/i.test(media.file)),
         src: media?.value,
         thumb: thumbFor(media?.path),
         title: both(meta.title_no, meta.title_en),
@@ -555,6 +558,7 @@ function loadBlog() {
       out.push({
         id: slug(base) || base,
         kind: media ? (VIDEO_EXT.test(media.file) ? 'video' : 'image') : isDream ? 'dream' : 'text',
+        pdf: Boolean(media && /\.pdf$/i.test(media.file)),
         src: media?.value,
         thumb: thumbFor(media?.path),
         title,
@@ -606,8 +610,9 @@ export const blogAsItems = blogItems.map((p, i) => {
     id: `blogg-${p.id}`,
     blogId: p.id,
     isBlog: true,
-    type: isMedia ? p.kind : 'text',
+    type: p.pdf ? 'pdf' : isMedia ? p.kind : 'text',
     src: p.src,
+    thumb: p.thumb,
     band: 'blog',
     title: p.title || label,
     text: isMedia ? undefined : p.text || { no: '', en: '' },
