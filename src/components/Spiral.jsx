@@ -211,9 +211,11 @@ function snapToSpiral(fit, area, x, y, sizeAtR, tMin) {
       if (d < best.d) best = { t, lane, d };
     }
   };
-  for (let t = 0; t >= tMin; t -= 0.006) test(t);
-  const t0 = best.t;
-  for (let t = t0 + 0.006; t >= t0 - 0.006; t -= 0.0006) test(t);
+  for (let t = 0; t >= tMin; t -= 0.03) test(t); // coarse, then finer around the best — quick enough to follow the mouse
+  let t0 = best.t;
+  for (let t = t0 + 0.03; t >= t0 - 0.03; t -= 0.003) test(t);
+  t0 = best.t;
+  for (let t = t0 + 0.003; t >= t0 - 0.003; t -= 0.0005) test(t);
   return best;
 }
 
@@ -512,23 +514,48 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     const want = base * Math.max(0.6, sizeFactor(item)) * u * 0.75 * k;
     return clamp(want, Math.min(56, Math.min(w, h) * 0.08) * u ** 0.5 * Math.max(0.45, k), Math.min(w, h) * 0.8);
   };
-  const starKey = repeat ? '' : `${mix}#${items.map((it) => it.id).join('|')}#${JSON.stringify(sizes || {})}#${fit.ex.toFixed(0)},${fit.ey.toFixed(0)},${fit.s.toFixed(1)},${fit.al.toFixed(3)}#${w}x${h}`;
+  // The star system is laid out ONCE (for the spiral as it rests, at its starting point) and then only follows the
+  // scrolling: each star keeps its distance along the curve and its lane. Working it out again every frame made it stutter.
+  const restFit = fitSpiral(w, h, inspectorOpen, navHidden);
+  const restTMin = Math.log(rMin / restFit.s) / b;
+  const starKey = repeat ? '' : `${mix}#${items.map((it) => it.id).join('|')}#${JSON.stringify(sizes || {})}#${JSON.stringify(places || {})}#${restFit.ex.toFixed(0)},${restFit.ey.toFixed(0)},${restFit.s.toFixed(0)}#${w}x${h}`;
   const starFit = useMemo(() => {
     if (repeat || !N) return null;
     const phiRef = SPIRAL.initialPhi;
     const turns = N <= 25 ? 1.5 * Math.PI : Math.min(4 * Math.PI, (1.5 * Math.PI * N) / 25);
-    const limit = Math.max(tMin, phiRef - turns);
-    const fits = (k) => { const o = packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k, mix }); return o[o.length - 1].t >= limit ? o : null; };
+    const limit = Math.max(restTMin, phiRef - turns);
+    const pack = (k) => packStars({ items, sizeOf: starSizeOf, fit: restFit, area: restFit.area, phi: phiRef, tMin: restTMin, k, mix, places });
+    const auto = (o) => o.filter((n) => !n.manual);
+    const fits = (k) => { const o = pack(k); const a = auto(o); return !a.length || a[a.length - 1].t >= limit ? o : null; };
     let k = 1;
     let ok = fits(1);
     if (!ok) {
       let lo = 0.12, hi = 1;
       for (let n = 0; n < 12; n++) { const mid = (lo + hi) / 2; const o = fits(mid); if (o) { lo = mid; ok = o; } else hi = mid; }
       k = lo;
-      ok = ok || packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k, mix });
+      ok = ok || pack(k);
     }
-    return { k, start: ok.map((n) => phiRef - n.t) };
+    // per star: how far along the curve from φ (c), and its lane
+    return { k, c: ok.map((n) => n.t - phiRef), lane: ok.map((n) => (n.manual ? null : n.lane || 0)), start: ok.map((n) => phiRef - n.t) };
   }, [starKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  // …and once the scrolling has come to rest, the stars are laid out again right there and glide into place,
+  // so that none of them covers another, whatever turn of the spiral is in view
+  const [restPack, setRestPack] = useState(null); // { key, c, lane }
+  const restWhere = `${starKey}@${phi.toFixed(3)}@${fit.s.toFixed(0)},${fit.ex.toFixed(0)}`;
+  useEffect(() => {
+    if (repeat || !starFit || drag) return undefined;
+    const id = window.setTimeout(() => {
+      const o = packStars({ items, sizeOf: starSizeOf, fit, area, phi, tMin, k: starFit.k, mix, places });
+      const c = o.map((n) => n.t - phi);
+      const same = restPack && restPack.key === starKey && c.every((v, i) => Math.abs(v - restPack.c[i]) < 1e-4);
+      if (same) return;
+      setSettling(true);
+      window.setTimeout(() => setSettling(false), 480);
+      setRestPack({ key: starKey, c, lane: o.map((n) => n.lane || 0) });
+    }, 220);
+    return () => window.clearTimeout(id);
+  }, [restWhere, Boolean(drag)]); // eslint-disable-line react-hooks/exhaustive-deps
+  const useRest = restPack && restPack.key === starKey ? restPack : null;
   starStart.current = starFit ? starFit.start : null;
   starSizeRef.current = (it, r) => starSizeOf(it, r, starFit?.k || 1);
 
@@ -537,7 +564,15 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   const bandWidth = strokeAt(SPIRAL.bandStrokeMax);
   // Item i (in loop m) sits at s = m·total + start[i] along the curve, i.e. at t = φ − s.
   if (!repeat && starFit) {
-    const packed = packStars({ items, sizeOf: starSizeOf, fit, area, phi, tMin, k: starFit.k, places, mix });
+    // follow the scrolling: same distance along the curve, same lane (hand-placed stars keep their own place)
+    const packed = items.map((it, idx) => {
+      const pl = places?.[it.id];
+      const t = pl ? phi + pl.rel : phi + (useRest ? useRest.c[idx] : starFit.c[idx]);
+      const lane = pl ? pl.lane || 0 : (useRest ? useRest.lane[idx] : starFit.lane[idx]) || 0;
+      const size = starSizeOf(it, spiralPoint(fit, t).r, starFit.k);
+      const at = starAt(fit, area, t, lane, size);
+      return { idx, t, x: at.x, y: at.y, size, r: at.r, visible: t <= 0 && t >= tMin };
+    });
     packed.forEach((n, i) => {
       if (!n.visible || n.size < minSize) return;
       const item = items[n.idx];
