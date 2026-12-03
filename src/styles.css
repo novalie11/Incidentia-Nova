@@ -2067,3 +2067,6 @@ body.has-lightbox { overflow: hidden; }
 
 /* star system: «Skjul knapper» hides − / + / Foran / Bak, so the pictures can be seen clearly (also on phones) */
 .spiral-stage.tools-hidden .size-ctrl { display: none !important; }
+
+/* phones: holding a finger on a picture should pick up the star, not open the phone's «save image» menu */
+.spiral-stage .asset, .spiral-stage .asset img { -webkit-touch-callout: none; -webkit-user-drag: none; }
