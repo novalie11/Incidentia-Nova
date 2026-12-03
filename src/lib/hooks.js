@@ -182,7 +182,8 @@ export function useStars() {
     if (cur.includes(id)) delete froms[id];
     else froms[id] = from;
     writeStore(STAR_FROM_KEY, froms);
-    save(cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]);
+    // a new star goes to the front of the star system (the outer end of the spiral): the newest first, like a timeline
+    save(cur.includes(id) ? cur.filter((x) => x !== id) : [id, ...cur]);
   }, []);
   const clear = useCallback(() => { writeStore(STAR_LANG_KEY, {}); writeStore(STAR_FROM_KEY, {}); save([]); }, []);
   /** Move the star at index `from` so it ends up at index `to` (the order of the star spiral). */
