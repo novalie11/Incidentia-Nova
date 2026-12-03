@@ -26,6 +26,8 @@ const L = {
   confirmDo: { no: 'Slett stjernesystemet', en: 'Delete the star system' },
   cancel: { no: 'Avbryt', en: 'Cancel' },
   shuffle: { no: 'Randomize', en: 'Randomize' },
+  toolsHide: { no: 'Skjul knapper', en: 'Hide buttons' },
+  toolsShow: { no: 'Vis knapper', en: 'Show buttons' },
   tidy: { no: 'Rydd automatisk', en: 'Arrange automatically' },
   quality: { no: 'Kvalitet', en: 'Quality' },
   remove: { no: 'Fjern stjerne', en: 'Remove star' },
@@ -46,7 +48,7 @@ const QUALITIES = [
   { key: 'print', longSide: 3840, no: 'Print (4K)', en: 'Print (4K)' },
 ];
 
-export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuffle }) {
+export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuffle, toolsOn = true, onToggleTools }) {
   const { clear } = useStars();
   const [status, setStatus] = useState(null);
   const [quality, setQuality] = useState('large');
@@ -107,6 +109,7 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
           <button type="button" className="btn" onClick={() => downloadImage(true)} disabled={Boolean(status && status !== 'fail')}>
             {status === 'making-png' ? tx(L.making, lang) : tx(L.png, lang)}
           </button>
+          {onToggleTools && <button type="button" className={`btn btn--small ${toolsOn ? '' : 'is-on'}`} aria-pressed={!toolsOn} onClick={onToggleTools}>{tx(toolsOn ? L.toolsHide : L.toolsShow, lang)}</button>}
           {onShuffle && items.length > 1 && <button type="button" className="btn btn--small" onClick={onShuffle}>{tx(L.shuffle, lang)}</button>}
           {onTidy && <button type="button" className="btn btn--small" onClick={onTidy}>{tx(L.tidy, lang)}</button>}
           {!asking ? (

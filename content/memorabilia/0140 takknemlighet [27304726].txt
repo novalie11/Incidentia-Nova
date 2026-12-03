@@ -1,7 +1,3 @@
-tittel: Animasjonstest
-title: Animation test
 
-Et skjermbilde av en videofil med rosa og hvite striper.
 
---- EN ---
-A screenshot of a video file with pink and white stripes.
+

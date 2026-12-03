@@ -1,4 +1,4 @@
-import { useCallback, useMemo } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { tx } from './i18n.js';
 import { archiveItems } from './data/archiveItems.js';
 import { blogAsItems } from './data/loadContent.js';
@@ -47,6 +47,14 @@ export default function App() {
   const starSizes = useStarSizes();
   const starPlaces = useStarPlaces();
   const starLayers = useStarLayers();
+  // the − / + / Foran / Bak buttons in the star system can be hidden (on phones they start hidden: they cover the pictures)
+  const [starTools, setStarTools] = useState(() => {
+    try {
+      const v = window.localStorage.getItem('nova-cosmografia:starTools:v1');
+      return v != null ? v === '1' : window.matchMedia('(hover: hover)').matches;
+    } catch { return true; }
+  });
+  const toggleStarTools = () => setStarTools((v) => { try { window.localStorage.setItem('nova-cosmografia:starTools:v1', v ? '0' : '1'); } catch { /* fine */ } return !v; });
   const vp = useViewport();
   const byId = useMemo(() => Object.fromEntries([...archiveItems, ...blogAsItems].map((i) => [i.id, i])), []);
   const starLangs = useMemo(() => readStarLangs(), [stars.ids]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -107,9 +115,10 @@ export default function App() {
         onPlace={starPlaces.place}
         mix={starPlaces.mix}
         layers={starLayers.layers}
+        toolsHidden={!starTools}
         onLayer={starLayers.shift}
         onBackground={closeAsset}
-        side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={() => { starSizes.reset(); starPlaces.reset(); starLayers.reset(); }} onTidy={starPlaces.any ? starPlaces.reset : null} onShuffle={() => { stars.shuffle(); starPlaces.reset(); starPlaces.remix(); starSizes.randomize(stars.ids); }} />}
+        side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={() => { starSizes.reset(); starPlaces.reset(); starLayers.reset(); }} onTidy={starPlaces.any ? starPlaces.reset : null} toolsOn={starTools} onToggleTools={toggleStarTools} onShuffle={() => { stars.shuffle(); starPlaces.reset(); starPlaces.remix(); starSizes.randomize(stars.ids); }} />}
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
       {Page && <Page key={route.view} lang={lang} />}

@@ -1,7 +1,3 @@
-tittel: Når menneskeskapte artefakter møter naturen
-title: When human-made artifacts meet nature
 
-Rosa tekst: når menneskeskapte ting møter naturkreftene, blir forfall til dekor.
 
---- EN ---
-Pink text: when human-made things meet the forces of nature, decay becomes decor.
+

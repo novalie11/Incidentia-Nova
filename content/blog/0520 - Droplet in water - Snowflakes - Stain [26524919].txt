@@ -1,5 +1,4 @@
-tittel: Eksplosjoner: en liste
-title: Exploding: a list
+
 
 -	Droplet in water
 -	Snowflakes 

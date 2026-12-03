@@ -1,7 +1,3 @@
-tittel: Olsenbanden-plakat
-title: Olsen Gang poster
 
-En plakat fra en filmpremiere, med hilsener skrevet rundt.
 
---- EN ---
-A poster from a film premiere, with greetings written around it.
+

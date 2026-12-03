@@ -1,5 +1,3 @@
-tittel: Engel på metall (I)
-title: Angel on metal (I)
 år: 2024
 kapittel: 3.2
 

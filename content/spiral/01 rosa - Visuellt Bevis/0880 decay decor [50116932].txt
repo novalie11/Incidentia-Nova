@@ -1,4 +1,5 @@
 kapittel: 1.5
 koordinater: 59.909607550837954, 10.759801308635428
+lenke: https://www.are.na/nova-lie/decay-decor
 
 

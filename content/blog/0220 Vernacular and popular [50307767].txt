@@ -1,4 +1,3 @@
-tittel: Folkelig og populært
-title: Vernacular and popular
+
 
 Vernacular and popular

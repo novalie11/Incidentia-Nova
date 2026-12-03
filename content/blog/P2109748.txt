@@ -1,4 +1,3 @@
-tittel: Lys gjennom glass
-title: Light through glass
+
 
 

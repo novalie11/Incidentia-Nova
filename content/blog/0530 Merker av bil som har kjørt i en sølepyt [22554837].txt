@@ -1,5 +1,4 @@
-tittel: Spor: en liste
-title: Traces: a list
+
 
 Merker av bil som har kjørt i en sølepytt/vann.
 Masse greiner som ligger på bakken etter en storm

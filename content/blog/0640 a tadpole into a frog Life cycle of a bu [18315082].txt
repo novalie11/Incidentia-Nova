@@ -1,5 +1,4 @@
-tittel: Livssykluser
-title: Life cycles
+
 
 a tadpole into a frog
 Life cycle of a butterfly

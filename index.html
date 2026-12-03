@@ -26,5 +26,15 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <!-- GoatCounter: counts visits without cookies. The site changes page with #…, so each page (and each opened element) is counted as well -->
+    <script>
+      window.goatcounter = {
+        path: function (p) { return p + location.hash; },
+      };
+      window.addEventListener('hashchange', function () {
+        if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: location.pathname + location.search + location.hash });
+      });
+    </script>
+    <script data-goatcounter="https://incidentianova.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </body>
 </html>

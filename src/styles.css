@@ -2064,3 +2064,6 @@ body.has-lightbox { overflow: hidden; }
 /* star system: «Foran» / «Bak» beside − / + (which star lies on top) */
 .size-ctrl .size-ctrl__layer { width: auto !important; padding: 0 6px; font-family: 'Geist', sans-serif; font-size: 11px; }
 .size-ctrl { white-space: nowrap; }
+
+/* star system: «Skjul knapper» hides − / + / Foran / Bak, so the pictures can be seen clearly (also on phones) */
+.spiral-stage.tools-hidden .size-ctrl { display: none !important; }
