@@ -1,6 +1,7 @@
 tittel: Mediets materialitet
 title: Materiality of media
 kapittel: 5.3
+kilde: Per Israelson, gjesteforeleser i Studio 1, 2025
 
 Lysbilde: ulike medier organiserer virkeligheten – tid, persepsjon og rom – på ulike måter.
 

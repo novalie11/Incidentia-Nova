@@ -1,6 +1,7 @@
 tittel: Kreativitetens nye vilkår
 title: The changing conditions of creativity
 kapittel: 7.3
+kilde: Per Israelson, gjesteforeleser i Studio 1, 2025
 
 Lysbilde: å skape blir å samhandle i et nettverk.
 
