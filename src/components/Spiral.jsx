@@ -548,7 +548,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       const t1 = Math.min(0, (n.t + tPrev) / 2);
       const arcLen = n.r * ALONG * (t1 - t0);
       if (n.r > 1.5 && arcLen > 1.5) bandArcs[item.band] += ribbon(fit, t0, t1, bandWidth, Math.max(0.03, (t1 - t0) / Math.max(2, arcLen / 5)));
-      nodes.push({ k: n.idx, th: n.t + fit.al, r: n.r, base: n.size, size: n.size, x: n.x, y: n.y, item, idx: n.idx, fade: clamp(-n.t / SPIRAL.fadeIn, 0, 1), key: `0:${item.id}` });
+      nodes.push({ k: n.idx, th: n.t + fit.al, r: n.r, base: n.size, size: n.size, x: n.x, y: n.y, item, idx: n.idx, fade: 1, key: `0:${item.id}` }); // the star system: no fading at the outer end
     });
   }
   const mFrom = repeat ? Math.floor(phi / layout.total) - 1 : 0;
@@ -787,7 +787,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
             ? subStart[idx] ? `${item.sub.key} ${tx(item.sub.title, lang)}` : null
             : clusterStart[idx] ? tx(BANDS[item.band].label, lang) : null;
           const showLabel = repeat && !dragging && labelText && (hasChapters ? base > 28 : size > 90);
-          const opacity = dragging ? 0.92 : clamp((base - 10) / 18, 0, 1) * fade;
+          const opacity = dragging ? 0.92 : repeat ? clamp((base - 10) / 18, 0, 1) * fade : 1; // the star system: every star at full strength
           const hoverScale = clamp(SPIRAL.hoverSize / size, SPIRAL.hoverScaleMin, SPIRAL.hoverScaleMax);
           const selected = item.id === selectedId;
           return (
