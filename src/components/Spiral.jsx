@@ -128,7 +128,8 @@ function fitSpiral(w, h, inspectorOpen, navHidden = false) {
  * Sizes follow the spiral (smaller toward the eye); `k` scales them all, so that every star fits.
  */
 const STAR_GAP = 6; // px between neighbouring stars
-const LANE = 0.62; // a lane beside the stroke: this many star-sizes off the line (over or under)
+const LANE = 0.62;
+const LANE_ORDERS = [[0, 1, -1], [1, 0, -1], [-1, 0, 1], [0, -1, 1], [1, -1, 0], [-1, 1, 0]]; // which side a star tries first // a lane beside the stroke: this many star-sizes off the line (over or under)
 
 /** Unit normal of the spiral at t (the same side every time, so lanes stay put). */
 function spiralNormal(fit, t) {
@@ -156,7 +157,7 @@ const overlaps = (placed, x, y, size) =>
  * on the line, or else just over or under it — without overlapping ANY star already there.
  * Sizes follow the spiral (smaller toward the eye); `k` scales them all, so that every star fits.
  */
-function packStars({ items, sizeOf, fit, area, phi, tMin, k, places = null }) {
+function packStars({ items, sizeOf, fit, area, phi, tMin, k, places = null, mix = 0 }) {
   const out = new Array(items.length);
   const placed = [];
   const visibleAt = (t) => t <= 0 && t >= tMin;
@@ -182,7 +183,8 @@ function packStars({ items, sizeOf, fit, area, phi, tMin, k, places = null }) {
       size = sizeOf(items[i], r0, k);
       if (!visibleAt(t)) { pos = starAt(fit, area, t, 0, size); if (t < tMin) break; t -= Math.max(0.002, (size * 0.5) / (Math.min(r0, fit.s) * ALONG + 1e-6)); continue; }
       let found = false;
-      for (const ln of [0, 1, -1]) {
+      const lanes = mix ? LANE_ORDERS[Math.floor(hashUnit(`${items[i].id}:${mix}`) * LANE_ORDERS.length) % LANE_ORDERS.length] : LANE_ORDERS[0];
+      for (const ln of lanes) {
         pos = starAt(fit, area, t, ln, size);
         if (!overlaps(placed, pos.x, pos.y, size)) { lane = ln; found = true; break; }
       }
@@ -240,7 +242,7 @@ function ribbon(f, t0, t1, widthAt, dt = 0.04) {
   return `M${left.join('L')}L${right.reverse().join('L')}Z`;
 }
 
-export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null, places = null, onPlace = null }) {
+export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null, places = null, onPlace = null, mix = 0 }) {
   const N = items.length;
   const vp = useViewport();
   const stars = useStars();
@@ -510,20 +512,20 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     const want = base * Math.max(0.6, sizeFactor(item)) * u * 0.75 * k;
     return clamp(want, Math.min(56, Math.min(w, h) * 0.08) * u ** 0.5 * Math.max(0.45, k), Math.min(w, h) * 0.8);
   };
-  const starKey = repeat ? '' : `${items.map((it) => it.id).join('|')}#${JSON.stringify(sizes || {})}#${fit.ex.toFixed(0)},${fit.ey.toFixed(0)},${fit.s.toFixed(1)},${fit.al.toFixed(3)}#${w}x${h}`;
+  const starKey = repeat ? '' : `${mix}#${items.map((it) => it.id).join('|')}#${JSON.stringify(sizes || {})}#${fit.ex.toFixed(0)},${fit.ey.toFixed(0)},${fit.s.toFixed(1)},${fit.al.toFixed(3)}#${w}x${h}`;
   const starFit = useMemo(() => {
     if (repeat || !N) return null;
     const phiRef = SPIRAL.initialPhi;
     const turns = N <= 25 ? 1.5 * Math.PI : Math.min(4 * Math.PI, (1.5 * Math.PI * N) / 25);
     const limit = Math.max(tMin, phiRef - turns);
-    const fits = (k) => { const o = packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k }); return o[o.length - 1].t >= limit ? o : null; };
+    const fits = (k) => { const o = packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k, mix }); return o[o.length - 1].t >= limit ? o : null; };
     let k = 1;
     let ok = fits(1);
     if (!ok) {
       let lo = 0.12, hi = 1;
       for (let n = 0; n < 12; n++) { const mid = (lo + hi) / 2; const o = fits(mid); if (o) { lo = mid; ok = o; } else hi = mid; }
       k = lo;
-      ok = ok || packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k });
+      ok = ok || packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k, mix });
     }
     return { k, start: ok.map((n) => phiRef - n.t) };
   }, [starKey]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -535,7 +537,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   const bandWidth = strokeAt(SPIRAL.bandStrokeMax);
   // Item i (in loop m) sits at s = m·total + start[i] along the curve, i.e. at t = φ − s.
   if (!repeat && starFit) {
-    const packed = packStars({ items, sizeOf: starSizeOf, fit, area, phi, tMin, k: starFit.k, places });
+    const packed = packStars({ items, sizeOf: starSizeOf, fit, area, phi, tMin, k: starFit.k, places, mix });
     packed.forEach((n, i) => {
       if (!n.visible || n.size < minSize) return;
       const item = items[n.idx];
