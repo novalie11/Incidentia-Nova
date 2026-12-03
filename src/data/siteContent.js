@@ -61,8 +61,8 @@ export const information = {
   colophon: {
     title: { no: 'Kolofon', en: 'Colophon' },
     text: {
-      no: 'Incidentia Nova\nProsjekt av Nova Lie\nMaster i Grafisk design og illustrasjon\nKunsthøgskolen i Oslo\nMaterialisert i forbindelse med COPY—Studio 3\nProfessor Stefan Elmer\n2026',
-      en: 'Incidentia Nova\nA project by Nova Lie\nMA in Graphic Design and Illustration\nOslo National Academy of the Arts\nMaterialised in connection with COPY—Studio 3\nProfessor Stefan Elmer\n2026',
+      no: 'Incidentia Nova\nProsjekt av Nova Lie\nMaster i Grafisk design og illustrasjon\nKunsthøgskolen i Oslo\nMaterialisert i forbindelse med COPY—Studio 3\nProfessor Stefan Ellmer\n2026',
+      en: 'Incidentia Nova\nA project by Nova Lie\nMA in Graphic Design and Illustration\nOslo National Academy of the Arts\nMaterialised in connection with COPY—Studio 3\nProfessor Stefan Ellmer\n2026',
     },
   },
 };
