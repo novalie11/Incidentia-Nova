@@ -27,6 +27,7 @@ const L = {
   cancel: { no: 'Avbryt', en: 'Cancel' },
   shuffle: { no: 'Randomize', en: 'Randomize' },
   toolsHide: { no: 'Skjul knapper', en: 'Hide buttons' },
+  savePhotos: { no: 'Lagre i Bilder', en: 'Save to Photos' },
   toolsShow: { no: 'Vis knapper', en: 'Show buttons' },
   tidy: { no: 'Rydd automatisk', en: 'Arrange automatically' },
   quality: { no: 'Kvalitet', en: 'Quality' },
@@ -42,6 +43,8 @@ const L = {
 };
 
 /** Left column of the star spiral: what it is, how many, and the downloads. */
+const isPhone = () => { try { return window.matchMedia('(hover: none) and (pointer: coarse)').matches; } catch { return false; } };
+
 const QUALITIES = [
   { key: 'screen', longSide: 1600, no: 'Skjerm', en: 'Screen' },
   { key: 'large', longSide: 2560, no: 'Stor', en: 'Large' },
@@ -52,6 +55,7 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
   const { clear } = useStars();
   const [status, setStatus] = useState(null);
   const [quality, setQuality] = useState('large');
+  const [ready, setReady] = useState(null); // a finished picture waiting for a tap to go to Photos
   const [asking, setAsking] = useState(false);
   const [typed, setTyped] = useState('');
   const norm = (v) => v.trim().toLowerCase().replace(/\s+/g, ' ');
@@ -72,9 +76,22 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
       const stage = document.querySelector('.spiral-stage[data-own-spiral="true"]');
       const longSide = QUALITIES.find((q) => q.key === quality)?.longSide || 0;
       const blob = await exportSpiral(stage, { withBackground: !png, type: png ? 'image/png' : 'image/jpeg', longSide });
+      const name = `Incidentia_Nova_${new Date().toISOString().replace(/\D/g, '').slice(0, 14)}.${png ? 'png' : 'jpg'}`;
+      const file = new File([blob], name, { type: blob.type });
+      // phones: through the share sheet, where «Save image» puts it in the Photos app
+      if (isPhone() && navigator.canShare?.({ files: [file] })) {
+        try {
+          await navigator.share({ files: [file], title: 'Incidentia Nova' });
+          setStatus(null);
+        } catch (err) {
+          if (err?.name === 'AbortError') setStatus(null); // the visitor closed the share sheet
+          else { setReady(file); setStatus(null); } // the phone wants a fresh tap: offer a «Lagre i Bilder» button
+        }
+        return;
+      }
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `Incidentia_Nova_${new Date().toISOString().replace(/\D/g, '').slice(0, 14)}.${png ? 'png' : 'jpg'}`;
+      a.download = name;
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -129,6 +146,15 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
             </form>
           )}
         </div>
+      )}
+      {ready && (
+        <button
+          type="button"
+          className="btn btn--solid"
+          onClick={async () => { try { await navigator.share({ files: [ready], title: 'Incidentia Nova' }); } catch { /* closed */ } setReady(null); }}
+        >
+          {tx(L.savePhotos, lang)}
+        </button>
       )}
       {status === 'fail' && <p className="stars__fail">{tx(L.jpgFail, lang)}</p>}
       <a className="story-nav__next mono" href="#/spiral">{tx(L.back, lang)}</a>

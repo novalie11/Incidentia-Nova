@@ -433,15 +433,17 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       if (isTouch && navigator.vibrate) navigator.vibrate(12);
     };
 
-    // Touch: hold to pick up; moving before that is a normal swipe-scroll
-    if (isTouch) {
+    // Touch: hold to pick up; moving before that is a normal swipe-scroll.
+    // In the star system with its buttons shown (editing), a finger on a star moves the star straight away.
+    const quick = !repeat && !toolsHidden;
+    if (isTouch && !quick) {
       timer = window.setTimeout(() => !cancelled && begin(x0, y0), SPIRAL.longPressMs);
     }
 
     const move = (ev) => {
       if (!started) {
         if (Math.hypot(ev.clientX - x0, ev.clientY - y0) < 6) return;
-        if (isTouch) {
+        if (isTouch && !quick) {
           cancelled = true;
           window.clearTimeout(timer);
           cleanup();
