@@ -1,9 +1,7 @@
 koordinater: 52.104531, 4.284361
 sted: Den Haag
-tittel: Solnedgang over taket
-title: Sunset over the rooftops
 
-Rosa og oransje skyer over en mørk byhorisont i skumringen.
+Solnedgang over Den Haag
 
 --- EN ---
-Pink and orange clouds over a dark city skyline at dusk.
+Sunset over Den Haag

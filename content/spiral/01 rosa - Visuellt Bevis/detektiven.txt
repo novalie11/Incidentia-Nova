@@ -1,5 +1,3 @@
-tittel: Detektiven
-title: The detective
 kapittel: 0
 størrelse: L
 rekkefølge: 0.1

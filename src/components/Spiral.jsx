@@ -247,7 +247,7 @@ function ribbon(f, t0, t1, widthAt, dt = 0.04) {
   return `M${left.join('L')}L${right.reverse().join('L')}Z`;
 }
 
-export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null, places = null, onPlace = null, mix = 0, layers = null, onLayer = null }) {
+export default function Spiral({ active, inspectorOpen, selectedId, onSelect, lang, items, onMove, onResetOrder, repeat = true, side = null, onBackground = null, sizes = null, onResize = null, places = null, onPlace = null, mix = 0, layers = null, onLayer = null, toolsHidden = false }) {
   const N = items.length;
   const vp = useViewport();
   const stars = useStars();
@@ -767,7 +767,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
 
   return (
     <div
-      className={`spiral-stage ${active ? '' : 'is-hidden'} ${settling ? 'is-settling' : ''}`}
+      className={`spiral-stage ${active ? '' : 'is-hidden'} ${settling ? 'is-settling' : ''} ${toolsHidden ? 'tools-hidden' : ''}`}
       data-own-spiral={repeat ? undefined : 'true'}
       ref={stageRef}
       onPointerDown={onStagePointerDown}

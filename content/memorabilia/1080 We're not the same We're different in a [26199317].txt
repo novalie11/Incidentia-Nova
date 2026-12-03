@@ -1,5 +1,4 @@
-tittel: Vi er ikke like
-title: We're not the same
+lenke: https://www.youtube.com/watch?v=DykVJl6wr_4&list=RDDykVJl6wr_4&start_radio=1
 
 We're not the same
 We're different in a good way

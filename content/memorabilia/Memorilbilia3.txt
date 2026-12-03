@@ -1,5 +1,3 @@
-tittel: Da Nøyaktig
-title: Da Nøyaktig
 år: 2026
 
 

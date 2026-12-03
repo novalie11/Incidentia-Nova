@@ -1,4 +1,5 @@
 kapittel: 1.1
 størrelse: XXS
+lenke: https://www.are.na/nova-lie/decay-decor
 
 
