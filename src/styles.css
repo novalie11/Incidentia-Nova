@@ -2022,3 +2022,13 @@ body.has-lightbox { overflow: hidden; }
   font-style: normal !important;
 }
 .post--fragment.post--short { line-height: 1.15 !important; }
+
+/* text boxes are only as big as their text; they sit in the middle of their place on the spiral */
+.spiral-item > .asset.type-text:not(:has(.asset-text--word)):not(:has(.asset-text--chapter)) {
+  display: flex; align-items: center; justify-content: center; width: 100%; height: 100%;
+  pointer-events: none;
+}
+.spiral-item > .asset.type-text .asset-text--thumb:not(.asset-text--word):not(.asset-text--chapter) { pointer-events: auto; }
+
+/* word cards: the frame hugs the word (one line), no empty room beside it */
+.asset-text--word.asset-text--thumb { width: max-content !important; white-space: nowrap; }

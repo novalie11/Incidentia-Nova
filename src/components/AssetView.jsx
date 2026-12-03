@@ -50,8 +50,8 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
     const style =
       variant === 'thumb'
         ? whole
-          ? { width: size, minHeight: size, fontSize: Math.max(3, size * k) }
-          : { width: size, maxHeight: size, fontSize: Math.max(4, size * 0.07) }
+          ? { width: 'fit-content', maxWidth: size, fontSize: Math.max(3, size * k) } // the box is only as big as its text
+          : { width: 'fit-content', maxWidth: size, maxHeight: size, fontSize: Math.max(4, size * 0.07) }
         : undefined;
     return (
       <div className={`asset-text asset-text--${variant} band-${item.band} ${whole ? 'asset-text--whole' : ''}`} style={style}>
