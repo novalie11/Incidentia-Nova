@@ -25,7 +25,7 @@ const L = {
   confirmWord: { no: 'ja jeg vil slette', en: 'yes I want to delete' },
   confirmDo: { no: 'Slett stjernesystemet', en: 'Delete the star system' },
   cancel: { no: 'Avbryt', en: 'Cancel' },
-  shuffle: { no: 'Tilfeldig rekkefølge', en: 'Random order' },
+  shuffle: { no: 'Randomize', en: 'Randomize' },
   tidy: { no: 'Rydd automatisk', en: 'Arrange automatically' },
   quality: { no: 'Kvalitet', en: 'Quality' },
   remove: { no: 'Fjern stjerne', en: 'Remove star' },
