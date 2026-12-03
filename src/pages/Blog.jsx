@@ -71,7 +71,7 @@ function FolderPosts({ lang }) {
   const stars = useStars();
   // a new, random order every time the blog is opened
   const items = useMemo(() => shuffle(blogItems), []);
-  const pictures = items.filter((p) => p.kind === 'image' || p.kind === 'video');
+  const pictures = items.filter((p) => (p.kind === 'image' || p.kind === 'video') && !p.pdf);
   const [open, setOpen] = useState(null); // index in `pictures`
   const star = (p) => <StarToggle on={stars.has(`blogg-${p.id}`)} onToggle={() => stars.toggle(`blogg-${p.id}`)} lang={lang} />;
   return (
@@ -82,16 +82,17 @@ function FolderPosts({ lang }) {
           return (
             <figure
               key={p.id}
-              className="post post--image is-zoomable"
+              className={`post post--image is-zoomable ${p.pdf ? 'post--pdf' : ''}`}
               style={style}
-              onClick={() => setOpen(pictures.indexOf(p))}
-              title={lang === 'no' ? 'Klikk for å se større' : 'Click to see it larger'}
+              onClick={() => (p.pdf ? window.open(p.src, '_blank', 'noopener') : setOpen(pictures.indexOf(p)))}
+              title={p.pdf ? (lang === 'no' ? 'Åpne PDF-en i et nytt vindu' : 'Open the PDF in a new window') : lang === 'no' ? 'Klikk for å se større' : 'Click to see it larger'}
             >
+              {p.pdf && <span className="pdf-badge mono">PDF ↗</span>}
               {star(p)}
               {p.kind === 'video' ? (
                 <video src={p.src} muted loop autoPlay playsInline />
               ) : (
-                <img src={p.thumb || p.src} alt={p.title ? tx(p.title, lang) : ''} loading="lazy" decoding="async" />
+                p.pdf && !p.thumb ? <span className="pdf-card">PDF{p.title ? ` · ${tx(p.title, lang)}` : ''}</span> : <img src={p.thumb || p.src} alt={p.title ? tx(p.title, lang) : ''} loading="lazy" decoding="async" />
               )}
               {(p.title || p.text || p.coords || p.year || p.credit || p.link) && (
                 <figcaption>

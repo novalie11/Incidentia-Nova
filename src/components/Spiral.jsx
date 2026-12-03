@@ -488,6 +488,8 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
 
   const handleSelect = (id) => {
     if (suppressClick.current) return; // it was a drag, not a click
+    const it = items.find((x) => x.id === id);
+    if (it?.type === 'pdf' && it.src) { window.open(it.src, '_blank', 'noopener'); return; } // a PDF opens in its own window
     onSelect(id);
   };
 
