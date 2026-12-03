@@ -1,6 +1,7 @@
 tittel: Den digitale prosessen
 title: The digital process
 kapittel: 7.3
+kilde: Per Israelson, gjesteforeleser i Studio 1, 2025
 
 Lysbilde: «Print is flat, code is deep» – det digitale består av lag vi ikke ser.
 

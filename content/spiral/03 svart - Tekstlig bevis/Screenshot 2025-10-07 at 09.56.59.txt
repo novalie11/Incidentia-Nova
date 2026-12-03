@@ -1,6 +1,7 @@
 tittel: Mimesis, poiesis, labyrint
 title: Mimesis, poiesis, labyrinth
 kapittel: 7.1
+kilde: Per Israelson, gjesteforeleser i Studio 1, 2025
 
 Lysbilde om hvordan synet på skapelse har endret seg fra speil til lampe til labyrint.
 

@@ -1,6 +1,7 @@
 tittel: Sammenkobling
 title: Interconnectedness
 kapittel: 7.3
+kilde: Per Israelson, gjesteforeleser i Studio 1, 2025
 
 Lysbilde om sammenkobling og symbiogenese (Lynn Margulis) i post-digital skriving.
 

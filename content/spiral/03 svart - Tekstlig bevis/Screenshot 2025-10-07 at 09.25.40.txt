@@ -1,6 +1,7 @@
 tittel: Det digitale som hverdag
 title: The digital as everyday
 kapittel: 5.3
+kilde: Per Israelson, gjesteforeleser i Studio 1, 2025
 
 Lysbilde: det digitale har blitt naturlig og usynlig, og det materielle får ny betydning.
 
