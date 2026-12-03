@@ -222,7 +222,14 @@ export function useStarSizes() {
     });
   }, []);
   const reset = useCallback(() => { setSizes({}); writeStore(STAR_SIZES_KEY, {}); }, []);
-  return { sizes, resize, reset };
+  /** A random size for every star (from about half to about double, evenly on a log scale). */
+  const randomize = useCallback((ids) => {
+    const next = {};
+    ids.forEach((id) => { next[id] = Math.round(Math.exp((Math.random() * 2 - 1) * Math.log(2.2)) * 1000) / 1000; });
+    setSizes(next);
+    writeStore(STAR_SIZES_KEY, next);
+  }, []);
+  return { sizes, resize, reset, randomize };
 }
 
 /* Stars placed by hand in «Mitt stjernesystem»: { id: { rel, lane } } — rel = place on the spiral relative to φ,
