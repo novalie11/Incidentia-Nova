@@ -122,6 +122,35 @@ function fitSpiral(w, h, inspectorOpen, navHidden = false) {
   return best;
 }
 
+/**
+ * The star system: every star is placed along the stroke, from the outer end inward, as close to the one before
+ * as it can be without overlapping ANY star already placed (also those on the turn outside it).
+ * Sizes follow the spiral (smaller toward the eye); `k` scales them all, so that every star fits.
+ */
+const STAR_GAP = 6; // px between neighbouring stars
+function packStars({ items, sizeOf, fit, area, phi, tMin, k }) {
+  const out = [];
+  const placed = [];
+  let t = phi;
+  for (let i = 0; i < items.length; i++) {
+    let p, size, x, y, visible;
+    for (let guard = 0; guard < 3000; guard++) {
+      p = spiralPoint(fit, t);
+      size = sizeOf(items[i], p.r, k);
+      visible = t <= 0 && t >= tMin;
+      x = visible ? clamp(p.x, area.x0 + size / 2, Math.max(area.x0 + size / 2, area.x1 - size / 2)) : p.x;
+      y = visible ? clamp(p.y, area.y0 + size / 2, Math.max(area.y0 + size / 2, area.y1 - size / 2)) : p.y;
+      const hit = visible && placed.some((q) => Math.abs(q.x - x) < (q.size + size) / 2 + STAR_GAP && Math.abs(q.y - y) < (q.size + size) / 2 + STAR_GAP);
+      if (!hit || t < tMin) break;
+      t -= Math.max(0.0015, (size * 0.06) / (p.r * ALONG + 1e-6));
+    }
+    out.push({ idx: i, t, x, y, size, r: p.r, visible: t <= 0 && t >= tMin });
+    if (t <= 0 && t >= tMin) placed.push({ x, y, size });
+    t -= Math.max(0.0015, (size * 0.5) / (p.r * ALONG + 1e-6)); // the next one starts half a star further in
+  }
+  return out;
+}
+
 /** Point on the spiral at parameter t (t = 0 is the outer end). */
 function spiralPoint(f, t) {
   const r = f.s * Math.exp(SPIRAL.b * t);
@@ -193,10 +222,12 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     return { gaps, start, total: acc || 1 };
   }, [items, repeat, sizes]);
 
+  const starStart = useRef(null); // the star system's own spacing (from packStars), for travelling to a star
   /** Travel along the spiral so that item i sits at the outer end, in full view. */
   const goTo = (i) => {
     const s = live.current;
-    const { start, total } = layout;
+    const { total } = layout;
+    const start = (!repeat && starStart.current) || layout.start;
     const m = Math.round((s.target + 0.8 - start[i]) / total);
     s.vel = 0;
     s.target = repeat ? m * total + start[i] - 0.8 : start[i] - 0.8;
@@ -400,13 +431,54 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   const hasChapters = items.some((it) => it.chapter);
   const subStart = items.map((it, i) => Boolean(it.sub) && !it.isChapter && it.sub.key !== items[mod(i - 1, N)].sub?.key);
 
+  // star system: one size rule, scaled by k so that ALL stars fit on the visible spiral (worked out once per change)
+  const starSizeOf = (item, r, k) => {
+    const base = Math.min(cap * 3, r * sizeRatio);
+    const u = sizes?.[item.id] || 1;
+    const want = base * Math.max(0.6, sizeFactor(item)) * u * 0.75 * k;
+    return clamp(want, Math.min(56, Math.min(w, h) * 0.08) * u ** 0.5 * Math.max(0.45, k), Math.min(w, h) * 0.8);
+  };
+  const starKey = repeat ? '' : `${items.map((it) => it.id).join('|')}#${JSON.stringify(sizes || {})}#${fit.ex.toFixed(0)},${fit.ey.toFixed(0)},${fit.s.toFixed(1)},${fit.al.toFixed(3)}#${w}x${h}`;
+  const starFit = useMemo(() => {
+    if (repeat || !N) return null;
+    const phiRef = SPIRAL.initialPhi;
+    const turns = N <= 20 ? 1.5 * Math.PI : Math.min(4 * Math.PI, (1.5 * Math.PI * N) / 20);
+    const limit = Math.max(tMin, phiRef - turns);
+    const fits = (k) => { const o = packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k }); return o[o.length - 1].t >= limit ? o : null; };
+    let k = 1;
+    let ok = fits(1);
+    if (!ok) {
+      let lo = 0.12, hi = 1;
+      for (let n = 0; n < 12; n++) { const mid = (lo + hi) / 2; const o = fits(mid); if (o) { lo = mid; ok = o; } else hi = mid; }
+      k = lo;
+      ok = ok || packStars({ items, sizeOf: starSizeOf, fit, area, phi: phiRef, tMin, k });
+    }
+    return { k, start: ok.map((n) => phiRef - n.t) };
+  }, [starKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  starStart.current = starFit ? starFit.start : null;
+
   const nodes = [];
   const bandArcs = Object.fromEntries(Object.keys(BANDS).map((key) => [key, '']));
   const bandWidth = strokeAt(SPIRAL.bandStrokeMax);
   // Item i (in loop m) sits at s = m·total + start[i] along the curve, i.e. at t = φ − s.
+  if (!repeat && starFit) {
+    const packed = packStars({ items, sizeOf: starSizeOf, fit, area, phi, tMin, k: starFit.k });
+    packed.forEach((n, i) => {
+      if (!n.visible || n.size < minSize) return;
+      const item = items[n.idx];
+      // coloured band under each star, reaching halfway to its neighbours
+      const tPrev = i > 0 ? packed[i - 1].t : n.t + 0.05;
+      const tNext = i < packed.length - 1 ? packed[i + 1].t : n.t - 0.05;
+      const t0 = (n.t + tNext) / 2;
+      const t1 = Math.min(0, (n.t + tPrev) / 2);
+      const arcLen = n.r * ALONG * (t1 - t0);
+      if (n.r > 1.5 && arcLen > 1.5) bandArcs[item.band] += ribbon(fit, t0, t1, bandWidth, Math.max(0.03, (t1 - t0) / Math.max(2, arcLen / 5)));
+      nodes.push({ k: n.idx, th: n.t + fit.al, r: n.r, base: n.size, size: n.size, x: n.x, y: n.y, item, idx: n.idx, fade: clamp(-n.t / SPIRAL.fadeIn, 0, 1), key: `0:${item.id}` });
+    });
+  }
   const mFrom = repeat ? Math.floor(phi / layout.total) - 1 : 0;
   const mTo = repeat ? Math.floor((phi - tMin) / layout.total) + 1 : 0;
-  for (let m = mFrom; m <= mTo; m++) {
+  for (let m = mFrom; m <= (!repeat && starFit ? mFrom - 1 : mTo); m++) {
     for (let idx = 0; idx < N; idx++) {
       const sPos = m * layout.total + layout.start[idx];
       const t = phi - sPos;
@@ -557,8 +629,9 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     // (goTo puts item i exactly at target + 0.8, so that is where to read which item we're on)
     const focus = live.current.target + 0.8 + 1e-6;
     const rem = repeat ? focus - Math.floor(focus / layout.total) * layout.total : focus;
+    const st = (!repeat && starStart.current) || layout.start;
     let i = 0;
-    for (let j = 0; j < N; j++) if (layout.start[j] <= rem) i = j;
+    for (let j = 0; j < N; j++) if (st[j] <= rem) i = j;
     const to = repeat ? mod(i + dir, N) : clamp(i + dir, 0, N - 1);
     const s = live.current;
     s.vel = 0;
@@ -566,7 +639,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       const want = i + dir; // step across the end of the list into the next loop instead of rushing back
       const loop = Math.floor(focus / layout.total) + Math.floor(want / N);
       s.target = loop * layout.total + layout.start[to] - 0.8;
-    } else s.target = layout.start[to] - 0.8;
+    } else s.target = st[to] - 0.8;
   };
   useEffect(() => {
     if (!active) return undefined;
