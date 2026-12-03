@@ -127,7 +127,7 @@ function fitSpiral(w, h, inspectorOpen, navHidden = false) {
  * as it can be without overlapping ANY star already placed (also those on the turn outside it).
  * Sizes follow the spiral (smaller toward the eye); `k` scales them all, so that every star fits.
  */
-const STAR_GAP = 6; // px between neighbouring stars
+const STAR_GAP = 2; // px between neighbouring stars
 const LANE = 0.62;
 const LANE_ORDERS = [[0, 1, -1], [1, 0, -1], [-1, 0, 1], [0, -1, 1], [1, -1, 0], [-1, 1, 0]]; // which side a star tries first // a lane beside the stroke: this many star-sizes off the line (over or under)
 
@@ -157,7 +157,7 @@ const overlaps = (placed, x, y, size) =>
  * on the line, or else just over or under it — without overlapping ANY star already there.
  * Sizes follow the spiral (smaller toward the eye); `k` scales them all, so that every star fits.
  */
-function packStars({ items, sizeOf, fit, area, phi, tMin, k, places = null, mix = 0 }) {
+function packStars({ items, sizeOf, fit, area, phi, tMin, k, places = null, mix = 0, lead = 0.74 }) {
   const out = new Array(items.length);
   const placed = [];
   const visibleAt = (t) => t <= 0 && t >= tMin;
@@ -173,8 +173,8 @@ function packStars({ items, sizeOf, fit, area, phi, tMin, k, places = null, mix 
     out[i] = { idx: i, t, x, y, size, r, visible, manual: true };
     if (visible) placed.push({ x, y, size });
   });
-  // 2) the rest, in order
-  let t = phi;
+  // 2) the rest, in order — starting right at the outer end of the curve (lead), so the front isn't left empty
+  let t = Math.min(0, phi + lead) - 0.02;
   for (let i = 0; i < items.length; i++) {
     if (out[i]) continue;
     let size, pos, lane = 0;
@@ -189,7 +189,7 @@ function packStars({ items, sizeOf, fit, area, phi, tMin, k, places = null, mix 
         if (!overlaps(placed, pos.x, pos.y, size)) { lane = ln; found = true; break; }
       }
       if (found) break;
-      t -= Math.max(0.0015, (size * 0.06) / (r0 * ALONG + 1e-6));
+      t -= Math.max(0.001, (size * 0.025) / (r0 * ALONG + 1e-6)); // small steps, so each star stops right beside the one before
     }
     const visible = visibleAt(t);
     out[i] = { idx: i, t, x: pos.x, y: pos.y, size, r: pos.r, visible, lane };
