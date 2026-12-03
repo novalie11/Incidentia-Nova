@@ -104,9 +104,11 @@ function FolderPosts({ lang }) {
             </figure>
           );
         }
+        // short words and quotes are set in Times New Roman
+        const short = (p.text ? tx(p.text, lang) : '').length <= 120 ? 'post--short' : '';
         if (p.kind === 'dream' || p.title) {
           return (
-            <article key={p.id} className={`post post--diary ${p.kind === 'dream' ? 'post--dream' : ''}`} style={style}>
+            <article key={p.id} className={`post post--diary ${p.kind === 'dream' ? 'post--dream' : ''} ${short}`} style={style}>
               {star(p)}
               {p.title && <span className="mono post__label">{tx(p.title, lang)}</span>}
               <p>{p.text ? tx(p.text, lang) : ''}</p>
@@ -115,7 +117,7 @@ function FolderPosts({ lang }) {
           );
         }
         return (
-          <blockquote key={p.id} className="post post--fragment" style={style}>
+          <blockquote key={p.id} className={`post post--fragment ${short}`} style={style}>
             {star(p)}
             {p.text ? tx(p.text, lang) : ''}
             <SourceLine year={p.year} credit={p.credit} link={p.link} lang={lang} />

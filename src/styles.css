@@ -2014,3 +2014,11 @@ body.has-lightbox { overflow: hidden; }
 
 /* titles in the sidebar: Times New Roman, upright */
 .inspector__title { font-family: 'Times New Roman', Times, serif !important; font-style: normal !important; font-weight: 400 !important; }
+
+/* the blog: short words and quotes in Times New Roman, upright, mixed in with the italic Garamond */
+.post--fragment.post--short,
+.post--diary.post--short p {
+  font-family: 'Times New Roman', Times, serif !important;
+  font-style: normal !important;
+}
+.post--fragment.post--short { line-height: 1.15 !important; }
