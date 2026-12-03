@@ -2057,3 +2057,6 @@ body.has-lightbox { overflow: hidden; }
 .post--pdf { position: relative; }
 .post--pdf .pdf-badge { left: 8px; top: 8px; bottom: auto; z-index: 2; }
 .post--pdf .pdf-card { aspect-ratio: 3 / 4; }
+
+/* star system buttons: readable on hover (black with white text) */
+.stars-panel .btn:hover:not(:disabled), .stars-panel--compact .btn:hover:not(:disabled) { background: #000 !important; color: #fff !important; }
