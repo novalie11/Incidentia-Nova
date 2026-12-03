@@ -2,7 +2,7 @@ import { useCallback, useMemo } from 'react';
 import { tx } from './i18n.js';
 import { archiveItems } from './data/archiveItems.js';
 import { blogAsItems } from './data/loadContent.js';
-import { useHashRoute, useLang, useOrder, useStars, useStarSizes, useViewport, navigate, readStarLangs, readStarFroms } from './lib/hooks.js';
+import { useHashRoute, useLang, useOrder, useStars, useStarSizes, useStarPlaces, useViewport, navigate, readStarLangs, readStarFroms } from './lib/hooks.js';
 
 /** Fix every { no, en } text of an item to one language, so a starred element stays in the language it was starred in. */
 function inLang(value, l, depth = 0) {
@@ -45,6 +45,7 @@ export default function App() {
   const order = useOrder(archiveItems);
   const stars = useStars();
   const starSizes = useStarSizes();
+  const starPlaces = useStarPlaces();
   const vp = useViewport();
   const byId = useMemo(() => Object.fromEntries([...archiveItems, ...blogAsItems].map((i) => [i.id, i])), []);
   const starLangs = useMemo(() => readStarLangs(), [stars.ids]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -101,8 +102,10 @@ export default function App() {
         repeat={false}
         sizes={starSizes.sizes}
         onResize={starSizes.resize}
+        places={starPlaces.places}
+        onPlace={starPlaces.place}
         onBackground={closeAsset}
-        side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={starSizes.reset} />}
+        side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={() => { starSizes.reset(); starPlaces.reset(); }} onTidy={starPlaces.any ? starPlaces.reset : null} />}
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
       {Page && <Page key={route.view} lang={lang} />}

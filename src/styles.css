@@ -2032,3 +2032,8 @@ body.has-lightbox { overflow: hidden; }
 
 /* word cards: the frame hugs the word (one line), no empty room beside it */
 .asset-text--word.asset-text--thumb { width: max-content !important; white-space: nowrap; }
+
+/* star system: the three picture qualities */
+.stars-panel__quality { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 4px; }
+.stars-panel__quality .mono { width: 100%; font-size: 12px; color: rgba(0, 0, 0, 0.6); }
+.stars-panel__quality .btn.is-on { background: #000; color: #fff; }
