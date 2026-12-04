@@ -2207,3 +2207,13 @@ h2.dict-entry__word a,
   letter-spacing: -0.01em !important;
   text-transform: none !important;
 }
+
+/* «Den Nystalgiske Ordboken …»: the title in plain Baskerville, no small caps */
+.subpage--dict .subpage__head h1 {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: normal !important;
+  font-variant-caps: normal !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
