@@ -2217,3 +2217,34 @@ h2.dict-entry__word a,
   text-transform: none !important;
   letter-spacing: normal !important;
 }
+
+/* star system: words starred from the dictionary (the dictionary cards) can be clicked and opened large */
+.spiral-item > .asset.type-text:has(.asset-dictcard) { pointer-events: auto !important; }
+.spiral-item > .asset .asset-dictcard { pointer-events: auto; cursor: pointer; }
+
+/* the dictionary: the word that is open in the sidebar */
+.dict-entry.is-open h2.dict-entry__word a { color: var(--accent, #FF00B3) !important; }
+.dict-entry h2.dict-entry__word a { cursor: zoom-in; }
+
+/* «Mitt stjernesystem»: everything in the panel fits on the screen (tighter type and spacing) */
+.story-nav.stars-panel {
+  gap: 7px;
+  padding: 11px 12px 10px;
+  bottom: calc(var(--footer-h, 56px) + 18px);
+}
+.story-nav.stars-panel .stars-panel__title { font-size: 21px !important; }
+.story-nav.stars-panel .stars-panel__intro,
+.story-nav.stars-panel .story-nav__intro { font-size: 12.5px !important; line-height: 1.32 !important; margin: 0; }
+.story-nav.stars-panel .story-nav__kicker { margin: 0; }
+.story-nav.stars-panel .stars-panel__actions { gap: 5px; }
+.story-nav.stars-panel .btn { padding: 4px 8px; font-size: 12.5px; }
+.story-nav.stars-panel .stars-panel__quality { margin-bottom: 0; }
+.story-nav.stars-panel .stars-panel__quality .mono { font-size: 11px; }
+.story-nav.stars-panel .story-nav__next { font-size: 14px; margin-top: 2px; }
+@media (max-height: 760px) {
+  .story-nav.stars-panel .stars-panel__intro { font-size: 11.5px !important; }
+  .story-nav.stars-panel .stars-panel__title { font-size: 18px !important; }
+}
+/* phones: the bar wraps onto as many lines as it needs */
+.story-bar.stars-panel--compact { max-height: none; overflow: visible; }
+.story-bar.stars-panel--compact .stars-panel__actions { gap: 4px; width: 100%; }
