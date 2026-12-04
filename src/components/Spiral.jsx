@@ -220,7 +220,7 @@ function snapToSpiral(fit, area, x, y, sizeAtR, tMin) {
 }
 
 /** Star system stacking: «Foran» above every star, «Bak» below every star, the rest by size (bigger on top). */
-const starZ = (layer, size) => (layer > 0 ? 60000 + layer : layer < 0 ? Math.max(1, 1000 + layer) : 2000 + Math.round(size));
+const starZ = (layer, size, word = false) => (layer > 0 ? 60000 + layer : layer < 0 ? Math.max(1, 1000 + layer) : (word ? 50000 : 2000) + Math.round(size));
 
 /** Point on the spiral at parameter t (t = 0 is the outer end). */
 function spiralPoint(f, t) {
@@ -827,7 +827,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                 width: size,
                 height: size,
                 transform: `translate3d(${(x - size / 2).toFixed(1)}px, ${(y - size / 2).toFixed(1)}px, 0)`,
-                zIndex: dragging ? 200000 : selected ? 150000 : item.prologue ? 90000 : !repeat ? starZ(layers?.[item.id], size) : Math.round(size), // the chosen element lies in front of everything; the start marker on top of the rest
+                zIndex: dragging ? 200000 : selected ? 150000 : item.prologue ? 90000 : !repeat ? starZ(layers?.[item.id], size, item.isWord) : item.isWord ? 80000 + Math.round(size) : Math.round(size), // the dictionary words lie on top of the pictures, so they can always be clicked // the chosen element lies in front of everything; the start marker on top of the rest
                 opacity,
                 '--band': BANDS[item.band].color,
                 '--hover-scale': hoverScale.toFixed(2),
