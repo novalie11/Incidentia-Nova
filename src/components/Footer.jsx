@@ -2,32 +2,41 @@ import { t } from '../i18n.js';
 import LangToggle from './LangToggle.jsx';
 import StarIcon from './StarIcon.jsx';
 
-const LINKS = [
+// left: the spiral, the dictionary and the star system; right: information and the blog (beside NO / EN)
+const LEFT = [
   ['spiral', '/spiral'],
-  ['information', '/information'],
   ['dictionary', '/dictionary'],
-  ['blog', '/blog'],
   ['stars', '/stars'],
+];
+const RIGHT = [
+  ['information', '/information'],
+  ['blog', '/blog'],
 ];
 
 /** Persistent bottom menu. */
 export default function Footer({ current, lang, setLang, starCount = 0 }) {
+  const link = ([key, path]) => (
+    <a
+      key={key}
+      href={`#${path}`}
+      className={`footer__link ${key === 'spiral' ? 'footer__link--spiral' : ''} ${current === key ? 'is-active' : ''}`}
+      aria-current={current === key ? 'page' : undefined}
+    >
+      {t(key, lang)}
+      {key === 'stars' && <> <StarIcon />{starCount > 0 && <span className="footer__count">({starCount})</span>}</>}
+    </a>
+  );
   return (
     <footer className="footer">
       <nav className="footer__nav" aria-label="INCIDENTIA NOVA">
-        {LINKS.map(([key, path]) => (
-          <a
-            key={key}
-            href={`#${path}`}
-            className={`footer__link ${key === 'spiral' ? 'footer__link--spiral' : ''} ${current === key ? 'is-active' : ''}`}
-            aria-current={current === key ? 'page' : undefined}
-          >
-            {t(key, lang)}
-            {key === 'stars' && <> <StarIcon />{starCount > 0 && <span className="footer__count">({starCount})</span>}</>}
-          </a>
-        ))}
+        {LEFT.map(link)}
       </nav>
-      <LangToggle lang={lang} setLang={setLang} />
+      <div className="footer__right">
+        <nav className="footer__nav footer__nav--right" aria-label="INCIDENTIA NOVA">
+          {RIGHT.map(link)}
+        </nav>
+        <LangToggle lang={lang} setLang={setLang} />
+      </div>
     </footer>
   );
 }
