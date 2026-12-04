@@ -58,6 +58,22 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
 
+  // phones: swipe left for the next element, right for the previous one
+  const touch = useRef(null);
+  const onTouchStart = (e) => {
+    if (e.touches.length !== 1 || e.target.closest('input, textarea, video, audio')) { touch.current = null; return; }
+    touch.current = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() };
+  };
+  const onTouchEnd = (e, prevId, nextId) => {
+    const s = touch.current;
+    touch.current = null;
+    if (!s || !open) return;
+    const dx = e.changedTouches[0].clientX - s.x;
+    const dy = e.changedTouches[0].clientY - s.y;
+    if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5 || Date.now() - s.t > 800) return; // a scroll, not a swipe
+    onNavigate(dx < 0 ? nextId : prevId);
+  };
+
   if (!shown) return <aside className="inspector" aria-hidden="true" />;
 
   const band = BANDS[shown.band] || { color: '#FF9AD5', label: { no: 'Blogg', en: 'Blog' } };
@@ -73,6 +89,8 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
       aria-hidden={!open}
       aria-label={tx(shown.title, lang)}
       style={{ '--band': band.color }}
+      onTouchStart={onTouchStart}
+      onTouchEnd={(e) => prev && next && onTouchEnd(e, prev.id, next.id)}
       {...(!open ? { inert: '' } : {})}
     >
       <div className="inspector__bar">
