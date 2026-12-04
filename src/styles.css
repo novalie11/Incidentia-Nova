@@ -2070,3 +2070,40 @@ body.has-lightbox { overflow: hidden; }
 
 /* phones: holding a finger on a picture should pick up the star, not open the phone's «save image» menu */
 .spiral-stage .asset, .spiral-stage .asset img { -webkit-touch-callout: none; -webkit-user-drag: none; }
+
+/* ── 4 Dec: back to Baskerville for the words, EB Garamond small caps for the story, only sans serif on the blog ── */
+
+/* the dictionary words: on the spiral, on the dictionary page, in the sidebar and on starred dictionary cards */
+.asset-text.asset-text--word,
+.asset-text.asset-text--word .asset-text__body,
+.asset-text--word.asset-text--thumb,
+.asset-text--word.asset-text--full,
+.inspector__word,
+h2.dict-entry__word,
+.dict-entry__word a,
+.asset-dictcard__word,
+.subpage--dict .subpage__head h1,
+.subpage--dict .subpage__subtitle {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: normal !important;
+}
+
+/* the story column: EB Garamond small caps */
+.story-nav, .story-nav *, .story-bar, .story-bar * {
+  font-family: 'EB Garamond', Garamond, serif !important;
+}
+.story-nav__kicker, .story-nav__title, .story-nav__roman, .story-nav__subs, .story-nav__subs button, .story-nav__next,
+.story-bar, .story-bar * {
+  font-variant-caps: small-caps !important;
+  letter-spacing: 0.04em !important;
+}
+.story-nav__intro { font-variant-caps: normal !important; font-weight: 400 !important; font-size: 17px !important; line-height: 1.4 !important; }
+/* «Mitt stjernesystem» keeps its own sans serif panel */
+.stars-panel, .stars-panel * { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; font-variant-caps: normal !important; letter-spacing: normal !important; }
+
+/* the blog: only sans serif */
+.blog-grid, .blog-grid *, .subpage .blog-grid .post p, .blog-grid .post--fragment, .blog-grid .post--short, .blog-grid .post--short p {
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-style: normal !important;
+  font-variant-caps: normal !important;
+}
