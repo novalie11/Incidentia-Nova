@@ -2180,3 +2180,21 @@ h2.dict-entry__word a,
   border: 1.5px solid currentColor; border-radius: 50%;
   font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; font-style: normal !important; font-weight: 600; font-size: 0.95em; line-height: 1;
 }
+
+/* «Den Nystalgiske Ordboken …»: the title gets the whole width instead of a narrow column */
+.subpage--dict .subpage__head h1 { max-width: none !important; }
+.subpage--dict .subpage__subtitle { max-width: none !important; }
+
+/* the dictionary: every colour the strong pink, links blue */
+.subpage--dict .dict-entry { --accent: #FF00B3 !important; }
+.subpage--dict .dict-entry__link a, .subpage--dict a[target="_blank"] { color: var(--blue) !important; }
+/* the translation in the other language: the same type as «adjektiv · IV. Hverdagslig romtid» */
+.dict-entry__alt {
+  margin: 10px 0 0 !important;
+  font-size: 12.32px !important;
+  color: var(--ink-2) !important;
+  letter-spacing: normal !important;
+}
+
+/* the bottom menu: «Spiral» turns the strong pink when it is the page you are on */
+.footer .footer__link.footer__link--spiral.is-active { color: #FF00B3 !important; }
