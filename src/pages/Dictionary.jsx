@@ -25,7 +25,7 @@ function useEntries() {
   return c.entries.map((e) => ({ ...e, id: null, shown: null }));
 }
 
-export default function Dictionary({ lang }) {
+export default function Dictionary({ lang, selectedId = null, onBackground = null }) {
   const stars = useStars();
   const other = lang === 'no' ? 'en' : 'no';
   const label = (e) => tx(e.shown || e.word, lang);
@@ -39,6 +39,8 @@ export default function Dictionary({ lang }) {
 
   return (
     <SubPage content={c} lang={lang} wide className="subpage--dict">
+      {/* a click on the page beside the words closes the enlarged word again */}
+      <div className="dict-page" onClick={(ev) => { if (onBackground && !ev.target.closest('a, button, input')) onBackground(); }}>
       {c.intro && <p className="lede">{tx(c.intro, lang)}</p>}
 
       <nav className="letter-index mono" aria-label="A–Ø">
@@ -57,7 +59,7 @@ export default function Dictionary({ lang }) {
             <article
               key={e.id || e.word.en}
               id={firstOf(letter) === i ? `dict-${letter}` : undefined}
-              className="dict-entry"
+              className={`dict-entry ${e.id && e.id === selectedId ? 'is-open' : ''}`}
               style={{ '--accent': ACCENTS[i % ACCENTS.length] }}
             >
               <span className="dict-entry__num mono">{String(i + 1).padStart(2, '0')}</span>
@@ -65,7 +67,7 @@ export default function Dictionary({ lang }) {
                 <StarToggle on={stars.has(e.id)} onToggle={() => stars.toggle(e.id, `dict|${ACCENTS[i % ACCENTS.length]}`)} lang={lang} className="star-toggle--dict" />
               )}
               <h2 className="dict-entry__word">
-                {e.id ? <a href={`#/spiral/${encodeURIComponent(e.id)}`}>{label(e)}</a> : label(e)}
+                {e.id ? <a href={`#/dictionary/${encodeURIComponent(e.id)}`}>{label(e)}</a> : label(e)}
               </h2>
               <p className="dict-entry__pos mono">
                 {e.pos ? tx(e.pos, lang) : ''}
@@ -89,6 +91,7 @@ export default function Dictionary({ lang }) {
             </article>
           );
         })}
+      </div>
       </div>
     </SubPage>
   );

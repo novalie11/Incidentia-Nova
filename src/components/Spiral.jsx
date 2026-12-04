@@ -776,6 +776,8 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       onClick={(e) => {
         // a click on the white paper behind the spiral closes the sidebar
         if (!inspectorOpen || !onBackground) return;
+        // anywhere in the story column (also its chapters) closes the sidebar; the star system's own panel does not
+        if (e.target.closest('.story-nav:not(.stars-panel), .story-bar:not(.stars-panel--compact)')) { onBackground(); return; }
         if (e.target.closest('.asset, button, a, nav, aside, .story-nav, .story-bar, .stars-panel')) return;
         onBackground();
       }}

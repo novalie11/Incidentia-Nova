@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useState } from 'react';
 import { tx } from './i18n.js';
 import { archiveItems } from './data/archiveItems.js';
-import { blogAsItems } from './data/loadContent.js';
+import { blogAsItems, dictionaryWords } from './data/loadContent.js';
 import { useHashRoute, useLang, useOrder, useStars, useStarSizes, useStarPlaces, useStarLayers, useViewport, navigate, readStarLangs, readStarFroms } from './lib/hooks.js';
 
 /** Fix every { no, en } text of an item to one language, so a starred element stays in the language it was starred in. */
@@ -67,8 +67,14 @@ export default function App() {
     [stars.ids, starLangs, starFroms, byId]
   );
   const isStars = route.view === 'stars';
-  const list = isStars ? starItems : order.ordered;
-  const base = isStars ? '/stars' : '/spiral';
+  const isDict = route.view === 'dictionary';
+  // the dictionary's words in the order of the dictionary page (alphabetical in the chosen language), for Forrige / Neste
+  const dictItems = useMemo(() => {
+    const name = (it) => tx(it.word || it.title, lang) || '';
+    return dictionaryWords.map((w) => byId[w.id]).filter(Boolean).sort((a, b) => name(a).localeCompare(name(b), lang === 'no' ? 'nb' : 'en'));
+  }, [byId, lang]);
+  const list = isStars ? starItems : isDict ? dictItems : order.ordered;
+  const base = isStars ? '/stars' : isDict ? '/dictionary' : '/spiral';
 
   const selected = !route.assetId
     ? null
@@ -76,7 +82,9 @@ export default function App() {
       ? byId[route.assetId] ?? null
       : isStars
         ? starItems.find((i) => i.id === route.assetId) ?? null // in the language it was starred in
-        : null;
+        : isDict
+          ? byId[route.assetId] ?? null // a word opened on the dictionary page
+          : null;
 
   const openAsset = useCallback((id) => navigate(`${base}/${encodeURIComponent(id)}`), [base]);
   const closeAsset = useCallback(() => navigate(base), [base]);
@@ -121,7 +129,7 @@ export default function App() {
         side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={() => { starSizes.reset(); starPlaces.reset(); starLayers.reset(); }} onTidy={starPlaces.any ? starPlaces.reset : null} toolsOn={starTools} onToggleTools={toggleStarTools} onShuffle={() => { stars.shuffle(); starPlaces.reset(); starPlaces.remix(); starSizes.randomize(stars.ids); }} />}
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
-      {Page && <Page key={route.view} lang={lang} />}
+      {Page && <Page key={route.view} lang={lang} selectedId={isDict ? selected?.id : null} onBackground={isDict && selected ? closeAsset : null} />}
       <Footer current={isLanding ? 'spiral' : route.view === 'memorabilia' ? 'blog' : route.view} lang={lang} setLang={setLang} starCount={starItems.length} />
       {isLanding && <Landing lang={lang} onEnter={() => navigate('/spiral')} />}
     </>

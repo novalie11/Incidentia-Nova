@@ -38,6 +38,7 @@ export function parseHash(hash) {
   const [view, id] = hash.replace(/^#\/?/, '').split('/');
   if (view === 'spiral') return { view: 'spiral', assetId: id ? decodeURIComponent(id) : null };
   if (view === 'stars') return { view: 'stars', assetId: id ? decodeURIComponent(id) : null };
+  if (view === 'dictionary') return { view: 'dictionary', assetId: id ? decodeURIComponent(id) : null }; // a word opened from the dictionary
   if (PAGES.includes(view)) return { view };
   return { view: 'landing' };
 }
