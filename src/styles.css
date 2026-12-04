@@ -2178,5 +2178,5 @@ h2.dict-entry__word a,
 .footer__info-icon {
   display: inline-grid; place-items: center; width: 1.45em; height: 1.45em;
   border: 1.5px solid currentColor; border-radius: 50%;
-  font-family: Baskerville, 'Libre Baskerville', serif !important; font-style: italic !important; font-weight: 700; font-size: 1em; line-height: 1;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; font-style: normal !important; font-weight: 600; font-size: 0.95em; line-height: 1;
 }
