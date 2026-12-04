@@ -105,7 +105,7 @@ function FolderPosts({ lang }) {
             </figure>
           );
         }
-        // short words and quotes are set in Times New Roman
+        // short words and quotes get their own class (post--short)
         const short = (p.text ? tx(p.text, lang) : '').length <= 120 ? 'post--short' : '';
         if (p.kind === 'dream' || p.title) {
           return (
