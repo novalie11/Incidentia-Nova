@@ -1756,7 +1756,7 @@ html input[type="text"], html input[type="email"], html input:not([type]), html 
 /* the corner star sits inside the picture's top right corner, a little in from both edges */
 .inspector__media .star-toggle--inspector { top: 14px; right: 14px; }
 
-/* dictionary words in Times New Roman: on the spiral, in the sidebar and on the dictionary page */
+/* dictionary words (see the Baskerville rules further down) */
 .asset-text.asset-text--word,
 .asset-text.asset-text--word .asset-text__body,
 .asset-text--word.asset-text--thumb,
@@ -1764,7 +1764,7 @@ html input[type="text"], html input[type="email"], html input:not([type]), html 
 .inspector__word,
 h2.dict-entry__word,
 .dict-entry__word a {
-  font-family: 'Times New Roman', Times, serif !important;
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
   font-style: normal !important; /* regular, not italic */
 }
 
@@ -1796,7 +1796,7 @@ h2.dict-entry__word,
   border-top: 2px solid var(--accent, var(--blue));
   text-align: left;
 }
-.asset-dictcard__word { font-family: 'Times New Roman', Times, serif; font-style: normal; font-size: 2.1em; line-height: 1.05; color: var(--black); }
+.asset-dictcard__word { font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif; font-style: normal; font-size: 2.1em; line-height: 1.05; color: var(--black); }
 .asset-dictcard__pos { font-size: 0.8em; letter-spacing: 0.08em; color: var(--ink-2, #555); }
 .asset-dictcard__def { font-family: var(--display); font-style: italic; font-size: 1em; line-height: 1.3; }
 .asset-dictcard--full { padding: clamp(28px, 5vw, 64px); font-size: clamp(15.68px, 1.46vw, 22.4px); min-height: 35.84vh; }
@@ -1822,9 +1822,9 @@ h2.dict-entry__word,
 /* star system: long texts (from the blog, among others) show every word — no cut-off after seven lines */
 .asset-text--thumb.asset-text--whole { display: block; -webkit-line-clamp: unset; overflow: visible; max-height: none; line-height: 1.25; }
 
-/* the dictionary page's title and subtitle in Times New Roman */
+/* the dictionary page's title and subtitle (see further down) */
 .subpage--dict .subpage__head h1,
-.subpage--dict .subpage__subtitle { font-family: 'Times New Roman', Times, serif; font-style: normal; }
+.subpage--dict .subpage__subtitle { font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif; font-style: normal; }
 
 /* the Information page's title «INCIDENTIA NOVA» in Geist bold */
 .subpage--info .subpage__head h1 { font-weight: 700 !important; }
@@ -1932,11 +1932,11 @@ body.has-lightbox { overflow: hidden; }
 /* number of stars next to «Stjerner» in the menu */
 .footer__count { margin-left: 2px; font-variant-numeric: tabular-nums; }
 
-/* definitions: Times New Roman, upright, with comfortable line spacing (dictionary page, sidebar, starred dictionary cards) */
+/* definitions: Baskerville, upright, with comfortable line spacing (dictionary page, sidebar, starred dictionary cards) */
 .dict-entry__def,
 .inspector__desc.inspector__desc--def,
 .asset-dictcard__def {
-  font-family: 'Times New Roman', Times, serif !important;
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
   font-style: normal !important;
   font-weight: 400 !important;
   line-height: 1.45 !important;
@@ -2012,15 +2012,8 @@ body.has-lightbox { overflow: hidden; }
 .footer .lang-toggle button { height: 100%; padding: 0 16px 2px; background: #FFFFFF; color: #000; }
 .footer .lang-toggle button.is-active { background: #000; color: #FFFFFF; }
 
-/* titles in the sidebar: Times New Roman, upright */
-.inspector__title { font-family: 'Times New Roman', Times, serif !important; font-style: normal !important; font-weight: 400 !important; }
 
-/* the blog: short words and quotes in Times New Roman, upright, mixed in with the italic Garamond */
-.post--fragment.post--short,
-.post--diary.post--short p {
-  font-family: 'Times New Roman', Times, serif !important;
-  font-style: normal !important;
-}
+/* the blog: short words and quotes (now sans serif, see the blog rule further down) */
 .post--fragment.post--short { line-height: 1.15 !important; }
 
 /* text boxes are only as big as their text; they sit in the middle of their place on the spiral */
@@ -2109,9 +2102,7 @@ h2.dict-entry__word,
 }
 
 /* titles in Baskerville italic: the sidebar title, and the dictionary page's title and subtitle */
-.inspector__title,
-.subpage--dict .subpage__head h1,
-.subpage--dict .subpage__subtitle {
+.inspector__title {
   font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
   font-style: italic !important;
   font-weight: 400 !important;
@@ -2124,4 +2115,12 @@ h2.dict-entry__word,
 .asset-text--word.asset-text--full {
   font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
   font-style: italic !important;
+}
+
+/* «Den Nystalgiske Ordboken …»: title and subtitle in upright Baskerville */
+.subpage--dict .subpage__head h1,
+.subpage--dict .subpage__subtitle {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
 }
