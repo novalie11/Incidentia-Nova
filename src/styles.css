@@ -2146,3 +2146,37 @@ h2.dict-entry__word a,
   font-variant-caps: small-caps !important;
   letter-spacing: 0.03em;
 }
+
+/* colophon: a little smaller */
+.colophon-text { font-size: 14px !important; line-height: 1.45 !important; }
+
+/* the headings on the information page: small caps instead of bold sans serif */
+.subpage--info .section-label,
+.subpage--info .panel .section-label {
+  font-family: 'EB Garamond', Garamond, serif !important;
+  font-weight: 400 !important;
+  font-variant-caps: small-caps !important;
+  letter-spacing: 0.05em !important;
+  font-size: 17px !important;
+}
+
+/* every «← Tilbake til spiralen / fortellingen» in small caps */
+.back-btn, .stars-panel a.story-nav__next, .story-nav__next {
+  font-family: 'EB Garamond', Garamond, serif !important;
+  font-variant-caps: small-caps !important;
+  letter-spacing: 0.05em !important;
+}
+
+/* the bottom menu: sans serif on every button (also NO / EN) */
+.footer .footer__link, .footer .footer__link *, .footer .lang-toggle button {
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-variant-caps: normal !important;
+  font-style: normal !important;
+  letter-spacing: 0.01em !important;
+}
+/* «i» for Informasjon */
+.footer__info-icon {
+  display: inline-grid; place-items: center; width: 1.45em; height: 1.45em;
+  border: 1.5px solid currentColor; border-radius: 50%;
+  font-family: Baskerville, 'Libre Baskerville', serif !important; font-style: italic !important; font-weight: 700; font-size: 1em; line-height: 1;
+}
