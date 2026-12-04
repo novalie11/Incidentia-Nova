@@ -21,8 +21,10 @@ export default function Footer({ current, lang, setLang, starCount = 0 }) {
       href={`#${path}`}
       className={`footer__link ${key === 'spiral' ? 'footer__link--spiral' : ''} ${current === key ? 'is-active' : ''}`}
       aria-current={current === key ? 'page' : undefined}
+      aria-label={key === 'information' ? t(key, lang) : undefined}
+      title={key === 'information' ? t(key, lang) : undefined}
     >
-      {t(key, lang)}
+      {key === 'information' ? <span className="footer__info-icon" aria-hidden="true">i</span> : t(key, lang)}
       {key === 'stars' && <> <StarIcon />{starCount > 0 && <span className="footer__count">({starCount})</span>}</>}
     </a>
   );
