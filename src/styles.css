@@ -2124,3 +2124,11 @@ h2.dict-entry__word,
   font-style: normal !important;
   font-weight: 400 !important;
 }
+
+/* the headwords on the dictionary page in Baskerville italic */
+h2.dict-entry__word,
+h2.dict-entry__word a,
+.dict-entry__word a {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: italic !important;
+}
