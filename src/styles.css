@@ -2107,3 +2107,12 @@ h2.dict-entry__word,
   font-style: normal !important;
   font-variant-caps: normal !important;
 }
+
+/* titles in Baskerville italic: the sidebar title, and the dictionary page's title and subtitle */
+.inspector__title,
+.subpage--dict .subpage__head h1,
+.subpage--dict .subpage__subtitle {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+}
