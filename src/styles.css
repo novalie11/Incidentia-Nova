@@ -2116,3 +2116,12 @@ h2.dict-entry__word,
   font-style: italic !important;
   font-weight: 400 !important;
 }
+
+/* the words on the spiral (and in the star system) in Baskerville italic */
+.asset-text.asset-text--word,
+.asset-text.asset-text--word .asset-text__body,
+.asset-text--word.asset-text--thumb,
+.asset-text--word.asset-text--full {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: italic !important;
+}
