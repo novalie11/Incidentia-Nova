@@ -2198,3 +2198,12 @@ h2.dict-entry__word a,
 
 /* the bottom menu: «Spiral» turns the strong pink when it is the page you are on */
 .footer .footer__link.footer__link--spiral.is-active { color: #FF00B3 !important; }
+
+/* the Information page's title: the same type as the blog's title (Geist, light) */
+.subpage--info .subpage__head h1 {
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-style: normal !important;
+  font-weight: 300 !important;
+  letter-spacing: -0.01em !important;
+  text-transform: none !important;
+}
