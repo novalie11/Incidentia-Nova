@@ -2132,3 +2132,17 @@ h2.dict-entry__word a,
   font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
   font-style: italic !important;
 }
+
+/* the bottom menu: Spiral, Ordbok and Stjerner on the left; Informasjon and Blogg on the right, beside NO / EN */
+.footer__right { display: flex; align-items: stretch; gap: 6px; height: 100%; margin-left: auto; }
+.footer__nav--right { flex: 0 0 auto; }
+
+/* sub-chapters: larger, in the story column and on the spiral */
+.story-nav__subs, .story-nav__subs button { font-size: 15px !important; }
+.cluster-label { font-size: 17px !important; padding: 3px 8px !important; }
+
+/* subtitles and the colophon in small caps */
+.subpage__subtitle, .colophon-text {
+  font-variant-caps: small-caps !important;
+  letter-spacing: 0.03em;
+}
