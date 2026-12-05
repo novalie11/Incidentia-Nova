@@ -1,4 +1,5 @@
 import SourceLine from '../components/SourceLine.jsx';
+import { markArt } from '../lib/artCheck.js';
 import { blog as c } from '../data/siteContent.js';
 import { BANDS } from '../data/archiveItems.js';
 import { blogItems } from '../data/loadContent.js';
@@ -53,7 +54,7 @@ function Lightbox({ list, index, setIndex, lang }) {
         {p.kind === 'video' ? (
           <video key={p.id} src={p.src} muted loop autoPlay playsInline controls onClick={(e) => e.stopPropagation()} />
         ) : (
-          <img key={p.id} src={p.src} alt={p.title ? tx(p.title, lang) : ''} />
+          <img key={p.id} src={p.src} onLoad={markArt} alt={p.title ? tx(p.title, lang) : ''} />
         )}
         {(p.title || p.text) && (
           <figcaption>
@@ -92,7 +93,7 @@ function FolderPosts({ lang }) {
               {p.kind === 'video' ? (
                 <video src={p.src} muted loop autoPlay playsInline />
               ) : (
-                p.pdf && !p.thumb ? <span className="pdf-card">PDF{p.title ? ` · ${tx(p.title, lang)}` : ''}</span> : <img src={p.thumb || p.src} alt={p.title ? tx(p.title, lang) : ''} loading="lazy" decoding="async" />
+                p.pdf && !p.thumb ? <span className="pdf-card">PDF{p.title ? ` · ${tx(p.title, lang)}` : ''}</span> : <img src={p.thumb || p.src} onLoad={markArt} alt={p.title ? tx(p.title, lang) : ''} loading="lazy" decoding="async" />
               )}
               {(p.title || p.text || p.coords || p.year || p.credit || p.link) && (
                 <figcaption>
