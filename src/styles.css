@@ -2316,3 +2316,46 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
 /* the keyhole (vectors-67) as the button for the information page */
 .footer__keyhole { display: block; width: 28px; height: 28px; object-fit: contain; }
 .footer__link:hover .footer__keyhole { transform: scale(1.08); }
+
+/* phones: the whole bottom menu fits on the screen, no sideways scrolling */
+.footer__short { display: none; }
+@media (max-width: 700px) {
+  .footer__long { display: none; }
+  .footer__short { display: inline; }
+  .footer .footer__nav { overflow: visible !important; flex: 0 0 auto !important; gap: 4px !important; }
+  .footer .footer__right { gap: 4px !important; }
+  .footer .footer__link, .footer .lang-toggle button { padding: 0 8px 2px !important; font-size: 13.5px !important; }
+  .footer .lang-toggle { gap: 3px !important; }
+  .footer .lang-toggle button { padding: 0 7px 2px !important; }
+  .footer__keyhole { width: 22px; height: 22px; }
+  .footer .footer__link .star-icon { width: 1em; height: 1em; }
+  .footer { padding-left: 6px !important; padding-right: 6px !important; gap: 4px !important; justify-content: space-between !important; }
+}
+@media (max-width: 375px) {
+  .footer .footer__link { padding: 0 6px 2px !important; font-size: 12.5px !important; }
+  .footer .lang-toggle button { padding: 0 5px 2px !important; font-size: 12.5px !important; }
+}
+
+/* phones: the story bar at the top — where you are, tap for every chapter, and what comes next */
+.story-bar.story-bar--phone {
+  display: flex; flex-direction: column; align-items: stretch; gap: 6px;
+  padding: 8px 12px 9px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #000;
+  max-height: calc(100vh - var(--footer-h, 58px) - 30px); overflow-y: auto;
+}
+.story-bar--phone button { display: block; text-align: left; }
+.story-bar__here { display: grid !important; grid-template-columns: 1fr auto; align-items: end; gap: 0 8px; }
+.story-bar__kicker { grid-column: 1; font-size: 11px; letter-spacing: 0.08em; color: rgba(0, 0, 0, 0.55); }
+.story-bar__title { grid-column: 1; font-size: 17px; line-height: 1.2; color: #000; }
+.story-bar__sub { font-size: 14px; color: rgba(0, 0, 0, 0.7); }
+.story-bar__caret { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 15px; }
+.story-bar--phone .story-bar__next { font-size: 14px; color: var(--blue); padding-top: 5px; border-top: 1px solid rgba(0, 0, 0, 0.15); }
+.story-bar__list, .story-bar__subs { list-style: none; margin: 0; padding: 0; }
+.story-bar__list { display: grid; gap: 2px; padding: 4px 0; border-top: 1px solid rgba(0, 0, 0, 0.15); }
+.story-bar__list > li > button { font-size: 16px; padding: 5px 0; color: #000; }
+.story-bar__list > li.is-current > button { color: #FF00B3; }
+.story-bar__list .story-nav__roman { display: inline-block; min-width: 2.4em; color: rgba(0, 0, 0, 0.5); }
+.story-bar__subs { padding: 0 0 6px 2.4em; display: grid; gap: 1px; }
+.story-bar__subs button { font-size: 14px; padding: 3px 0; color: rgba(0, 0, 0, 0.75); }
+.story-bar__subs li.is-current button { color: #FF00B3; }
