@@ -2248,3 +2248,61 @@ h2.dict-entry__word a,
 /* phones: the bar wraps onto as many lines as it needs */
 .story-bar.stars-panel--compact { max-height: none; overflow: visible; }
 .story-bar.stars-panel--compact .stars-panel__actions { gap: 4px; width: 100%; }
+
+/* ═══ The blog: the sans serif (Geist) in different cuts, after what kind of text it is ═══ */
+/* titles over the posts and pictures: bold, small, spaced capitals — a label */
+.blog-grid .post__label,
+.blog-grid .post--image figcaption .mono {
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.07em !important;
+  font-size: 12px !important;
+}
+/* a picture's caption: light */
+.blog-grid .post--image figcaption { font-weight: 300 !important; }
+/* diary texts with a title: regular, easy to read */
+.blog-grid .post--diary p { font-weight: 400 !important; }
+/* dreams: light italic, a little dreamy */
+.blog-grid .post--dream p { font-weight: 300 !important; font-style: italic !important; }
+/* quotes (texts without a title): italic */
+.blog-grid .post--fragment { font-weight: 300 !important; font-style: italic !important; }
+/* short words and short quotes: black and upright, set tight — they shout a little */
+.blog-grid .post--fragment.post--short { font-weight: 800 !important; font-style: normal !important; letter-spacing: -0.02em !important; }
+.blog-grid .post--diary.post--short p { font-weight: 600 !important; }
+/* sources and years: thin, small */
+.blog-grid .source-line, .blog-grid .source-line * { font-weight: 300 !important; font-style: italic !important; letter-spacing: 0.01em !important; }
+.blog-grid .source-line a { font-weight: 400 !important; }
+
+/* ═══ A film with sound (Oslo 1964): play and sound buttons ═══ */
+.film-ctrl { display: inline-flex; gap: 4px; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.film-ctrl button {
+  display: inline-grid; place-items: center;
+  width: 30px; height: 30px; padding: 0;
+  border: 0; border-radius: 50%;
+  background: #000; color: #fff;
+  font-size: 12px; line-height: 1; cursor: pointer;
+}
+.film-ctrl button svg { width: 15px; height: 15px; }
+.film-ctrl button:hover { background: #FF00B3; }
+.film-ctrl button.is-muted { background: #fff; color: #000; box-shadow: inset 0 0 0 1.5px #000; }
+/* on the spiral: in the middle of the film, at its bottom */
+.film-ctrl--spiral { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); z-index: 3; }
+/* in the sidebar: under the film */
+.film-full { display: grid; gap: 10px; justify-items: start; }
+.film-full > video { width: 100%; height: auto; }
+.film-ctrl--full button { width: 38px; height: 38px; font-size: 14px; }
+.film-ctrl--full button svg { width: 18px; height: 18px; }
+/* while the film is going: a small bar above the menu, wherever you are on the site */
+.film-bar {
+  position: fixed; z-index: 45;
+  left: 50%; transform: translateX(-50%);
+  bottom: calc(var(--footer-h, 58px) + 10px);
+  display: flex; align-items: center; gap: 8px;
+  padding: 5px 6px 5px 12px;
+  background: #fff; border: 1px solid #000;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 13px;
+}
+.film-bar__title { font-weight: 600; white-space: nowrap; }
+.film-bar .film-ctrl button { width: 26px; height: 26px; }
+.film-bar__stop { border: 0; background: transparent; font-size: 20px; line-height: 1; padding: 0 4px; cursor: pointer; }

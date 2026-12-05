@@ -1,0 +1,5 @@
+kapittel: 0
+rekkefølge: 0.2
+størrelse: L
+lyd: ja
+lenke: https://www.youtube.com/watch?v=9Z_R0lpYpaI

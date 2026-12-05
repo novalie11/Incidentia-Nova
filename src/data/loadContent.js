@@ -113,6 +113,7 @@ const KEY_ALIASES = {
   norsk: 'word_no', ordklasse: 'pos_no', class: 'pos_en', uttale: 'pron', pron: 'pron',
   koordinater: 'coords', coordinates: 'coords', gps: 'coords', posisjon: 'coords',
   kilde: 'credit', kreditering: 'credit', credit: 'credit', source: 'credit',
+  lyd: 'sound', sound: 'sound',
   lenke: 'link', link: 'link', ordbok: 'dict', dictionary: 'dict', samme_som: 'same',
 };
 
@@ -329,6 +330,7 @@ function load() {
         alt: meta.alt ? { no: meta.alt, en: meta.alt } : undefined,
         source: `${folder}/${media?.file || text?.file}`,
         untitled: !meta.title_no && !meta.title_en, // no title in the sheet: the picture speaks for itself
+        sound: type === 'video' && /^(ja|yes|true|1)$/i.test(String(meta.sound || '').trim()) ? true : undefined, // «lyd: ja»: a film with sound and play buttons
       };
       if (isWord) {
         // the word follows the language chosen on the site: «norsk:» in Norwegian, «title:» in English

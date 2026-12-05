@@ -1,4 +1,5 @@
 import { tx } from '../i18n.js';
+import { FilmVideo, FilmControls } from './Film.jsx';
 
 /**
  * Renders one archive item — an <img> for image/screenshot/gif, or a
@@ -82,6 +83,17 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
         )}
         <span className="pdf-badge mono">PDF ↗</span>
       </span>
+    );
+  }
+  if (item.type === 'video' && item.sound) {
+    // a film with sound: a silent copy of the site-wide player, with ▶ and sound buttons in the sidebar
+    const cls = `asset-media asset-media--${variant} band-${item.band}`;
+    if (variant !== 'full') return <FilmVideo item={item} className={cls} style={style} variant={variant} />;
+    return (
+      <div className="film-full">
+        <FilmVideo item={item} className={cls} style={style} variant={variant} />
+        <FilmControls item={item} lang={lang} className="film-ctrl--full" />
+      </div>
     );
   }
   if (item.type === 'video') {
