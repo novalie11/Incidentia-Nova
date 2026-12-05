@@ -2267,7 +2267,7 @@ h2.dict-entry__word a,
 /* quotes (texts without a title): italic */
 .blog-grid .post--fragment { font-weight: 300 !important; font-style: italic !important; }
 /* short words and short quotes: black and upright, set tight — they shout a little */
-.blog-grid .post--fragment.post--short { font-weight: 800 !important; font-style: normal !important; letter-spacing: -0.02em !important; }
+.blog-grid .post--fragment.post--short { font-weight: 700 !important; font-style: normal !important; letter-spacing: -0.02em !important; }
 .blog-grid .post--diary.post--short p { font-weight: 600 !important; }
 /* sources and years: thin, small */
 .blog-grid .source-line, .blog-grid .source-line * { font-weight: 300 !important; font-style: italic !important; letter-spacing: 0.01em !important; }
