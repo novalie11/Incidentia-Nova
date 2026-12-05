@@ -25,7 +25,9 @@ export default function Footer({ current, lang, setLang, starCount = 0 }) {
       aria-label={key === 'information' ? t(key, lang) : undefined}
       title={key === 'information' ? t(key, lang) : undefined}
     >
-      {key === 'information' ? <img className="footer__keyhole" src={keyhole} alt="" aria-hidden="true" /> : t(key, lang)}
+      {key === 'information' ? <img className="footer__keyhole" src={keyhole} alt="" aria-hidden="true" />
+        : key === 'dictionary' ? <><span className="footer__long">{t(key, lang)}</span><span className="footer__short" aria-hidden="true">{lang === 'no' ? 'Ordbok' : 'Dictionary'}</span></>
+        : t(key, lang)}
       {key === 'stars' && <> <StarIcon />{starCount > 0 && <span className="footer__count">({starCount})</span>}</>}
     </a>
   );

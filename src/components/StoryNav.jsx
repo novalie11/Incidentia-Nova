@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { chapters } from '../data/loadContent.js';
 import { tx } from '../i18n.js';
 
@@ -6,6 +7,7 @@ import { tx } from '../i18n.js';
  * the sub-chapters of the current chapter and what comes next. Click to travel there.
  */
 export default function StoryNav({ items, current, lang, onGo, compact }) {
+  const [listOpen, setListOpen] = useState(false); // phones: the chapter list folds out under the bar
   if (!chapters.length || !items.length) return null;
   const here = items[current];
   const chNum = here?.chapter?.num;
@@ -30,16 +32,40 @@ export default function StoryNav({ items, current, lang, onGo, compact }) {
   const currentSub = currentChapter?.subs.find((s) => s.key === subKey);
 
   if (compact) {
+    // phones: where you are (tap for every chapter) and what comes next
+    const pick = (i) => { setListOpen(false); go(i); };
     return (
-      <nav className="story-bar mono" aria-label={lang === 'no' ? 'Fortellingen' : 'The story'} onPointerDown={stop}>
-        {currentChapter && (
-          <button type="button" onClick={() => go(chapterIndex(currentChapter.num))}>
-            {currentChapter.roman}. {tx(currentChapter.title, lang)}
-            {currentSub ? ` — ${currentSub.key} ${tx(currentSub.title, lang)}` : ''}
-          </button>
+      <nav className={`story-bar story-bar--phone ${listOpen ? 'is-open' : ''}`} aria-label={lang === 'no' ? 'Fortellingen' : 'The story'} onPointerDown={stop}>
+        <button type="button" className="story-bar__here" onClick={() => setListOpen((v) => !v)} aria-expanded={listOpen}>
+          <span className="story-bar__kicker">{lang === 'no' ? 'Fortellingen' : 'The story'}</span>
+          <span className="story-bar__title">
+            {currentChapter ? `${currentChapter.roman}. ${tx(currentChapter.title, lang)}` : lang === 'no' ? 'Kapitlene' : 'The chapters'}
+            {currentSub ? <span className="story-bar__sub"> — {currentSub.key} {tx(currentSub.title, lang)}</span> : null}
+          </span>
+          <span className="story-bar__caret" aria-hidden="true">{listOpen ? '▴' : '▾'}</span>
+        </button>
+        {listOpen && (
+          <ol className="story-bar__list">
+            {chapters.map((c) => (
+              <li key={c.num} className={c.num === chNum ? 'is-current' : ''}>
+                <button type="button" onClick={() => pick(chapterIndex(c.num))}>
+                  <span className="story-nav__roman">{c.roman}</span> {tx(c.title, lang)}
+                </button>
+                {c.num === chNum && c.subs.length > 1 && (
+                  <ol className="story-bar__subs">
+                    {c.subs.map((sb) => (
+                      <li key={sb.key} className={sb.key === subKey ? 'is-current' : ''}>
+                        <button type="button" onClick={() => pick(subIndex(sb.key))} disabled={subIndex(sb.key) < 0}>{sb.key} {tx(sb.title, lang)}</button>
+                      </li>
+                    ))}
+                  </ol>
+                )}
+              </li>
+            ))}
+          </ol>
         )}
         {next && (
-          <button type="button" className="story-bar__next" onClick={() => go(next.index)}>
+          <button type="button" className="story-bar__next" onClick={() => pick(next.index)}>
             {nextLabel}: {next.label} →
           </button>
         )}
