@@ -54,7 +54,7 @@ export const SPIRAL = {
 
 const STORY_KEY = 'nova-cosmografia:storyHidden';
 
-const COLORS = { stroke: '#000000', target: '#0013FF', marker: '#FF0000' };
+const COLORS = { stroke: '#000000', target: '#0011FF', marker: '#FF0000' };
 
 /** Stable pseudo-random size factor per item (same item → same size), unless the item sets its own `scale`. */
 function sizeFactor(item) {

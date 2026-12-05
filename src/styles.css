@@ -9,7 +9,7 @@
   --ink-3: rgba(0, 0, 0, 0.42);
   --hair: rgba(0, 0, 0, 0.16);
   --footer-h: 58px;
-  --blue: #0013FF; /* accent */
+  --blue: #0011FF; /* accent */
   --red: #FF0000; /* accent */
   /* Typography — three faces */
   --sc: 'EB Garamond', Garamond, serif; /* small caps: labels, menu, headings */
@@ -2372,3 +2372,8 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
 .film-bar__title { font-style: normal !important; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; }
 .film-bar__title { font-weight: 300 !important; letter-spacing: 0.01em; }
 .film-bar__title { font-weight: 100 !important; }
+
+/* the film's play and sound buttons in the strong pink (black on hover) */
+.film-ctrl button { background: #FF00B3; color: #fff; }
+.film-ctrl button:hover { background: #000; }
+.film-ctrl button.is-muted { background: #fff; color: #FF00B3; box-shadow: inset 0 0 0 1.5px #FF00B3; }

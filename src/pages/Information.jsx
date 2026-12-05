@@ -18,7 +18,7 @@ const SWATCHES = [
   ['Rosa / Pink', '#FF00B3'],
   ['Svart / Black', '#000000'],
   ['Hvit / White', '#FFFFFF'],
-  ['Blå / Blue', '#0013FF'],
+  ['Blå / Blue', '#0011FF'],
   ['Rød / Red', '#FF0000'],
 ];
 

@@ -69,7 +69,7 @@ const COLOUR_WORDS = {
   blue: 'blue', bla: 'blue', blå: 'blue',
   red: 'red', rod: 'red', rød: 'red',
 };
-const COLOURS = { pink: '#FF00B3', green: '#00FF00', black: '#000000', blue: '#0013FF', red: '#FF0000' };
+const COLOURS = { pink: '#FF00B3', green: '#00FF00', black: '#000000', blue: '#0011FF', red: '#FF0000' };
 const SIZES = { xxs: 0.45, xs: 0.6, s: 0.78, m: 1, l: 1.3, xl: 1.65, xxl: 2.1 };
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 
