@@ -105,7 +105,7 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
       <div className="inspector__scroll" ref={scrollRef}>
         <figure className="inspector__media">
           <div className="inspector__media-frame">
-          {shown.link ? (
+          {shown.link && !shown.sound ? ( /* a film with sound plays here; its source opens only from «Åpne kilden» */
             <a href={shown.link} target="_blank" rel="noopener noreferrer" className="inspector__media-link" title={lang === 'no' ? 'Åpne kilden' : 'Open the source'}>
               <AssetView key={shown.id} item={shown} lang={lang} variant="full" />
             </a>
