@@ -2399,11 +2399,45 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
   letter-spacing: normal !important;
 }
 
-/* ═══ Dark mode: the whole page turned over (white ↔ black, the colours kept by turning the hue back);
-       photos and films turned back again so they keep their own colours, while the black drawings turn light ═══ */
-html.theme-dark { filter: invert(1) hue-rotate(180deg); background: #fff; }
-html.theme-dark :is(img, video):not([data-art]) { filter: invert(1) hue-rotate(180deg); }
-.footer__theme { font-size: 17px !important; line-height: 1; }
-@media (max-width: 700px) { .footer__theme { padding: 0 7px 2px !important; } }
 /* mid-size screens: «Ordbok» instead of the full name, so the menu keeps to one line */
 @media (max-width: 1000px) { .footer__long { display: none; } .footer__short { display: inline; } }
+
+/* ═══ Dark mode (the black / white twins of every rule are made in src/lib/darkMode.js) ═══ */
+/* dark drawings (black on see-through) turn white; photos and coloured pictures keep their colours */
+html.theme-dark img[data-art] { filter: invert(1); }
+/* black drawn straight into the page (the spiral's stroke, the grid) and black given to an element in the code */
+html.theme-dark svg [fill="#000000"], html.theme-dark svg [fill="#000"] { fill: #fff; }
+html.theme-dark svg [stroke="#000000"], html.theme-dark svg [stroke="#000"] { stroke: #fff; }
+html.theme-dark [style*="--accent: #000000"] { --accent: #fff !important; }
+html.theme-dark [style*="--band: #000000"] { --band: #fff !important; }
+html.theme-dark body, html.theme-dark { background: #000; color: #fff; }
+
+/* the moon and the star by the mathematics (top right): dark and light */
+.theme-btns { display: flex; gap: 6px; margin-top: 6px; justify-content: flex-end; }
+.theme-btns button {
+  display: grid; place-items: center; width: 26px; height: 26px; padding: 3px;
+  border: 0; background: transparent; cursor: pointer; opacity: 0.35;
+}
+.theme-btns button.is-on, .theme-btns button:hover { opacity: 1; }
+.theme-btns img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.hud--readout .theme-btns, .hud--readout .theme-btns * { pointer-events: auto; }
+
+/* phones: only the moon and the star are shown up there (the numbers would crowd the story bar) */
+@media (max-width: 760px) {
+  .hud--readout { display: grid !important; top: 10px !important; right: 8px !important; padding: 0 !important; }
+  .hud--readout > span:not(.theme-btns) { display: none; }
+  .theme-btns { flex-direction: column; margin-top: 0; gap: 4px; }
+}
+/* the story bar stops before the numbers and the two buttons */
+@media (max-width: 899px) { .story-bar { right: 200px !important; } }
+@media (max-width: 760px) { .story-bar { right: 46px !important; } }
+/* the browser's own colours (buttons, fields, scrollbars) follow too */
+html.theme-dark { color-scheme: dark; }
+:where(html.theme-dark) :where(button, input, select, textarea) { color: #fff; }
+
+/* phones: the menu still fits when the star count is there */
+@media (max-width: 700px) {
+  .footer .footer__link { padding: 0 6px 2px !important; }
+  .footer .lang-toggle button { padding: 0 6px 2px !important; }
+  .footer .footer__nav, .footer .footer__right { gap: 3px !important; }
+}
