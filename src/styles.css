@@ -2306,3 +2306,6 @@ h2.dict-entry__word a,
 .film-bar__title { font-weight: 600; white-space: nowrap; }
 .film-bar .film-ctrl button { width: 26px; height: 26px; }
 .film-bar__stop { border: 0; background: transparent; font-size: 20px; line-height: 1; padding: 0 4px; cursor: pointer; }
+
+/* the little film player: in the bottom left corner, above the menu */
+.film-bar { left: 12px !important; right: auto !important; transform: none !important; }
