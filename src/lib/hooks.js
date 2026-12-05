@@ -72,23 +72,6 @@ export function useLang() {
   return [lang, setLang];
 }
 
-/* ───────── Light / dark mode (persisted) ───────── */
-const THEME_KEY = 'nova-cosmografia:theme';
-
-export function useTheme() {
-  const [dark, setDarkState] = useState(() => readStore(THEME_KEY, 'light') === 'dark');
-  useEffect(() => {
-    document.documentElement.classList.toggle('theme-dark', dark);
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', dark ? '#000000' : '#ffffff');
-  }, [dark]);
-  const setDark = useCallback((next) => {
-    setDarkState(next);
-    writeStore(THEME_KEY, next ? 'dark' : 'light');
-  }, []);
-  return [dark, setDark];
-}
-
 /* ───────── Comments per asset (persisted in localStorage) ───────── */
 const COMMENTS_KEY = 'nova-cosmografia:comments:v1';
 
