@@ -2379,3 +2379,22 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
 .film-ctrl button.is-muted { background: #fff; color: #FF00B3; box-shadow: inset 0 0 0 1.5px #FF00B3; }
 .film-ctrl--spiral { z-index: 60 !important; }
 .film-ctrl, .film-ctrl button { pointer-events: auto !important; }
+
+/* words starred from the dictionary: the same type as on the dictionary page —
+   the word in Baskerville italic, the definition in upright Baskerville */
+.asset-dictcard .asset-dictcard__word {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+}
+.asset-dictcard .asset-dictcard__def {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: normal !important;
+}
+
+/* the star system's panel on phones: the same sans serif as on larger screens (not the story's small caps) */
+.story-bar.stars-panel--compact, .story-bar.stars-panel--compact * {
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-variant-caps: normal !important;
+  letter-spacing: normal !important;
+}
