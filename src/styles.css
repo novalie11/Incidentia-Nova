@@ -2312,3 +2312,7 @@ h2.dict-entry__word a,
 /* while the film player is there, the story column and the phone's «Skjul» button make room for it */
 body:has(.film-bar) .story-nav { bottom: calc(var(--footer-h, 58px) + 58px) !important; }
 body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px) + 54px); }
+
+/* the keyhole (vectors-67) as the button for the information page */
+.footer__keyhole { display: block; width: 28px; height: 28px; object-fit: contain; }
+.footer__link:hover .footer__keyhole { transform: scale(1.08); }
