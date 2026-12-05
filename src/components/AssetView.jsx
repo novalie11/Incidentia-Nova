@@ -1,4 +1,5 @@
 import { tx } from '../i18n.js';
+import { markArt } from '../lib/artCheck.js';
 import { FilmVideo, FilmControls } from './Film.jsx';
 
 /**
@@ -115,6 +116,7 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
   return (
     <img
       className={`asset-media asset-media--${variant} band-${item.band}`}
+      onLoad={markArt} // dark drawings turn light in dark mode; photos keep their colours
       src={variant === 'full' ? item.src : item.thumb || item.src}
       data-full={variant === 'full' ? undefined : item.src}
       alt={tx(item.alt ?? item.title, lang)}
