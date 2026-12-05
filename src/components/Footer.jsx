@@ -1,6 +1,7 @@
 import { t } from '../i18n.js';
 import LangToggle from './LangToggle.jsx';
 import StarIcon from './StarIcon.jsx';
+import keyhole from '../../content/_thumbs/spiral/05 rød - Design/vectors-67.webp?url'; // the keyhole: the button for the information page
 
 // left: the spiral, the dictionary and the star system; right: information and the blog (beside NO / EN)
 const LEFT = [
@@ -24,7 +25,7 @@ export default function Footer({ current, lang, setLang, starCount = 0 }) {
       aria-label={key === 'information' ? t(key, lang) : undefined}
       title={key === 'information' ? t(key, lang) : undefined}
     >
-      {key === 'information' ? <span className="footer__info-icon" aria-hidden="true">i</span> : t(key, lang)}
+      {key === 'information' ? <img className="footer__keyhole" src={keyhole} alt="" aria-hidden="true" /> : t(key, lang)}
       {key === 'stars' && <> <StarIcon />{starCount > 0 && <span className="footer__count">({starCount})</span>}</>}
     </a>
   );
