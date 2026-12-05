@@ -2441,3 +2441,7 @@ html.theme-dark { color-scheme: dark; }
   .footer .lang-toggle button { padding: 0 6px 2px !important; }
   .footer .footer__nav, .footer .footer__right { gap: 3px !important; }
 }
+/* the moon and the star at the very top, above the numbers */
+.theme-btns { margin: 0 0 6px !important; }
+.hud--readout span:first-of-type { color: var(--pink); font-size: 13.44px; margin-bottom: 3px; }
+@media (max-width: 760px) { .hud--readout > span { display: none; } .theme-btns { margin: 0 !important; } }

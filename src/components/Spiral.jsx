@@ -908,12 +908,12 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       </button>
 
       <aside className="hud hud--readout mono">
+        <ThemeButtons lang={lang} />
         <span>r = s·e<sup>bθ</sup></span>
         <span>b = ln φ / ½π = {b.toFixed(4)}</span>
         <span>×φ = 1.618 per ¼ turn</span>
         <span>θ = {phi.toFixed(3)} rad</span>
         <span>turn {(phi / (2 * Math.PI)).toFixed(2)}</span>
-        <ThemeButtons lang={lang} />
       </aside>
     </div>
   );
@@ -924,13 +924,13 @@ function ThemeButtons({ lang }) {
   const [dark, setDark] = useTheme();
   const no = lang === 'no';
   return (
-    <span className="theme-btns" role="group" aria-label={no ? 'Lys eller mørk' : 'Light or dark'}>
+    <div className="theme-btns" role="group" aria-label={no ? 'Lys eller mørk' : 'Light or dark'}>
       <button type="button" className={dark ? 'is-on' : ''} aria-pressed={dark} onClick={() => setDark(true)} title={no ? 'Mørk modus' : 'Dark mode'} aria-label={no ? 'Mørk modus' : 'Dark mode'}>
         <img src={moonIcon} alt="" data-art="" />
       </button>
       <button type="button" className={!dark ? 'is-on' : ''} aria-pressed={!dark} onClick={() => setDark(false)} title={no ? 'Lys modus' : 'Light mode'} aria-label={no ? 'Lys modus' : 'Light mode'}>
         <img src={starIcon} alt="" data-art="" />
       </button>
-    </span>
+    </div>
   );
 }
