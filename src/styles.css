@@ -2377,3 +2377,5 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
 .film-ctrl button { background: #FF00B3; color: #fff; }
 .film-ctrl button:hover { background: #000; }
 .film-ctrl button.is-muted { background: #fff; color: #FF00B3; box-shadow: inset 0 0 0 1.5px #FF00B3; }
+.film-ctrl--spiral { z-index: 60 !important; }
+.film-ctrl, .film-ctrl button { pointer-events: auto !important; }
