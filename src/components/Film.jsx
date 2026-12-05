@@ -9,10 +9,11 @@ import { tx } from '../i18n.js';
 let master = null;
 let currentSrc = null;
 let currentTitle = null;
+let currentId = null; // the film's element, so the little player can open it
 const subs = new Set();
 const emit = () => subs.forEach((f) => f());
 
-function ensure(src, title) {
+function ensure(src, title, id) {
   if (!master) {
     master = document.createElement('video');
     master.setAttribute('playsinline', '');
@@ -27,18 +28,19 @@ function ensure(src, title) {
     currentSrc = src;
   }
   if (title) currentTitle = title;
+  if (id) currentId = id;
   return master;
 }
 
 export const film = {
-  toggle(src, title) {
-    const v = ensure(src, title);
+  toggle(src, title, id) {
+    const v = ensure(src, title, id);
     if (v.paused) v.play().catch(() => {});
     else v.pause();
     emit();
   },
-  toggleMute(src, title) {
-    const v = ensure(src, title);
+  toggleMute(src, title, id) {
+    const v = ensure(src, title, id);
     v.muted = !v.muted;
     emit();
   },
@@ -68,6 +70,7 @@ export function useFilm(src) {
     muted: mine ? master.muted : false,
     started: mine && (!master.paused || master.currentTime > 0),
     title: currentTitle,
+    id: currentId,
     src: currentSrc,
   };
 }
@@ -86,10 +89,10 @@ export function FilmControls({ item, lang, className = '' }) {
   const stop = (e) => e.stopPropagation();
   return (
     <span className={`film-ctrl ${className}`} onPointerDown={stop} onClick={stop}>
-      <button type="button" onClick={() => film.toggle(item.src, item.title)} aria-label={tx(f.playing ? L.pause : L.play, lang)} title={tx(f.playing ? L.pause : L.play, lang)}>
-        {f.playing ? '❚❚' : '▶'}
+      <button type="button" onClick={() => film.toggle(item.src, item.title, item.id)} aria-label={tx(f.playing ? L.pause : L.play, lang)} title={tx(f.playing ? L.pause : L.play, lang)}>
+        {f.playing ? <PauseIcon /> : <PlayIcon />}
       </button>
-      <button type="button" onClick={() => film.toggleMute(item.src, item.title)} aria-label={tx(f.muted ? L.unmute : L.mute, lang)} title={tx(f.muted ? L.unmute : L.mute, lang)} className={f.muted ? 'is-muted' : ''}>
+      <button type="button" onClick={() => film.toggleMute(item.src, item.title, item.id)} aria-label={tx(f.muted ? L.unmute : L.mute, lang)} title={tx(f.muted ? L.unmute : L.mute, lang)} className={f.muted ? 'is-muted' : ''}>
         {f.muted ? <SpeakerOff /> : <SpeakerOn />}
       </button>
     </span>
@@ -140,16 +143,33 @@ export function FilmVideo({ item, className, style, variant }) {
 export function FilmBar({ lang }) {
   const f = useFilm();
   if (!f.started || !f.src) return null;
-  const item = { src: f.src, title: f.title };
+  const item = { src: f.src, title: f.title, id: f.id };
   return (
     <div className="film-bar" role="region" aria-label={f.title ? tx(f.title, lang) : 'Film'}>
-      <span className="film-bar__title">{f.title ? tx(f.title, lang) : ''}</span>
+      {/* a click on the little player opens the film itself (on the spiral, in the sidebar) */}
+      <a className="film-bar__title" href={f.id ? `#/spiral/${encodeURIComponent(f.id)}` : '#/spiral'} title={lang === 'no' ? 'Se filmen' : 'See the film'}>
+        {f.title ? tx(f.title, lang) : 'Film'}
+      </a>
       <FilmControls item={item} lang={lang} />
       <button type="button" className="film-bar__stop" onClick={() => film.stop()} aria-label={tx(L.stop, lang)} title={tx(L.stop, lang)}>×</button>
     </div>
   );
 }
 
+function PlayIcon() {
+  return (
+    <svg viewBox="0 0 20 20" width="1em" height="1em" aria-hidden="true">
+      <path d="M7 4.5v11l9-5.5z" fill="currentColor" />
+    </svg>
+  );
+}
+function PauseIcon() {
+  return (
+    <svg viewBox="0 0 20 20" width="1em" height="1em" aria-hidden="true">
+      <path d="M5.5 4.5h3v11h-3zM11.5 4.5h3v11h-3z" fill="currentColor" />
+    </svg>
+  );
+}
 function SpeakerOn() {
   return (
     <svg viewBox="0 0 20 20" width="1em" height="1em" aria-hidden="true">

@@ -2359,3 +2359,14 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
 .story-bar__subs { padding: 0 0 6px 2.4em; display: grid; gap: 1px; }
 .story-bar__subs button { font-size: 14px; padding: 3px 0; color: rgba(0, 0, 0, 0.75); }
 .story-bar__subs li.is-current button { color: #FF00B3; }
+
+/* film buttons: the icons sit exactly in the middle of their circles */
+.film-ctrl button { line-height: 0; }
+.film-ctrl button svg { display: block; margin: 0; }
+.film-bar { align-items: center; }
+.film-bar .film-ctrl { align-items: center; }
+.film-bar .film-ctrl button svg { width: 14px; height: 14px; }
+.film-bar__title { color: #000; text-decoration: none; }
+.film-bar__title:hover { color: #FF00B3; text-decoration: underline; }
+.film-bar__stop { display: inline-grid; place-items: center; height: 26px; }
+.film-bar__title { font-style: normal !important; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; }
