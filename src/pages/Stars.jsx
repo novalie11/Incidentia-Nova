@@ -22,7 +22,7 @@ const L = {
   png: { no: 'Last ned PNG uten bakgrunn', en: 'Download PNG without background' },
   clear: { no: 'Fjern alle', en: 'Remove all' },
   confirmQ: { no: 'Er du sikker på at du vil slette stjernesystemet ditt? Skriv «ja jeg vil slette» for å slette.', en: 'Are you sure you want to delete your star system? Type «yes I want to delete» to delete it.' },
-  confirmWord: { no: 'ja jeg vil slette', en: 'yes I want to delete' },
+  confirmWord: { no: 'ja jeg vil slette stjernesystemet mitt', en: 'yes I want to delete my star system' },
   confirmDo: { no: 'Slett stjernesystemet', en: 'Delete the star system' },
   cancel: { no: 'Avbryt', en: 'Cancel' },
   shuffle: { no: 'Randomize', en: 'Randomize' },
