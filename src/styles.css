@@ -2371,3 +2371,4 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
 .film-bar__stop { display: inline-grid; place-items: center; height: 26px; }
 .film-bar__title { font-style: normal !important; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; }
 .film-bar__title { font-weight: 300 !important; letter-spacing: 0.01em; }
+.film-bar__title { font-weight: 100 !important; }
