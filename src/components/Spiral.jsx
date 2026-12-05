@@ -4,6 +4,7 @@ import { t, tx } from '../i18n.js';
 import { readStore, useStars, useViewport, writeStore } from '../lib/hooks.js';
 import AssetView from './AssetView.jsx';
 import StoryNav from './StoryNav.jsx';
+import { FilmControls } from './Film.jsx';
 import StarIcon from './StarIcon.jsx';
 import DraftingGrid from './DraftingGrid.jsx';
 
@@ -851,6 +852,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
                   <span className="asset__badge mono">{item.type === 'gif' ? 'GIF' : 'SCR'}</span>
                 )}
               </button>
+              {item.sound && !dragging && size > 40 && <FilmControls item={item} lang={lang} className="film-ctrl--spiral" />}
               {onResize && !dragging && (
                 <span
                   className="size-ctrl"

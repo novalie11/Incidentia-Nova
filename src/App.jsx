@@ -20,6 +20,7 @@ import Landing from './components/Landing.jsx';
 import Spiral from './components/Spiral.jsx';
 import Inspector from './components/Inspector.jsx';
 import Footer from './components/Footer.jsx';
+import { FilmBar } from './components/Film.jsx';
 import Information from './pages/Information.jsx';
 import Dictionary from './pages/Dictionary.jsx';
 import Blog from './pages/Blog.jsx';
@@ -130,6 +131,7 @@ export default function App() {
       />
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
       {Page && <Page key={route.view} lang={lang} selectedId={isDict ? selected?.id : null} onBackground={isDict && selected ? closeAsset : null} />}
+      {!isLanding && <FilmBar lang={lang} />}
       <Footer current={isLanding ? 'spiral' : route.view === 'memorabilia' ? 'blog' : route.view} lang={lang} setLang={setLang} starCount={starItems.length} />
       {isLanding && <Landing lang={lang} onEnter={() => navigate('/spiral')} />}
     </>
