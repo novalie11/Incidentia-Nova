@@ -8,7 +8,7 @@ import { useState } from 'react';
  * It keeps casual visitors out; it is not real security.
  */
 export const PASSWORD_GATE = true;
-const PASSWORD_SHA256 = 'a661ce0d48e3de2552db5f32297682a0160f84dd453d352cbdc30f1cdd30a2c6';
+const PASSWORD_SHA256 = 'ec326a9c971e16f7548fd5b9462f881be9042f1d36cc9b5d228d36ed5f1d68a7';
 const KEY = 'incidentia-nova:preview-ok';
 
 /* Plain-JS SHA-256, used when the browser's own one is missing (it is switched off on plain http:// pages). */
