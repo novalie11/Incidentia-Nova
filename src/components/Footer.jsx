@@ -22,7 +22,7 @@ export default function Footer({ current, lang, setLang, starCount = 0 }) {
       href={`#${path}`}
       className={`footer__link ${key === 'spiral' ? 'footer__link--spiral' : ''} ${current === key ? 'is-active' : ''}`}
       aria-current={current === key ? 'page' : undefined}
-      aria-label={key === 'information' ? t(key, lang) : undefined}
+      aria-label={key === 'information' || key === 'dictionary' ? t(key, lang) : undefined}
       title={key === 'information' ? t(key, lang) : undefined}
     >
       {key === 'information' ? <img className="footer__keyhole" src={keyhole} data-art="" alt="" aria-hidden="true" />

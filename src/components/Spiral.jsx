@@ -5,9 +5,7 @@ import { readStore, useStars, useViewport, writeStore } from '../lib/hooks.js';
 import AssetView from './AssetView.jsx';
 import StoryNav from './StoryNav.jsx';
 import { FilmControls } from './Film.jsx';
-import { useTheme } from '../lib/darkMode.js';
-import moonIcon from '../assets/theme-moon.png';
-import starIcon from '../assets/theme-star.png';
+import ThemeButtons from './ThemeButtons.jsx';
 import StarIcon from './StarIcon.jsx';
 import DraftingGrid from './DraftingGrid.jsx';
 
@@ -919,18 +917,3 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   );
 }
 
-/** Light and dark, hidden by the mathematics in the top right corner: the moon for dark, the star for light. */
-function ThemeButtons({ lang }) {
-  const [dark, setDark] = useTheme();
-  const no = lang === 'no';
-  return (
-    <div className="theme-btns" role="group" aria-label={no ? 'Lys eller mørk' : 'Light or dark'}>
-      <button type="button" className={dark ? 'is-on' : ''} aria-pressed={dark} onClick={() => setDark(true)} title={no ? 'Mørk modus' : 'Dark mode'} aria-label={no ? 'Mørk modus' : 'Dark mode'}>
-        <img src={moonIcon} alt="" data-art="" />
-      </button>
-      <button type="button" className={!dark ? 'is-on' : ''} aria-pressed={!dark} onClick={() => setDark(false)} title={no ? 'Lys modus' : 'Light mode'} aria-label={no ? 'Lys modus' : 'Light mode'}>
-        <img src={starIcon} alt="" data-art="" />
-      </button>
-    </div>
-  );
-}

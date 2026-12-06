@@ -1,10 +1,12 @@
 import { t, tx } from '../i18n.js';
 import DraftingGrid from './DraftingGrid.jsx';
+import ThemeButtons from './ThemeButtons.jsx';
 
 /** Interface 4 — shared scrollable layout for the four sub-pages. */
 export default function SubPage({ content, lang, wide = false, className = '', children }) {
   return (
     <div className={`subpage ${className}`}>
+      <ThemeButtons lang={lang} className="theme-btns--page" />
       <div className="subpage__grid" aria-hidden="true">
         <DraftingGrid variant="page" />
       </div>
