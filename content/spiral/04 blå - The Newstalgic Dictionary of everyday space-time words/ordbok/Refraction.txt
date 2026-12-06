@@ -1,0 +1,13 @@
+tittel: Lysbrytning
+title: Refraction
+norsk: Lysbrytning
+ordklasse: substantiv
+class: noun
+kapittel: 6.2
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+At en bølge – lys, lyd, all energi som brer seg – bøyes når den går fra ett medium over i et annet med annen tetthet. Lysbrytning er grunnen til at en rett stang ser bøyd ut når den stikkes ned i vann, og til at stjernene nær horisonten ser ut til å stå litt høyere enn de gjør. Hvert medium bryter lyset. Mening brytes alltid av mediet den sendes gjennom.
+
+--- EN ---
+The bending of a wave — light, sound, any propagating energy — as it passes from one medium into another of different density. Refraction is why a straight rod appears bent when it enters water, and why the stars near the horizon appear slightly higher than they are. Every medium refracts. Every surface through which light passes introduces a deviation between the path of the incoming signal and the path of the outgoing one. Meaning is always refracted by the medium of its transmission.

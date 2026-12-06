@@ -1,0 +1,13 @@
+tittel: Blenderåpning
+title: Aperture
+norsk: Blenderåpning
+ordklasse: substantiv
+class: noun
+kapittel: 6.2
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Åpningen lyset slippes inn gjennom, og der et bilde begynner å ta form. Diameteren avgjør hvor følsomt instrumentet er – hvor mye av det svake som blir synlig, hvor mye av mørket som gir etter for lang betraktning. Å justere blenderåpningen er å bestemme, ved terskelen, hva som slipper inn og hva som blir stående utenfor. Alle bilder er en følge av denne avgjørelsen.
+
+--- EN ---
+The opening through which light is admitted and an image begins to form. Its diameter determines the sensitivity of the instrument — how much of the faint becomes visible, how much of the dark yields to prolonged looking. To adjust the aperture is to decide, at the threshold, what enters and what is left outside. All images are a consequence of this decision.

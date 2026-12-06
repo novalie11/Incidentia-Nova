@@ -1,0 +1,13 @@
+tittel: Perihel
+title: Perihelion
+norsk: Perihel
+ordklasse: substantiv
+class: noun
+kapittel: 5.2
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Punktet der et legeme i en elliptisk bane kommer nærmest det det kretser rundt – der det beveger seg raskest og holdes hardest av den gjensidige tiltrekningen. Hvert verk har sitt perihel: øyeblikket med størst nærhet mellom objekt og betrakter, sterkest oppmerksomhet, størst dragning. Det går fort over og kan ikke holdes fast. Det som følger, er den lange buen utover.
+
+--- EN ---
+The point of closest approach — the moment in an elliptical orbit at which a body comes nearest to the body it circles, moving fastest, held most tightly by mutual attraction. Every work has its perihelion: the moment of greatest proximity between object and observer, greatest intensity of attention, greatest pull. It passes quickly and cannot be sustained. What follows is the long arc outward.

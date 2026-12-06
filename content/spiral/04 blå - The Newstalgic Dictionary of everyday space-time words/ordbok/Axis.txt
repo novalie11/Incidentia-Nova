@@ -1,0 +1,13 @@
+tittel: Akse
+title: Axis
+norsk: Akse
+ordklasse: substantiv
+class: noun
+kapittel: 4.3
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Den usynlige linjen et legeme organiserer rotasjonen sin rundt, og som retningen måles fra. Den er aldri direkte synlig – bare utledet av hvordan alt som kretser rundt den, oppfører seg.
+
+--- EN ---
+The invisible line around which a body organises its rotation and from which its orientation is measured. It is never directly visible — only inferred from the behaviour of everything revolving around it.

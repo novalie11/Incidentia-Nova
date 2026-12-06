@@ -1,0 +1,13 @@
+tittel: Passasje
+title: Transit
+norsk: Passasje
+ordklasse: substantiv
+class: noun
+kapittel: 2.3
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Når et mindre legeme passerer foran et større, og oppdages på dempingen det skaper, ikke ved at man ser selve legemet. Eksoplaneten er for liten og svak til å ses direkte; den kjennes på skyggen den kaster. En passasje gjør det usynlige synlig gjennom virkningen – gjennom forandringen den skaper i det som kan måles. Øyets ferd over en overflate setter et lignende spor.
+
+--- EN ---
+The passage of a smaller body across the face of a larger one, detectable by the dimming it causes rather than by direct observation of the transiting body. The exoplanet is too small and too faint to see directly; it is known by the shadow it casts. Transit makes the invisible visible through effect — through the alteration it produces in what can be measured. The passage of the eye across a surface leaves an analogous trace.

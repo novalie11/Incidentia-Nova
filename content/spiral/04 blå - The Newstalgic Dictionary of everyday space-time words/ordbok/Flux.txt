@@ -1,0 +1,13 @@
+tittel: Fluks
+title: Flux
+norsk: Fluks
+ordklasse: substantiv
+class: noun
+kapittel: 5.2
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Hastigheten energi beveger seg gjennom et gitt område på en gitt tid. En overflate i fluks er en overflate der forholdene fortsatt endrer seg – der likevekten ikke er nådd, og sluttilstanden ennå ikke kan forutsies. Alle designede overflater er i fluks. Alle stjerneoverflater er i fluks. Forskjellen er bare tidsskalaen endringen måles mot.
+
+--- EN ---
+The rate at which energy moves through a given area in a given time. A surface in flux is a surface whose conditions are still changing — whose equilibrium has not been reached, whose final state cannot yet be predicted. All designed surfaces are in flux. All stellar surfaces are in flux. The difference is only the timescale against which the change is measured.

@@ -1,0 +1,13 @@
+tittel: Bortvendt blikk
+title: Averted vision
+norsk: Bortvendt blikk
+ordklasse: substantiv
+class: noun
+kapittel: 2.3
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Astronomens teknikk: å vende blikket litt bort fra det svake objektet, slik at den mer følsomme ytterkanten av netthinnen kan fange det direkte oppmerksomhet ikke kan. En måte å lese verden på – tålmodig, i halvskyggen, fra siden.
+
+--- EN ---
+The astronomer's technique of turning the eye slightly away from a faint object, so that the more sensitive periphery of the retina can register what direct attention can't. A way of reading the world — patiently, in the penumbra, from the side.

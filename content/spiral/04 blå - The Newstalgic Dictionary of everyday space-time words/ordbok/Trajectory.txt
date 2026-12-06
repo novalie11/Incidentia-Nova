@@ -1,0 +1,13 @@
+tittel: Ferdsbane
+title: Trajectory
+norsk: Ferdsbane
+ordklasse: substantiv
+class: noun
+kapittel: 2.1
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Veien et legeme tar gjennom et felt under påvirkning av alle kreftene som virker på det – startfart, tyngdekraft fra flere kilder, motstand fra mediet det beveger seg gjennom. En ferdsbane er resultatet av en pågående forhandling mellom kryssende krefter. Den kan ikke forutsies fullt ut fra utgangspunktet. Den kan bare kartlegges mens den tilbakelegges.
+
+--- EN ---
+The path of a body through a field under the combined influence of all forces acting upon it — initial velocity, gravitational pull from multiple sources, resistance from any medium through which it passes. A trajectory is the continuous result of an ongoing negotiation between competing forces. It cannot be fully predicted from initial conditions alone. It can only be mapped as it is traversed.

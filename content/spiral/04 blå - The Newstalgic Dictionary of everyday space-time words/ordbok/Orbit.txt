@@ -1,0 +1,13 @@
+tittel: Bane
+title: Orbit
+norsk: Bane
+ordklasse: substantiv
+class: noun
+kapittel: 5.2
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Veien et legeme går rundt et annet under gjensidig tiltrekning – aldri helt lukket, alltid litt elliptisk, hele tiden påvirket av alle de andre legemene i systemet. En bane er ikke gjentakelse, men gjenkomst: hver gang legemet passerer omtrent samme sted, kommer det fra et system som har forandret seg siden sist. Øyet som vender tilbake til den samme overflaten, er i bane rundt den. Det det finner, er aldri helt det samme.
+
+--- EN ---
+The path a body traces around another under the sustained influence of mutual attraction — never quite closed, always slightly elliptical, continuously subject to the gravitational effects of every other body in the system. An orbit is not repetition but recurrence: each pass through the same approximate position arrives from a system that has changed since the last one. The eye that returns to the same surface is in orbit around it. What it finds is never identical.

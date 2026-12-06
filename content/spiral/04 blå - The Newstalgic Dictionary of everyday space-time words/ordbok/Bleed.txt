@@ -1,0 +1,13 @@
+tittel: Utfallende
+title: Bleed
+norsk: Utfallende
+ordklasse: substantiv / verb
+class: noun / verb
+kapittel: 7.1
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Tilstanden der noe går ut over rammen – strekker seg forbi den fastsatte grensen og ut i feltet rundt, uten en ren kant. Lyset fra en stjerne flyter ut i rommet uten en tydelig omkrets. Et bilde går ut til kanten av flaten, der skjæringen avgjør hva som blir igjen. Å være utfallende er å nekte rammen å være endelig. Det antyder at fantasien flyter over i virkeligheten: den designede verden som lekker forbi sin egen skjærelinje.
+
+--- EN ---
+The condition of exceeding the frame — of extending past the defined boundary into the surrounding field without a clean edge of termination. Light bleeds from a star into interplanetary space without a definable perimeter. An image bleeds to the edge of its surface, where cutting will decide what remains. To bleed is to refuse the frame as final. It suggests the spill of imagination into reality: the designed world leaking past its own cut line, matter and meaning refusing the trim.

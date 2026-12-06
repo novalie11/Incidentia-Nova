@@ -1,0 +1,13 @@
+tittel: Deklinasjon
+title: Declination
+norsk: Deklinasjon
+ordklasse: substantiv
+class: noun
+kapittel: 4.2
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Vinkelavstanden til et objekt over eller under et referanseplan – et mål på avvik fra det forventede vannrette. Å deklinere er også å skråne bort, å avvike, å falle i vinkel fra den forventede aksen. Deklinasjon er det presise navnet på hvor mye et legeme holder sin egen posisjon i stedet for den det er tildelt.
+
+--- EN ---
+The angular distance of an object above or below a reference plane — a measure of deviation from the expected horizontal. To decline is also to slope away, to deviate, to fall at an angle from the anticipated axis. Declination is the precise name for the degree to which a body holds its own position rather than the one assigned to it.

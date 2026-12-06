@@ -1,0 +1,13 @@
+tittel: Betrakte
+title: Consider
+norsk: Betrakte
+ordklasse: verb
+class: verb
+kapittel: 4.2
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Det engelske «consider» kommer fra latin con-sidus – med stjernene. Å tenke grundig over noe er, ved roten av ordet, å ta det inn under himmelen og sitte med det lenge nok til at lyset er nok til å lese i. Å betrakte er å drive en tålmodig astronomi av problemet.
+
+--- EN ---
+From the Latin con-sidus — with-the stars. To think carefully about something is, at the root of the word, to bring it under the sky, to sit with it long enough that the available light is sufficient to read by. To consider is to practice a patient astronomy of the problem.

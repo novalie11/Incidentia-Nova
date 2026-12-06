@@ -1,0 +1,13 @@
+tittel: Design
+title: Design
+norsk: Design
+ordklasse: verb / substantiv
+class: verb / noun
+kapittel: 7.3
+type: ord
+kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
+
+Fra latin designare – å avmerke, å peke ut, å skille ut innenfor et felt. Handlingen å rette oppmerksomheten mot et bestemt punkt i et udifferensiert synsfelt, og så ordne forholdene slik at punktet blir lesbart. Både en pekende gest og resultatet av den: det utpekte, nå skilt fra omgivelsene, nå tilgjengelig for lesning.
+
+--- EN ---
+From the Latin designare — to mark out, to indicate, to single out within a field. The act of directing attention toward a specific point within an undifferentiated visual field, and then arranging the conditions under which that point becomes legible. Both a gesture of pointing and the result of that gesture: the designated thing, now separated from its surroundings, now available for reading.
