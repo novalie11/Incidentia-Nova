@@ -1,9 +1,4 @@
 sted: Oslo
-tittel: Rust
-title: Rust
 kapittel: 5.3
 
-En lyktestolpe der malingen flasser av og rusten tar over – metall som sakte går tilbake til jord.
 
---- EN ---
-A lamppost where the paint peels away and rust takes over – metal slowly returning to earth.

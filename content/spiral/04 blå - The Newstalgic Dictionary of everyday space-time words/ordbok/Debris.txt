@@ -6,7 +6,7 @@ class: noun
 kapittel: 1.5
 type: ord
 
-Rusk, rester og bruddstykker etter noe som har gått i stykker. Forfallets restmateriale – og indeksens råmateriale.
+Rusk, rester og bruddstykker etter noe som har gått i stykker.
 
 --- EN ---
-Scattered remains and fragments of something broken. The residue of decay – and the raw material of the index.
+Scattered remains and fragments of something broken.

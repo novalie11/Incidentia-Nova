@@ -1,5 +1,3 @@
-tittel: Vingeklistremerke i forfall
-title: Wingsticker in decay
 år: 2025
 kapittel: 1.5
 

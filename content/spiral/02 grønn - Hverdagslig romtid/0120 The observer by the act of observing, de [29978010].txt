@@ -1,5 +1,6 @@
-tittel: Observatøren bestemmer materien
-title: The observer determines matter
 kapittel: 4.1
 
+Gjennom selve observasjonshandlingen bestemmer observatøren materien. Kvantefysikken forklarer at fysiske hendelser bestemmes av metafysiske faktorer.
+
+--- EN ---
 The observer by the act of observing, determines matter. Quantum physics explains that physical events are determined by metaphyscal factors.

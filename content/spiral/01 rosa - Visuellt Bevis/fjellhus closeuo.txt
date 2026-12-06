@@ -1,5 +1,3 @@
-tittel: Fjellhus, nærbilde
-title: Fjellhus, close-up
 kapittel: 4.2
 sted: Fjellhus, Oslo
 

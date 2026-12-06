@@ -1,9 +1,4 @@
-tittel: Go Home i glitter
-title: Go Home in glitter
 år: 2024
 kapittel: 2.3
 
-Et Go Home-skilt trykt på glitterpapir.
 
---- EN ---
-A Go Home sign printed on glitter paper.

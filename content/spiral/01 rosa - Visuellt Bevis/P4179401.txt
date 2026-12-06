@@ -1,5 +1,3 @@
-tittel: Kollasj med sprekker
-title: Collage with cracks
 år: 2025
 kapittel: 7.1
 

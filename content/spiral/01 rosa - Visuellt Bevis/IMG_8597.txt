@@ -1,5 +1,3 @@
-tittel: Konowsgate 67b
-title: Konowsgate 67b
 år: 2026
 sted: Konows gate, Oslo
 kapittel: 3.2

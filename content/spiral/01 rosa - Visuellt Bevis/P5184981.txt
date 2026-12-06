@@ -1,9 +1,4 @@
-tittel: Lysvinger på fortauet
-title: Light wings on the pavement
 år: 2024
 kapittel: 6.2
 
-Sola tegner en vinge av lys på fortauet ved en søppelkasse.
 
---- EN ---
-The sun draws a wing of light on the pavement by a bin.

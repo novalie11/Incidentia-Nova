@@ -1,5 +1,3 @@
-tittel: Paradise
-title: Paradise
 år: 2024
 kapittel: 6.2
 sted: Den Haag

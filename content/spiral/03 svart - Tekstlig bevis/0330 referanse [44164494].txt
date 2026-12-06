@@ -2,7 +2,4 @@ tittel: Norsk etymologisk ordbok: metafysikk
 title: Norwegian etymological dictionary: metaphysics
 kapittel: 4.1
 
-Oppslaget om metafysikk: det som kommer «etter fysikken».
 
---- EN ---
-The entry for metaphysics: what comes "after physics".

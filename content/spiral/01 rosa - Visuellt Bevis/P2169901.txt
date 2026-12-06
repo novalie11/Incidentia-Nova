@@ -1,5 +1,3 @@
-tittel: Liten stjerne
-title: Tiny star
 år: 2026
 kapittel: 4.2
 sted: KHiO

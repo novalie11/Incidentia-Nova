@@ -1,5 +1,3 @@
-tittel: Fuglebæsj
-title: Bird dropping
 kapittel: 1.3
 
 

@@ -1,10 +1,5 @@
-tittel: Plakat på mur
-title: Poster on a wall
 år: 2024
 kapittel: 2.4
 sted: Den Haag
 
-En plakat med et fotografi av en tagg, festet på en murvegg. Spist av en snegle
 
---- EN ---
-A poster with a photograph of a tag, fixed to a brick wall. Eaten by a snail.

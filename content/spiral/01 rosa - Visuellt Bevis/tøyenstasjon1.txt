@@ -1,9 +1,4 @@
 sted: Oslo
-tittel: Tøyen stasjon (I)
-title: Tøyen station (I)
 kapittel: 2.4
 
-Et tre sett gjennom det matte, ripete glasset på perrongen.
 
---- EN ---
-A tree seen through the frosted, scratched glass on the platform.

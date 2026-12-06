@@ -1,9 +1,4 @@
-tittel: Graffiti
-title: Graffiti
 år: 2024
 kapittel: 2.4
 
-En bygård dekket av graffiti og ord fra gulv til tak Huset er nå revet
 
---- EN ---
-An apartment block covered in graffiti and words from bottom to top. The building is now torn down.

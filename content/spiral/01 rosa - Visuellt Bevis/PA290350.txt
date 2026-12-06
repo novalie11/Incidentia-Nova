@@ -1,9 +1,4 @@
-tittel: Oransje pil
-title: Orange arrow
 år: 2026
 kapittel: 5.2
 
-Et oransje omkjøringsskilt dekket av gule høstblader.
 
---- EN ---
-An orange diversion sign covered in yellow autumn leaves.

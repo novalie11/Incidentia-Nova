@@ -6,7 +6,7 @@ class: noun
 kapittel: 3.2
 type: ord
 
-Mikhail Bakhtins begrep for hvordan tid og rom smelter sammen i en fortelling: veien, terskelen, salongen. Steder som bærer sin egen tid.
+Mikhail Bakhtins begrep for hvordan tid og rom smelter sammen i en fortelling.
 
 --- EN ---
-Mikhail Bakhtin's term for how time and space fuse in a narrative: the road, the threshold, the salon. Places that carry their own time.
+Mikhail Bakhtin's term for how time and space fuse in a narrative.

@@ -1,9 +1,4 @@
-tittel: En (II)
-title: En (II)
 år: 2026
 kapittel: 1.1
 
-Sprekkene på skiltet greiner seg som torner.
 
---- EN ---
-The cracks on the sign branch out like thorns.

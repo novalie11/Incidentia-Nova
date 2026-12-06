@@ -1,9 +1,4 @@
-tittel: Hologram tett på (I)
-title: Hologram up close (I)
 år: 2024
 kapittel: 6.1
 
-Regnbuefargene i et hologram, så nært at det blir prikker.
 
---- EN ---
-The rainbow colours of a hologram, so close they become dots.

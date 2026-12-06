@@ -1,5 +1,3 @@
-tittel: Skygger på stien (III)
-title: Shadows on the path (III)
 år: 2024
 kapittel: 2.3
 

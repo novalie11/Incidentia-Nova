@@ -1,8 +1,3 @@
-tittel: Haringkade
-title: Haringkade
 kapittel: 6.2
 
-En side fra et arbeidsdokument: et busskur der mønsteret på glasset kaster skygger på bakken.
 
---- EN ---
-A page from a working document: a bus shelter where the pattern on the glass casts shadows on the ground.

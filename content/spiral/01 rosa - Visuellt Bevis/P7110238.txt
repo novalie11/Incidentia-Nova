@@ -1,9 +1,4 @@
-tittel: En (I)
-title: En (I)
 år: 2026
 kapittel: 1.1
 
-Et skilt der malingen har sprukket i rødt, blått og hvitt.
 
---- EN ---
-A sign where the paint has cracked into red, blue and white.

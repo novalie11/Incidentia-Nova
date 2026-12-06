@@ -1,5 +1,3 @@
-tittel: Asfaltkrakelering (II)
-title: Asphalt crackle (II)
 kapittel: 1.1
 
 

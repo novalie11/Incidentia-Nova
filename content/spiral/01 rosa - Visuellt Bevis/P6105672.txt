@@ -1,9 +1,4 @@
-tittel: Øyemønster
-title: Eye pattern
 år: 2024
 kapittel: 7.1
 
-Et ark med rosa øyne trykt om og om igjen.
 
---- EN ---
-A sheet with pink eyes printed over and over.

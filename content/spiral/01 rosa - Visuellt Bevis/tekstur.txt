@@ -1,8 +1,3 @@
-tittel: Tekstur
-title: Texture
 kapittel: 5.3
 
-En betongmur der kalk har tegnet hvite linjer, med høstløv nedenfor.
 
---- EN ---
-A concrete wall where lime has drawn white lines, with autumn leaves below.

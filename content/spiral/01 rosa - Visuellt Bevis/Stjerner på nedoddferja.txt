@@ -1,8 +1,3 @@
-tittel: Stjerner på fergen
-title: Stars on the ferry
 kapittel: 4.2
 
-Røde stjerner på en stripe ombord på en ferge, halvveis slitt bort.
 
---- EN ---
-Red stars on a stripe aboard a ferry, half worn away.

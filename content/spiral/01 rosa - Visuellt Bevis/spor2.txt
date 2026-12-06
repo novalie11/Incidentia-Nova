@@ -1,8 +1,3 @@
-tittel: Spor
-title: Trace
 kapittel: 1.1
 
-Et merke etter et støt i en hvit flate – sporet etter noe som har skjedd.
 
---- EN ---
-A mark left by an impact on a white surface – the trace of something that happened.

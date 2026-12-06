@@ -1,5 +1,3 @@
-tittel: Haglöfs
-title: Haglöfs
 kapittel: 5.2
 
 Små insekter som har landet på en svart jakke med logo.

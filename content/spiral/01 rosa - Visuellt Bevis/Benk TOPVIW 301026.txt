@@ -1,5 +1,3 @@
-tittel: Benken ovenfra
-title: The bench from above
 kapittel: 5.3
 
 

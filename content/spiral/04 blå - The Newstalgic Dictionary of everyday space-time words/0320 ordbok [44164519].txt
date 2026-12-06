@@ -2,7 +2,4 @@ tittel: Ordbok: fortuna
 title: Dictionary: fortuna
 kapittel: 8.3
 
-Fortuna, lykkens gudinne, og ordet «forvandle».
 
---- EN ---
-Fortuna, the goddess of luck, and the word "forvandle" (transform).

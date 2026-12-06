@@ -1,9 +1,4 @@
-tittel: Stjernetape (I)
-title: Star tape (I)
 år: 2024
 kapittel: 6.1
 
-Hologramstjerner viklet rundt et sort rør.
 
---- EN ---
-Holographic stars wrapped around a black pipe.

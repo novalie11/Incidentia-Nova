@@ -1,6 +1,4 @@
 sted: Oslo
-tittel: Svingen (I)
-title: The bend (I)
 kapittel: 2.3
 
 

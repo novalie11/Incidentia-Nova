@@ -6,7 +6,7 @@ class: noun
 kapittel: 7.3
 type: ord
 
-Troen på at alt kan designes bort: at hvert problem har en løsning, at det nye alltid er bedre, og at et ferdig produkt forblir ferdig. Designerpositivismen ser bort fra tiden, slitasjen og tilfeldighetene. Her stilles den på prøve av rusten, sprekkene og mosen – naturens eget redesign, som fortsetter der designeren slapp.
+Troen på at design alltid løser problemer og gjør verden bedre. Et begrep å stille spørsmål ved: hva skjer med det designede når tiden tar over?
 
 --- EN ---
-The belief that everything can be designed away: that every problem has a solution, that the new is always better, and that a finished product stays finished. Designer positivism looks away from time, wear and chance. Here it is put to the test by the rust, the cracks and the moss – nature's own redesign, which carries on where the designer let go.
+The belief that design always solves problems and makes the world better. A notion to question: what happens to the designed when time takes over?

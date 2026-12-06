@@ -1,9 +1,4 @@
-tittel: Pote bak glass
-title: Paw behind glass
 år: 2026
 kapittel: 5.1
 
-Et poteavtrykk sett gjennom vått glass.
 
---- EN ---
-A paw print seen through wet glass.

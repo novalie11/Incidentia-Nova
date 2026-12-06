@@ -1,9 +1,4 @@
-tittel: Stjerner gjennom vinduet
-title: Stars through the window
 kapittel: 4.2
 sted: Nesoddferja
 
-En rad røde stjerner på en stripe.
 
---- EN ---
-A row of red stars on a stripe.

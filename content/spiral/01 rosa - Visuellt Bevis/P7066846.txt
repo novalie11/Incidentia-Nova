@@ -1,10 +1,5 @@
-tittel: Solnedgang (I)
-title: Sunset (I)
 år: 2024
 kapittel: 5.2
 sted: Haringkade 125
 
-Mørke skyer over en glødende horisont.
 
---- EN ---
-Dark clouds above a glowing horizon.

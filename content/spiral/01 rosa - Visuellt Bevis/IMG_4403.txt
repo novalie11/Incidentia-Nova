@@ -1,5 +1,3 @@
-tittel: Riper i mørket
-title: Scratches in the dark
 år: 2025
 kapittel: 1.5
 

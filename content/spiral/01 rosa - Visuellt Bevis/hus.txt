@@ -1,6 +1,4 @@
 sted: Oslo
-tittel: Huset med graffiti
-title: The house with graffiti
 kapittel: 2.4
 
 

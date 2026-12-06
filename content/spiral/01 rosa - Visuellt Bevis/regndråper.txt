@@ -1,9 +1,4 @@
 sted: Oslo
-tittel: Regndråper
-title: Raindrops
 kapittel: 5.1
 
-Dråper på en grå flate, tett i tett, som et kart over en byge.
 
---- EN ---
-Drops on a grey surface, packed close together, like a map of a shower.

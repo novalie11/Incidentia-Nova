@@ -1,5 +1,3 @@
-tittel: Fjellhus
-title: Fjellhus
 kapittel: 4.2
 sted: Fjellhus, Oslo
 

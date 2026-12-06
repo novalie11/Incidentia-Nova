@@ -2,7 +2,4 @@ tittel: Norsk etymologisk ordbok: stjerne
 title: Norwegian etymological dictionary: star
 kapittel: 4.2
 
-Oppslaget «stjerne»: et fjernt himmellegeme som er synlig som en lysende prikk.
 
---- EN ---
-The entry "stjerne" (star): a distant celestial body visible as a shining dot.

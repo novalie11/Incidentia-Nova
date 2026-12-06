@@ -1,9 +1,4 @@
-tittel: Øyne på stolpen
-title: Eyes on the post
 år: 2024
 kapittel: 2.4
 
-Et lite klistremerke med øyne på en stolpe om natta.
 
---- EN ---
-A small sticker with eyes on a post at night.

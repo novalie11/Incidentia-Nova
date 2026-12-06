@@ -6,7 +6,7 @@ class: adjective
 kapittel: 2.4
 type: ord
 
-Bokstavelig: utenfor det ordinære. I denne indeksen: det ekstra som skjuler seg i det ordinære – det man bare ser når man stopper opp.
+Utenfor det ordinære. I denne indeksen: det ekstra som skjuler seg i det ordinære.
 
 --- EN ---
-Literally: outside the ordinary. In this index: the extra hidden inside the ordinary – visible only when you stop and look.
+Outside the ordinary. In this index: the extra hidden inside the ordinary.

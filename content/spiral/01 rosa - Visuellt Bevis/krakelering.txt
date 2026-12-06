@@ -1,9 +1,4 @@
-tittel: Krakelering
-title: Crackle
 kapittel: 1.1
 sted: Tollbugata
 
-Hvite riper og sprekker på blå duk.
 
---- EN ---
-White scratches and cracks on blue PVC banner

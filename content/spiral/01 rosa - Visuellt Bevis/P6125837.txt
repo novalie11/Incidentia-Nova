@@ -1,9 +1,4 @@
-tittel: Stjernetape (II)
-title: Star tape (II)
 år: 2024
 kapittel: 6.1
 
-Stjernetapen i dagslys.
 
---- EN ---
-The star tape in daylight.

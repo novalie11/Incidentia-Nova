@@ -6,7 +6,7 @@ class: noun
 kapittel: 7.2
 type: ord
 
-Fra latin index, «pekefinger». En liste som peker videre til det den viser til. Hos Charles S. Peirce er en indeks et tegn som henger fysisk sammen med det det viser til – et fotavtrykk, en skygge, en sprekk. NOVA COSMOGRAFIA er en indeks: hvert element peker mot et sted, en tid eller en tekst.
+Fra latin index, «pekefinger». En liste som peker videre til det den viser til.
 
 --- EN ---
-From the Latin index, 'forefinger'. A list that points onward to what it refers to. For Charles S. Peirce an index is a sign physically connected to what it signifies – a footprint, a shadow, a crack. NOVA COSMOGRAFIA is an index: every element points to a place, a time or a text.
+From the Latin index, ‘index finger'. A list that points onward to what it refers to.

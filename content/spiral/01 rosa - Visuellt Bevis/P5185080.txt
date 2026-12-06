@@ -1,9 +1,4 @@
-tittel: Lysvinger på muren (I)
-title: Light wings on the wall (I)
 år: 2024
 kapittel: 6.2
 
-En vinge av lys mellom løvskygger på en betongmur.
 
---- EN ---
-A wing of light among leaf shadows on a concrete wall.

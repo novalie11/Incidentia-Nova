@@ -1,8 +1,8 @@
-tittel: Grenseobjekt
-title: Boundary object
 kapittel: 7.3
+tittel: Notater
+title: Notes
 
 As a boundary object, something that cross over. What happens? 
 Existing in multiple fields.
 Lands that are conquered. 
-The bounary, place. Objects as a delraration. Objects can be disputed.
+The boundary, place. Objects as a declaration. Objects can be disputed.

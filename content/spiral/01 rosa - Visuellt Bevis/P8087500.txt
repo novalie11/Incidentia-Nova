@@ -1,9 +1,4 @@
-tittel: Skygger på stien (II)
-title: Shadows on the path (II)
 år: 2024
 kapittel: 6.2
 
-Skyggene og lyset danner et mønster på asfalten.
 
---- EN ---
-The shadows and light form a pattern on the asphalt.

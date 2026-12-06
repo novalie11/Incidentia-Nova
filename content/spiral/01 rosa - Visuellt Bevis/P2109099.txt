@@ -1,5 +1,3 @@
-tittel: Lys i T-banevognen
-title: Light in the metro car
 år: 2025
 kapittel: 6.2
 

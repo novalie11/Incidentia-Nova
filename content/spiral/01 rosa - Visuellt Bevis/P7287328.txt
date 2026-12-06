@@ -1,9 +1,4 @@
-tittel: Kumlokk med St. Halvard
-title: Manhole cover with Saint Halvard
 år: 2024
 kapittel: 8.2
 
-Et kumlokk med en figur i midten, glitrende i mørket.
 
---- EN ---
-A manhole cover with a figure in the middle, glittering in the dark.

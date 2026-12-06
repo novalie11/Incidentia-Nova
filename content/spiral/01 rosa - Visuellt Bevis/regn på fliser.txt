@@ -1,9 +1,4 @@
 sted: Den Haag
-tittel: Regn på fliser
-title: Rain on paving stones
 kapittel: 5.1
 
-Fliser som tørker ujevnt etter regn: hver stein får sitt eget mønster av mørke og lyse flekker.
 
---- EN ---
-Paving stones drying unevenly after rain: each stone gets its own pattern of dark and light patches.

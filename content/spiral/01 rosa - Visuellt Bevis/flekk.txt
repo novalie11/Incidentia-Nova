@@ -1,5 +1,3 @@
-tittel: Flekk
-title: Stain
 kapittel: 1.3
 
 

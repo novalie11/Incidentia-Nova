@@ -1,5 +1,3 @@
-tittel: Lav på bokstavene (II)
-title: Lichen on the letters (II)
 år: 2024
 kapittel: 5.3
 sted: Den Haag

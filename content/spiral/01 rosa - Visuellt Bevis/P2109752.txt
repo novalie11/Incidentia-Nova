@@ -1,5 +1,3 @@
-tittel: Krystallkule
-title: Krystallkule
 år: 2026
 kapittel: 8.2
 

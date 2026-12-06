@@ -1,10 +1,5 @@
-tittel: Forvitret skilt (I)
-title: Weathered sign (I)
 år: 2026
 kapittel: 5.3
 sted: Konows gate, Oslo
 
 
-
---- EN ---
-Lichen and weathering draw a map in the red and white of a sign.

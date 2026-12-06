@@ -1,9 +1,4 @@
-tittel: Stjernetape i forfall
-title: Star tape in decay
 år: 2024
 kapittel: 1.5
 
-Stjernetape som har begynt å flasse av.
 
---- EN ---
-Star tape that has started to peel off.

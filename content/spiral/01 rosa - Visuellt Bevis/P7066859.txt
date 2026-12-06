@@ -1,10 +1,5 @@
-tittel: Rosa skyer (II)
-title: Pink clouds (II)
 år: 2024
 kapittel: 5.1
 sted: Haringkade 125
 
-Skyer som farges rosa i skumringen.
 
---- EN ---
-Clouds turning pink at dusk.

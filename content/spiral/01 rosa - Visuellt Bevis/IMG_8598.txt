@@ -1,10 +1,5 @@
-tittel: Rød og hvit
-title: Red and white
 kapittel: 1.2
 sted: Konows gate, Oslo
 år: 2026
 
 
-
---- EN ---
-A sign whose red paint is weathering into lichen and spots.

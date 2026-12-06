@@ -1,9 +1,4 @@
-tittel: Avflasset maling
-title: Peeling paint
 år: 2026
 kapittel: 1.1
 
-Maling som har sprukket og løftet seg, med lav i sprekkene.
 
---- EN ---
-Paint that has cracked and lifted, with lichen in the cracks.

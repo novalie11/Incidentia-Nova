@@ -1,5 +1,3 @@
-tittel: Øyne
-title: Eyes
 kapittel: 7.1
 
 

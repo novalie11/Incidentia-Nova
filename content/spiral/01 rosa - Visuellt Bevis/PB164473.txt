@@ -1,5 +1,3 @@
-tittel: Allé i svart-hvitt
-title: Avenue in black and white
 år: 2026
 kapittel: 2.3
 

@@ -1,10 +1,5 @@
-tittel: Hjertet på veggen
-title: The heart on the wall
 år: 2025
 kapittel: 2.4
 sted: Lofsrud Skole
 
-Et rødt hjerte tegnet på en vegg, krysset over med svart.
 
---- EN ---
-A red heart drawn on a wall, crossed out in black.

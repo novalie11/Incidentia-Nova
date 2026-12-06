@@ -1,9 +1,4 @@
-tittel: Go Home i rosa
-title: Go Home in pink
 år: 2024
 kapittel: 2.3
 
-Go Home-skiltet trykt i rosa.
 
---- EN ---
-The Go Home sign printed in pink.

@@ -1,10 +1,5 @@
-tittel: Skyer (V)
-title: Clouds (V)
 år: 2024
 kapittel: 5.1
 sted: Haringkade 125
 
-Skyer i lag på lag, med en liten fugl.
 
---- EN ---
-Clouds in layer upon layer, with a small bird.

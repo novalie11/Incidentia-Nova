@@ -1,5 +1,3 @@
-tittel: Skygger på stien (I)
-title: Shadows on the path (I)
 år: 2024
 kapittel: 2.3
 

@@ -1,5 +1,3 @@
-tittel: Sprekk
-title: Crack
 kapittel: 1.1
 
 

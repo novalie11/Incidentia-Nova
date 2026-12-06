@@ -1,8 +1,3 @@
-tittel: Snø på kumlokk
-title: Snow on a manhole cover
 kapittel: 5.1
 
-Snøen har smeltet i mønsteret på et kumlokk, så det tegner et ansikt.
 
---- EN ---
-Snow has melted in the pattern of a manhole cover so that it draws a face.

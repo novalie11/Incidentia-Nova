@@ -1,9 +1,4 @@
-tittel: Decay Decor i bladet
-title: Decay Decor in the magazine
 år: 2024
 kapittel: 7.2
 
-Et oppslag i et blad med et bilde av sprekker og en Decay Decor-side.
 
---- EN ---
-A magazine spread with a picture of cracks and a Decay Decor page.

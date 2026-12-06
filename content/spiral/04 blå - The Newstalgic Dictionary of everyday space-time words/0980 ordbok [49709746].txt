@@ -1,8 +1,3 @@
-tittel: Engel
-title: Angel
 kapittel: 8.2
 
-Hvite vinger og en glorie på svart bakgrunn.
 
---- EN ---
-White wings and a halo on a black background.

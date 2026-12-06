@@ -1,5 +1,3 @@
-tittel: Graffitifjerner (I)
-title: Graffiti remover (I)
 kapittel: 1.2
 
 Rosa væske fra graffitifjerning har rent ned i rennesteinen og speiler trærne.

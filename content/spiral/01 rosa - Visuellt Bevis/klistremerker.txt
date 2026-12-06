@@ -1,8 +1,3 @@
-tittel: Klistremerker
-title: Stickers
 kapittel: 2.4
 
-Lag på lag med revne klistremerker og teip på et metallskap.
 
---- EN ---
-Layer upon layer of torn stickers and tape on a metal cabinet.

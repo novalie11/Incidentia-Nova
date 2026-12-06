@@ -1,5 +1,3 @@
-tittel: Regndråper på glass
-title: Raindrops on glass
 kapittel: 5.1
 
 
