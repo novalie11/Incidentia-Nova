@@ -2497,3 +2497,7 @@ html.theme-dark { color-scheme: dark; }
   font-size: 1.08em !important;
   line-height: 1.45 !important;
 }
+
+/* if a part of the site runs into an error: a calm note instead of an empty page */
+.error-note { position: fixed; z-index: 60; left: 50%; top: 40%; transform: translate(-50%, -50%); padding: 18px 20px; background: #fff; border: 1px solid #000; text-align: center; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.error-note p { margin: 0 0 10px; }

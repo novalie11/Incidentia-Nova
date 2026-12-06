@@ -140,7 +140,8 @@ export function useOrder(items) {
   }, [ids.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const byId = Object.fromEntries(items.map((i) => [i.id, i]));
-  const ordered = order.map((id) => byId[id]);
+  // an id that no longer exists is skipped, a new element is added at the end: the list never holds a hole
+  const ordered = normaliseOrder(order, ids).map((id) => byId[id]).filter(Boolean);
   const isCustom = order.some((id, i) => id !== ids[i]);
   return { ordered, move, reset, isCustom };
 }

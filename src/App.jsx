@@ -20,6 +20,7 @@ import Landing from './components/Landing.jsx';
 import Spiral from './components/Spiral.jsx';
 import Inspector from './components/Inspector.jsx';
 import Footer from './components/Footer.jsx';
+import ErrorBoundary from './components/ErrorBoundary.jsx';
 import { FilmBar } from './components/Film.jsx';
 import Information from './pages/Information.jsx';
 import Dictionary from './pages/Dictionary.jsx';
@@ -97,6 +98,7 @@ export default function App() {
 
   return (
     <>
+      <ErrorBoundary name="spiral">
       <Spiral
         active={route.view === 'spiral' || isLanding}
         inspectorOpen={route.view === 'spiral' && Boolean(selected)}
@@ -108,7 +110,9 @@ export default function App() {
         onResetOrder={order.isCustom ? order.reset : null}
         onBackground={closeAsset}
       />
+      </ErrorBoundary>
       {/* «Mitt stjernesystem»: the visitor's own spiral of starred blocks, which they can rearrange */}
+      <ErrorBoundary name="stars">
       <Spiral
         active={isStars}
         inspectorOpen={isStars && Boolean(selected)}
@@ -129,9 +133,12 @@ export default function App() {
         onBackground={closeAsset}
         side={<StarsPanel lang={lang} items={starItems} compact={vp.w < 900} onClearSizes={() => { starSizes.reset(); starPlaces.reset(); starLayers.reset(); }} onTidy={starPlaces.any ? starPlaces.reset : null} toolsOn={starTools} onToggleTools={toggleStarTools} onShuffle={() => { stars.shuffle(); starPlaces.reset(); starPlaces.remix(); starSizes.randomize(stars.ids); }} />}
       />
+      </ErrorBoundary>
+      <ErrorBoundary name="inspector" resetKey={selected?.id || 'none'}>
       <Inspector item={selected} items={list} lang={lang} setLang={setLang} onClose={closeAsset} onNavigate={openAsset} />
-      {Page && <Page key={route.view} lang={lang} selectedId={isDict ? selected?.id : null} onBackground={isDict && selected ? closeAsset : null} />}
-      {!isLanding && <FilmBar lang={lang} />}
+      </ErrorBoundary>
+      {Page && <ErrorBoundary name="page" key={route.view}><Page key={route.view} lang={lang} selectedId={isDict ? selected?.id : null} onBackground={isDict && selected ? closeAsset : null} /></ErrorBoundary>}
+      {!isLanding && <ErrorBoundary name="film" silent><FilmBar lang={lang} /></ErrorBoundary>}
       <Footer current={isLanding ? 'spiral' : route.view === 'memorabilia' ? 'blog' : route.view} lang={lang} setLang={setLang} starCount={starItems.length} />
       {isLanding && <Landing lang={lang} onEnter={() => navigate('/spiral')} />}
     </>

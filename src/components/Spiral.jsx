@@ -59,6 +59,7 @@ const COLORS = { stroke: '#000000', target: '#0011FF', marker: '#FF0000' };
 
 /** Stable pseudo-random size factor per item (same item → same size), unless the item sets its own `scale`. */
 function sizeFactor(item) {
+  if (!item) return 1;
   if (item.scale) return item.scale;
   let h = 2166136261;
   for (let i = 0; i < item.id.length; i++) h = Math.imul(h ^ item.id.charCodeAt(i), 16777619);
