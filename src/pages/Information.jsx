@@ -1,5 +1,6 @@
 import { information as c } from '../data/siteContent.js';
 import { chapters } from '../data/loadContent.js';
+import ContactForm from '../components/ContactForm.jsx';
 import { archiveItems, BANDS } from '../data/archiveItems.js';
 
 /** What each colour on the spiral stands for (keyed by the colour of its folder in content/spiral). */
@@ -119,6 +120,7 @@ export default function Information({ lang }) {
                 </div>
               ))}
             </dl>
+            <ContactForm lang={lang} />
           </div>
 
           <div className="panel">

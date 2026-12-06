@@ -2448,3 +2448,19 @@ html.theme-dark { color-scheme: dark; }
 /* the moon and the star on the other pages: in the same top right corner */
 .theme-btns--page { position: absolute; top: 22px; right: 26px; z-index: 5; margin: 0 !important; }
 @media (max-width: 760px) { .theme-btns--page { top: 10px; right: 8px; flex-direction: column; } }
+
+/* the contact form on the information page */
+.contact-form { display: grid; gap: 10px; margin-top: 16px; }
+.contact-form label { display: grid; gap: 3px; }
+.contact-form label span { font-size: 13px; color: rgba(0, 0, 0, 0.64); }
+.contact-form input, .contact-form textarea {
+  font: inherit; font-size: 15px; padding: 7px 9px;
+  border: 1px solid #000; border-radius: 0; background: #fff; color: #000;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+}
+.contact-form textarea { resize: vertical; min-height: 110px; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid #FF00B3; outline-offset: 0; }
+.contact-form .btn { justify-self: start; }
+.contact-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.contact-form__note, .contact-form__done { margin: 0; font-size: 14px; }
+.contact-form__done { margin-top: 16px; color: #FF00B3; }

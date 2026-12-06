@@ -3,6 +3,7 @@ import { archiveItems, BANDS, TYPE_LABELS } from '../data/archiveItems.js';
 import { t, tx, locale } from '../i18n.js';
 import { useStars } from '../lib/hooks.js';
 import AssetView from './AssetView.jsx';
+import { RichCredit } from '../lib/credit.jsx';
 import PlaceLink from './PlaceLink.jsx';
 import StarIcon, { StarToggle } from './StarIcon.jsx';
 
@@ -142,7 +143,7 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
 
           {shown.credit && (
             <p className="inspector__credit mono">
-              {lang === 'no' ? 'Kilde' : 'Source'}: {shown.credit}
+              {lang === 'no' ? 'Kilde' : 'Source'}: <RichCredit text={shown.credit} />
             </p>
           )}
 

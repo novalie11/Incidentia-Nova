@@ -43,7 +43,6 @@ export const information = {
       { no: 'Piltastene → og ← går til neste og forrige element.', en: 'The arrow keys → and ← go to the next and previous element.' },
       { no: 'Hold musen over et element for å se det større.', en: 'Hover over an element to see it larger.' },
       { no: 'Klikk på et element for å åpne det i sidepanelet, med beskrivelse, kilde og sted.', en: 'Click an element to open it in the side panel, with its description, source and place.' },
-      { no: 'Har et bilde et sted (⌖), kan du åpne det i kart-appen din og finne stedet i virkeligheten.', en: 'If an image has a place (⌖), you can open it in your map app and find the spot in real life.' },
       { no: 'Gi elementer en stjerne – de samles i din egen spiral under «Stjerner». Der kan du dra dem i ny rekkefølge, gjøre dem større eller mindre med + og −, og lagre spiralen som bilde.', en: 'Give elements a star – they gather in a spiral of your own under «Stars». There you can drag them into a new order, make them bigger or smaller with + and −, and save the spiral as an image.' },
       { no: 'Knappen øverst til venstre viser eller skjuler fortellingen.', en: 'The button at the top left shows or hides the story.' },
       { no: 'Bytt mellom norsk og engelsk med NO / EN-knappen.', en: 'Switch between Norwegian and English with the NO / EN button.' },
@@ -52,7 +51,6 @@ export const information = {
   contact: {
     title: { no: 'Kontakt', en: 'Contact' },
     lines: [
-      { label: { no: 'E-post', en: 'Email' }, value: 'novamarialie11@gmail.com' },
       { label: { no: 'Instagram', en: 'Instagram' }, value: '@nova.lie.11' },
       { label: { no: 'Are.na', en: 'Are.na' }, value: 'Decay Decor', href: 'https://www.are.na/nova-lie/decay-decor' },
       { label: { no: 'Sted', en: 'Location' }, value: 'Oslo, Norge' },

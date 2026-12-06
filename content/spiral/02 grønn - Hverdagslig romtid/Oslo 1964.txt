@@ -2,4 +2,5 @@ kapittel: 2.4
 rekkefølge: 1
 størrelse: L
 lyd: ja
+kilde: [Jørgen Roos](https://oslofilmer.no/produsenter/jorgen-roos/) (regi), [Minerva Film AS](https://oslofilmer.no/produsenter/minerva-film-as/) / Oslo byarkiv
 lenke: https://www.youtube.com/watch?v=9Z_R0lpYpaI
