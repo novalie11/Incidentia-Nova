@@ -1,7 +1,5 @@
 tittel: Fibi
 title: Fibi
-år: 2024
-
 Verdens beste Fibi R.I.P beste lille vennen min <3
 
 --- EN ---
