@@ -2,7 +2,4 @@ tittel: Ordbok: transcendent
 title: Dictionary: transcendent
 kapittel: 4.1
 
-Transcendent: det som går ut over erfaringens område.
 
---- EN ---
-Transcendent: what goes beyond the realm of experience.

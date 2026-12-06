@@ -7,7 +7,4 @@ ordbok: Counterfactual history
 lenke: https://lokalhistoriewiki.no/wiki/Kontrafaktisk_historie
 kapittel: 3.2
 
-Historie fortalt som «hva om?» – hvordan verden kunne ha blitt hvis en hendelse hadde gått annerledes.
 
---- EN ---
-Counterfactual history: history told as "what if?" – how the world might have turned out had an event gone differently.

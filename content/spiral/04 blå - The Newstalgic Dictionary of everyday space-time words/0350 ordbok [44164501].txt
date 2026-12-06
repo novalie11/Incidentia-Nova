@@ -1,5 +1,3 @@
-tittel: Ordbok: under
-title: Dictionary: wonder
 kapittel: 8.2
 
 

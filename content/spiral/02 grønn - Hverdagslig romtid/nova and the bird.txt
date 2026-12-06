@@ -1,5 +1,6 @@
 tittel: Nova og fuglen
 title: Nova and the Bird
-kapittel: 4.3
+kilde: Emilie Korneliussen
+kapittel: 8.2
 
 

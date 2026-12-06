@@ -1,8 +1,3 @@
-tittel: Ordbok: vitalisme
-title: Dictionary: vitalism
 kapittel: 5.3
 
-Vitalisme: tanken om at det levende har en egen livskraft.
 
---- EN ---
-Vitalism: the idea that living things have a life force of their own.

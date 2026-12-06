@@ -1,2 +1,4 @@
 kapittel: 1.2
+størrelse: XL
+
 

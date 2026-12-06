@@ -1,8 +1,3 @@
-tittel: Ordbok: engel
-title: Dictionary: angel
 kapittel: 8.2
 
-«Engel» kommer av gresk «angelos», budbringer.
 
---- EN ---
-"Angel" comes from Greek "angelos", messenger.

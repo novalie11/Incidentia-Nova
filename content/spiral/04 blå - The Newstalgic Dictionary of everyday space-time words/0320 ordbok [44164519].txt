@@ -1,5 +1,3 @@
-tittel: Ordbok: fortuna
-title: Dictionary: fortuna
 kapittel: 8.3
 
 

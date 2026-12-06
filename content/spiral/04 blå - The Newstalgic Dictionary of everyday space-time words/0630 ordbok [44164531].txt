@@ -1,8 +1,3 @@
-tittel: Ordbok: emanasjon og empiri
-title: Dictionary: emanation and empiricism
 kapittel: 7.2
 
-Emanasjon – utstrømming – og empiri, kunnskap fra erfaring.
 
---- EN ---
-Emanation – flowing out – and empiricism, knowledge from experience.
