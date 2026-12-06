@@ -18,24 +18,19 @@ export const LANDING_VIDEO = landingVideoFromFolder || '';
 export const information = {
   kicker: { no: '01 — Informasjon', en: '01 — Information' },
   title: { no: 'INCIDENTIA NOVA', en: 'INCIDENTIA NOVA' },
-  subtitle: {
-    no: 'En levende indeks og en tegneplate: en kosmografi over vanlige ting.',
-    en: 'A living index and a drawing board: a cosmography of ordinary things.',
-  },
   // «Om INCIDENTIA NOVA»: plain { no, en } pairs are paragraphs; { kind } marks a heading, the quote, the pictures or the footnote
   about: [
-    { kind: 'heading', no: 'Om INCIDENTIA NOVA', en: 'About INCIDENTIA NOVA' },
     {
       no: 'Velkommen til dette virtuelle landskapet, «overfladisk» på skjerm. En total eksponering av mitt indre og ytre liv.',
       en: 'Welcome to this virtual landscape, «superficial» on screen. A total exposure of my inner and outer life.',
     },
     {
-      no: 'Graphic events, decay decor, bleak joys, vibrant matter etc. etc. The living and dead material that shape and actively contribute to the formation of the visual landscape.',
-      en: 'Graphic events, decay decor, bleak joys, vibrant matter etc. etc. The living and dead material that shape and actively contribute to the formation of the visual landscape.',
+      no: 'Graphic events, decay decor, bleak joys, vibrant matter etc. etc.',
+      en: 'Graphic events, decay decor, bleak joys, vibrant matter etc. etc.',
     },
     {
-      no: 'Jeg ble døpt Nova, som betyr ny på latin. En nominativ determinisme som har satt meg i retning av stjernehimmelen. Til dåpsgave fikk jeg en krystallkule, som foreldrene mine mente ville være godt for et barn: å se verden opp-ned. Å bli oppkalt Nova og få en krystallkule i dåpsgave har gjort mye med meg.',
-      en: 'I was christened Nova, which means new in Latin. A nominative determinism that has set me on course for the starry sky. As a christening gift I was given a crystal ball, which my parents thought would be good for a child: to see the world upside down. Being named Nova and given a crystal ball at my christening has done a lot to me.',
+      no: 'Jeg ble døpt Nova, som betyr ny på latin. En nominativ determinisme som har satt meg i retning av stjernehimmelen. Til dåpsgave fikk jeg en krystallkule, som foreldrene mine mente ville være godt for et barn: å se verden opp-ned.',
+      en: 'I was christened Nova, which means new in Latin. A nominative determinism that has set me on course for the starry sky. As a christening gift I was given a crystal ball, which my parents thought would be good for a child: to see the world upside down.',
     },
     {
       no: 'Incidentia er etymologisk en hendelse, at noe faller ned i hendene dine. Det er også begrepet for lys som treffer et materiale og endres på veien gjennom det, slik som i Snells lov. Mønstrene og hendelsene begynte jeg å legge merke til på alvor i Nederland, etter en søken etter naturen.',
@@ -68,12 +63,12 @@ export const information = {
     },
     { kind: 'pictures' },
     {
-      no: 'Dette er kroppslig (embodied) grafisk forskning, en etterforskning av virkeligheten, drømmeverdenen, nystalgien og fortidens spor. Synkroniteter, tilfeldigheter, byen, stjernene og plantene spiller alle en rolle i dette teateret. Syklusene, og en realisering av liv og død.',
+      no: 'Dette er kroppslig grafisk forskning, en etterforskning av virkeligheten, drømmeverdenen, nystalgien og fortidens spor. Synkroniteter, tilfeldigheter, byen, stjernene og plantene spiller alle en rolle i dette teateret. Syklusene, og en realisering av liv og død.',
       en: 'This is embodied graphic research, an investigation of reality, the dream world, newstalgia and the traces of the past. Synchronicities, coincidences, the city, the stars and the plants all play a part in this theatre. The cycles, and a realisation of life and death.',
     },
     {
-      no: 'Det er duket for en reise gjennom den kulturelle matematikkens visuelle økologi. Velkommen til dette digitale landskapet. Rull, sveip eller bruk piltastene for å finne ting og tang.',
-      en: 'The stage is set for a journey through the visual ecology of cultural mathematics. Welcome to this digital landscape. Scroll, swipe or use the arrow keys to find odds and ends.',
+      no: 'Velkommen til dette digitale landskapet. Rull, sveip eller bruk piltastene for å finne ting og tang.',
+      en: 'Welcome to this digital landscape. Scroll, swipe or use the arrow keys to find odds and ends.',
     },
     { kind: 'note', no: '* Min oversettelse.', en: '* My translation (here put back into English from my Norwegian).' },
   ],

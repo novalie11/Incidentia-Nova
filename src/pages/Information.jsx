@@ -45,7 +45,7 @@ export default function Information({ lang }) {
                 </div>
               );
             }
-            return <p key={i} className={i === 1 ? 'lede' : ''}>{tx(p, lang)}</p>;
+            return <p key={i} className={i === 0 ? 'lede' : ''}>{tx(p, lang)}</p>;
           })}
 
           {chapters.length > 0 && (
