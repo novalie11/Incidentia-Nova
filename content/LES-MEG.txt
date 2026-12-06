@@ -155,7 +155,6 @@ Uten video brukes det første bildet i mappen, som før.
 Skriv koordinatene øverst i tekstfilen ved siden av bildet, så kan de besøkende åpne stedet i kart-appen sin:
 
     sted: Grünerløkka, Oslo
-    koordinater: 59.9226, 10.7590
 
 • Koordinatene finner du i Apple Kart / Google Maps (høyreklikk eller hold inne på et punkt).
 • 65 bilder har allerede fått koordinater fra GPS-dataene i fotografiene dine.

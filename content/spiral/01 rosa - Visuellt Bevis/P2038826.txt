@@ -3,7 +3,6 @@ title: I come to learn
 år: 2025
 kapittel: 2.4
 sted: Lofsrud Skole
-koordinater: 59.84603853650223, 10.827931765919756
 
 Håndskrift på en mur: «Jeg kommer for å lære».
 

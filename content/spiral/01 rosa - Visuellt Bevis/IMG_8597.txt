@@ -1,7 +1,6 @@
 tittel: Konowsgate 67b
 title: Konowsgate 67b
 år: 2026
-koordinater: 59.90114, 10.78634
 sted: Konows gate, Oslo
 kapittel: 3.2
 

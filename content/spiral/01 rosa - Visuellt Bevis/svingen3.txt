@@ -1,4 +1,3 @@
-koordinater: 59.904239, 10.766742
 sted: Oslo
 tittel: Svingen (II)
 title: The bend (II)

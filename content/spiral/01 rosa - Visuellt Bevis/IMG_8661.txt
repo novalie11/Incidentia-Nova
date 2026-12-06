@@ -2,7 +2,6 @@ tittel: Krakelering i blått
 title: Crackle in blue
 kapittel: 1.1
 sted: Fjellhus, Oslo
-koordinater: 59.92091891187355, 10.825347883531514
 
 Blå vinyl som har sprukket i et fint nett av linjer.
 

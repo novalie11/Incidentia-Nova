@@ -1,4 +1,3 @@
-koordinater: 59.919206, 10.780606
 sted: Oslo
 tittel: Tøyen stasjon (II)
 title: Tøyen station (II)

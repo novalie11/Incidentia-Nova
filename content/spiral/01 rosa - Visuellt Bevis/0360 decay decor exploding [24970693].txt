@@ -1,6 +1,4 @@
-koordinater: 59.906303, 10.776011
 sted: Oslo
 kapittel: 1.3
-lenke: https://www.are.na/nova-lie/decay-decor
 
 

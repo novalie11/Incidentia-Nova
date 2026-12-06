@@ -3,7 +3,6 @@ title: Tiny star
 år: 2026
 kapittel: 4.2
 sted: KHiO
-koordinater: 59.92530629250786, 10.754610828888138
 
 En bitte liten stjerne på en blysats holdt mellom to fingre.
 

@@ -1,4 +1,3 @@
-koordinater: 59.905522, 10.809256
 sted: Oslo
 tittel: Kumlokk i ring
 title: Manhole cover in a ring

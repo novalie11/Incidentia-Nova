@@ -2,7 +2,6 @@ tittel: Walter Benjamin Passasjeverket (Das Passagen-Werk)
 kapittel: 7.2
 title: Walter Benjamin's The Arcades Project. (Das Passagen-Werk)
 sted: ILFR
-koordinater: 59.911241372203094, 10.729776583277946
 
 Skan
 

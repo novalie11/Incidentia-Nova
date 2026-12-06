@@ -1,4 +1,3 @@
-koordinater: 59.909897, 10.794839
 sted: Oslo
 tittel: Revet plakat
 title: Torn poster

@@ -1,7 +1,6 @@
 tittel: Klistremerke med sølv spraymaling
 år: 2025
 kapittel: 1.2
-koordinater: 59.911094447877204, 10.801222867818677
 
 Avtrykket etter et klistremerke med øyne.
 

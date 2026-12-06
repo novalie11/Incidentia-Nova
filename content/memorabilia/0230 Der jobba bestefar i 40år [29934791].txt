@@ -1,4 +1,3 @@
-koordinater: 59.96603279226447, 10.773029774500731
 tittel: Kåre Lie
 title: Kåre Lie
 

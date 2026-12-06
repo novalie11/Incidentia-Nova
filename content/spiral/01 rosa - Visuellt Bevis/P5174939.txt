@@ -3,7 +3,6 @@ title: Poster on a wall
 år: 2024
 kapittel: 2.4
 sted: Den Haag
-koordinater: 52.07364703348968, 4.316814754637713
 
 En plakat med et fotografi av en tagg, festet på en murvegg. Spist av en snegle
 

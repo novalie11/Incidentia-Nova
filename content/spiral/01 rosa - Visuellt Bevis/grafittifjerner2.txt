@@ -1,7 +1,6 @@
 tittel: Graffitifjerner (II)
 title: Graffiti remover (II)
 kapittel: 1.2
-koordinater: 59.90626289737858, 10.767997945059154
 
 Den rosa elven langs fortauskanten, sett fra en annen vinkel.
 

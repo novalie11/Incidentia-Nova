@@ -1,4 +1,3 @@
-koordinater: 52.102872, 4.284747
 sted: Den Haag
 tittel: Regn på fliser
 title: Rain on paving stones

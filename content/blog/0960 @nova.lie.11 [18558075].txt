@@ -1,6 +1,5 @@
 tittel: 11 ting du har til felles med naturen
 title: 11 things you have in common with nature
-koordinater: 52.081753, 4.319256
 sted: Den Haag
 
 

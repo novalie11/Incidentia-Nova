@@ -1,4 +1,3 @@
-koordinater: 59.915447, 10.708283
 sted: Oslo
 tittel: Rust
 title: Rust

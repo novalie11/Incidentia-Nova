@@ -2,7 +2,6 @@ tittel: Skriv tittelen på norsk her
 title: Write the English title here
 år: 2024
 sted: Oslo
-koordinater: 59.9139, 10.7522
 størrelse: M
 
 Her skriver du beskrivelsen på norsk.

@@ -1,4 +1,3 @@
-koordinater: 52.104606, 4.284517
 sted: Den Haag
 tittel: Kondensstriper over trærne
 title: Contrails above the trees

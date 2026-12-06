@@ -2,7 +2,6 @@ tittel: Rød og hvit
 title: Red and white
 kapittel: 1.2
 sted: Konows gate, Oslo
-koordinater: 59.90114, 10.78634
 år: 2026
 
 

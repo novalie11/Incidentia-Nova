@@ -1,7 +1,6 @@
 tittel: Forvitret skilt (I)
 title: Weathered sign (I)
 år: 2026
-koordinater: 59.90114, 10.78634
 kapittel: 5.3
 sted: Konows gate, Oslo
 

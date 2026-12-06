@@ -2,7 +2,6 @@ tittel: Arboglyf (II)
 title: Arboglyph (II)
 kapittel: 5.2
 sted: Vår Frelsers Gravlund
-koordinater: 59.92154906967991, 10.744101438946414
 
 Hjerter og navn risset inn i en trestamme, delvis dekket av mose.
 

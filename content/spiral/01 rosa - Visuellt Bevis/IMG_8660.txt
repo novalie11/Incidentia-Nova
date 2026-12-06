@@ -1,7 +1,6 @@
 tittel: Benken med fuglebæsj
 title: The bench with birdshit
 kapittel: 2.4
-koordinater: 59.90732161492087, 10.742246802307521
 
 En grønn parkbenk sprutet med fuglebæsj
 

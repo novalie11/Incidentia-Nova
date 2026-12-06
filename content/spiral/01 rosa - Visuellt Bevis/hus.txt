@@ -1,4 +1,3 @@
-koordinater: 59.906911, 10.768069
 sted: Oslo
 tittel: Huset med graffiti
 title: The house with graffiti

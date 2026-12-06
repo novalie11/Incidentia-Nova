@@ -2,7 +2,6 @@ tittel: Graffiti
 title: Graffiti
 år: 2024
 kapittel: 2.4
-koordinater: 59.91593421954552, 10.749027521999544
 
 En bygård dekket av graffiti og ord fra gulv til tak Huset er nå revet
 

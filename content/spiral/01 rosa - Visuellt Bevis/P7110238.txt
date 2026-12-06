@@ -2,7 +2,6 @@ tittel: En (I)
 title: En (I)
 år: 2026
 kapittel: 1.1
-koordinater: 59.89761019591655, 10.799477261479451
 
 Et skilt der malingen har sprukket i rødt, blått og hvitt.
 

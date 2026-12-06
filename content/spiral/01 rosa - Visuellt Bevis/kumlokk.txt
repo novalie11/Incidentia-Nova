@@ -1,7 +1,6 @@
 tittel: Kumlokk
 title: Manhole cover
 kapittel: 2.4
-koordinater: 59.90426512779617, 10.769735066793213
 
 Et kumlokk der mose har grodd i alle hullene.
 

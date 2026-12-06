@@ -1,4 +1,3 @@
-koordinater: 52.183833, 4.452331
 tittel: Klistremerker
 title: Stickers
 kapittel: 2.4

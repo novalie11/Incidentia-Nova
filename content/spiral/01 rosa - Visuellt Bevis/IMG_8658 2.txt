@@ -2,7 +2,6 @@ tittel: Stjerner gjennom vinduet
 title: Stars through the window
 kapittel: 4.2
 sted: Nesoddferja
-koordinater: 59.88404611543191, 10.669816155561282
 
 En rad røde stjerner på en stripe.
 

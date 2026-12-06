@@ -2,7 +2,6 @@ tittel: En (II)
 title: En (II)
 år: 2026
 kapittel: 1.1
-koordinater: 59.89761019591655, 10.799477261479451
 
 Sprekkene på skiltet greiner seg som torner.
 

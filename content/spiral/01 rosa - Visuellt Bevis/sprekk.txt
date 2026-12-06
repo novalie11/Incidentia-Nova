@@ -1,6 +1,5 @@
 tittel: Sprekk
 title: Crack
 kapittel: 1.1
-koordinater: 59.90322408488426, 10.770100989269602
 
 

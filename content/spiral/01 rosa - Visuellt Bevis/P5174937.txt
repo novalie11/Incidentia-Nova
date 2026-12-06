@@ -3,6 +3,5 @@ title: Paradise
 år: 2024
 kapittel: 6.2
 sted: Den Haag
-koordinater: 52.07364703348968, 4.316814754637713
 
 Bilde av et bilde på en klistremerke på en stolpe :)

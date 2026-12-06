@@ -2,7 +2,6 @@ tittel: Avflasset maling
 title: Peeling paint
 år: 2026
 kapittel: 1.1
-koordinater: 59.89761019591655, 10.799477261479451
 
 Maling som har sprukket og løftet seg, med lav i sprekkene.
 

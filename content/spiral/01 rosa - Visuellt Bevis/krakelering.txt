@@ -2,7 +2,6 @@ tittel: Krakelering
 title: Crackle
 kapittel: 1.1
 sted: Tollbugata
-koordinater: 59.90906121030673, 10.749451056094708
 
 Hvite riper og sprekker på blå duk.
 

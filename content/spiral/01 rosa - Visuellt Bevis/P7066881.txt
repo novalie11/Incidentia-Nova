@@ -3,7 +3,6 @@ title: Drops and stars (I)
 år: 2024
 kapittel: 6.1
 sted: Haringkade 125
-koordinater: 52.10470932124708, 4.284565591695247
 
 Dråper og små stjerner glitrer i blitslyset.
 

@@ -1,7 +1,6 @@
 tittel: Graffitifjerner (I)
 title: Graffiti remover (I)
 kapittel: 1.2
-koordinater: 59.90626289737858, 10.767997945059154
 
 Rosa væske fra graffitifjerning har rent ned i rennesteinen og speiler trærne.
 

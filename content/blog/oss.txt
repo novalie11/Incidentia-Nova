@@ -1,4 +1,3 @@
-koordinater: 59.906431, 10.767953
 sted: Oslo
 tittel: OSS
 title: OSS
