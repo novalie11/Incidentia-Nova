@@ -16,8 +16,44 @@ const loadImg = (src) =>
     img.src = src;
   });
 
+const isDark = () => document.documentElement.classList.contains('theme-dark');
+
+/** Dark mode: black lines in a drawing made in the page become white, as they look on screen. */
+function darkenSvg(clone) {
+  const BLACK = /^(#000|#000000|black|rgb\(0,\s*0,\s*0\))$/i;
+  const WHITE = /^(#fff|#ffffff|white|rgb\(255,\s*255,\s*255\))$/i;
+  clone.querySelectorAll('*').forEach((n) => {
+    ['fill', 'stroke', 'stop-color'].forEach((a) => {
+      const v = n.getAttribute(a);
+      if (!v) return;
+      if (BLACK.test(v.trim())) n.setAttribute(a, '#ffffff');
+      else if (WHITE.test(v.trim())) n.setAttribute(a, '#000000');
+    });
+  });
+}
+
+/** Dark mode: a dark drawing on a see-through background, turned light (the page does this with a CSS filter). */
+function inverted(img, w, h) {
+  const c = document.createElement('canvas');
+  c.width = Math.max(1, Math.round(w));
+  c.height = Math.max(1, Math.round(h));
+  const g = c.getContext('2d');
+  g.drawImage(img, 0, 0, c.width, c.height);
+  try {
+    const d = g.getImageData(0, 0, c.width, c.height);
+    for (let i = 0; i < d.data.length; i += 4) {
+      d.data[i] = 255 - d.data[i];
+      d.data[i + 1] = 255 - d.data[i + 1];
+      d.data[i + 2] = 255 - d.data[i + 2];
+    }
+    g.putImageData(d, 0, 0);
+  } catch { /* a picture that can't be read: drawn as it is */ }
+  return c;
+}
+
 function svgToImage(svg, scale = 1) {
   const clone = svg.cloneNode(true);
+  if (isDark()) darkenSvg(clone);
   clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
   const r = svg.getBoundingClientRect();
   // drawn at the picture's own resolution, so the lines stay sharp in large prints
@@ -141,7 +177,7 @@ async function draw(stage, { withBackground = true, type = 'image/jpeg', longSid
 
   // Background: the white drafting sheet
   if (withBackground) {
-    ctx.fillStyle = '#ffffff';
+    ctx.fillStyle = isDark() ? '#000000' : '#ffffff'; // the sheet as it looks now: white, or black in dark mode
     ctx.fillRect(0, 0, w, h);
     const grid = stage.querySelector('svg.drafting-grid');
     if (grid) {
@@ -179,7 +215,11 @@ async function draw(stage, { withBackground = true, type = 'image/jpeg', longSid
       const media = el.querySelector('img.asset-media, video.asset-media, .asset img:not(.star-icon), .asset video');
       if (media) {
         const r = media.getBoundingClientRect();
-        if (r.width > 0) ctx.drawImage(full.get(media) || media, r.left - x0, r.top - y0, r.width, r.height);
+        if (r.width > 0) {
+          const src = full.get(media) || media;
+          const light = isDark() && media.hasAttribute('data-art'); // drawn white in dark mode, as on the page
+          ctx.drawImage(light ? inverted(src, r.width * scale, r.height * scale) : src, r.left - x0, r.top - y0, r.width, r.height);
+        }
       } else {
         const box = el.querySelector('.asset-text') || el.querySelector('.asset');
         if (box) drawTextBox(ctx, box, x0, y0);
