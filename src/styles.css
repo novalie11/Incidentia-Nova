@@ -2486,3 +2486,14 @@ html.theme-dark { color-scheme: dark; }
 .subpage__title-logo { height: 1.15em; width: auto; display: block; }
 /* the about text: one size for all the paragraphs */
 .subpage--info .info-about p { font-size: inherit; }
+
+/* the quote on the information page: EB Garamond small caps instead of the slanted sans serif */
+.subpage--info .info-about__quote {
+  font-family: 'EB Garamond', Garamond, serif !important;
+  font-style: normal !important;
+  font-variant-caps: small-caps !important;
+  letter-spacing: 0.02em !important;
+  font-weight: 400 !important;
+  font-size: 1.08em !important;
+  line-height: 1.45 !important;
+}
