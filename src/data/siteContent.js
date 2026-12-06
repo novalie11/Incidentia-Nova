@@ -34,16 +34,12 @@ export const information = {
       en: 'I was named Nova, which means new in Latin. A nominative determinism that has set me on course for the starry sky. As a christening gift I was given a crystal ball, which my parents thought would be good for a child: to see the world upside down.',
     },
     {
-      no: 'Incidentia er etymologisk en hendelse, at noe faller ned i hendene dine. Det er også begrepet for lys som treffer et materiale og endres på veien gjennom det, slik som i Snells lov. Mønstrene og hendelsene begynte jeg å legge merke til på alvor i Nederland, etter en søken etter naturen.',
+      no: 'Incidentia er etymologisk en hendelse, at noe faller ned i hendene dine. Det er også begrepet for lys som treffer et materiale og endres på veien gjennom det, slik som i Snells lov. Mønstrene og hendelsene begynte jeg å legge merke til på alvor i Nederland, i en søken etter naturen.',
       en: 'Incidentia is, etymologically, an event: something falling into your hands. It is also the term for light that strikes a material and is changed on its way through it, as in Snell’s law. I began to notice the patterns and the events in earnest in the Netherlands, in a search for nature.',
     },
     {
-      no: 'Alle nye incidenter er av interesse i denne søken mot meningen med livet, og i betraktningen av illustrasjon og grafisk design i en bredere forstand. Mønstre og sammentreff møtes i virkeligheten og i drømmeverdenen. Et savn etter fortiden og en glede for nåtiden fører meg inn i nystalgiens verden, mot synkroniteter, byen og stjernene. Alt dette skjer i et multitemporalt teater, synlig i en parallakse med alle ting.',
-      en: 'Every new incident is of interest in this search for the meaning of life, and in thinking about illustration and graphic design in a wider sense. Patterns and coincidences meet in reality and in the dream world. A longing for the past and a joy in the present lead me into the world of newstalgia, towards synchronicities, the city and the stars. All of this takes place in a multitemporal theatre, visible in a parallax with all things.',
-    },
-    {
-      no: 'Kvantefysikkens kvaliteter spiller inn. I det vi ser noe, har vi endret det og satt igjen usynlige spor.',
-      en: 'The qualities of quantum physics come into play. The moment we see something, we have changed it and left invisible traces.',
+      no: 'Alle nye incidenter er av interesse i denne søken mot meningen med livet, og i betraktningen av illustrasjon og grafisk design i en bredere forstand. Sammentreff møtes i virkeligheten og i drømmeverdenen. Et savn etter fortiden og en glede for nåtiden fører meg inn i nystalgiens verden, mot synkronitetene. Alt dette skjer i et multitemporalt teater, synlig i en parallakse med alle ting. Kvantefysikkens kvaliteter spiller inn: i det vi ser noe, har vi endret det og satt igjen usynlige spor.',
+      en: 'Every new incident is of interest in this search for the meaning of life, and in thinking about illustration and graphic design in a wider sense. Coincidences meet in reality and in the dream world. A longing for the past and a joy in the present lead me into the world of newstalgia, towards the synchronicities. All of this takes place in a multitemporal theatre, visible in a parallax with all things. The qualities of quantum physics come into play: the moment we see something, we have changed it and left invisible traces.',
     },
     {
       no: 'Jeg ser på meg selv som en visuell detektiv, en kronoflaneuse som går gjennom byen og samler bevis: sprekker i asfalten, rust, klistremerker på trafikkskilt, vannskader.',
@@ -64,12 +60,12 @@ export const information = {
     },
     { kind: 'pictures' },
     {
-      no: 'Dette er kroppslig grafisk forskning, en etterforskning av virkeligheten, drømmeverdenen, nystalgien og fortidens spor. Synkroniteter, tilfeldigheter, byen, stjernene og plantene spiller alle en rolle i dette teateret. Syklusene, og en realisering av liv og død.',
-      en: 'This is embodied graphic research, an investigation of reality, the dream world, newstalgia and the traces of the past. Synchronicities, coincidences, the city, the stars and the plants all play a part in this theatre. The cycles, and a realisation of life and death.',
+      no: 'Dette er kroppslig grafisk forskning, en etterforskning av virkeligheten, nystalgien og fortidens spor. Tilfeldighetene, plantene og syklusene spiller alle en rolle i dette teateret, i en erkjennelse av liv og død.',
+      en: 'This is embodied graphic research, an investigation of reality, newstalgia and the traces of the past. Chance, the plants and the cycles all play a part in this theatre, in a recognition of life and death.',
     },
     {
-      no: 'Velkommen til dette digitale landskapet. Rull, sveip eller bruk piltastene for å finne ting og tang.',
-      en: 'Welcome to this digital landscape. Scroll, swipe or use the arrow keys to find odds and ends.',
+      no: 'Rull, sveip eller bruk piltastene for å finne ting og tang.',
+      en: 'Scroll, swipe or use the arrow keys to find odds and ends.',
     },
     { kind: 'note', no: '* Fra mitt essay «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026). Norsk oversettelse av meg.', en: '* From my essay «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026).' },
   ],
