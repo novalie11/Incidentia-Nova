@@ -5,7 +5,6 @@ ordklasse: verb / substantiv
 class: verb / noun
 kapittel: 7.3
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Fra latin designare – å avmerke, å peke ut, å skille ut innenfor et felt. Handlingen å rette oppmerksomheten mot et bestemt punkt i et udifferensiert synsfelt, og så ordne forholdene slik at punktet blir lesbart. Både en pekende gest og resultatet av den: det utpekte, nå skilt fra omgivelsene, nå tilgjengelig for lesning.
 

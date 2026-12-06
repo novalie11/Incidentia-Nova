@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 1.5
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Kosmologien som foregår i rennesteinen: i margene, kantene og mellomrommene, i det oversette og det som regnes som uverdig oppmerksomhet. Den spør hva som ville bli synlig om vi rettet en langeksponert oppmerksomhet – som Hubbles dype felt – mot hverdagens oversette overflater: en fuktflekk på en vegg, en revet plakat i tverrsnitt. Ikke for å forskjønne forfallet, men for å se det som er der.
 

@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 5.1
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Når materie går direkte fra fast form til damp uten å bli flytende først – en faseovergang som hopper over mellomleddet. Som bilde: bevegelsen fra én tilstand til en annen uten å gå gjennom det som vanligvis ville vært nødvendig. Det designede objektet som når sublimering, går fra det fysiske over i det kulturelle uten rest.
 

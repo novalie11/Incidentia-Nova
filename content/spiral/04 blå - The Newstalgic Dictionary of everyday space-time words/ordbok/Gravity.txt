@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 4.3
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Tiltrekningskraften mellom legemer med masse – det som trekker ting mot hverandre over avstand, holder systemer i forbindelse og får det spredte til å samle seg. I en komposisjon beskriver tyngdekraft hvordan ett element trekker i et annet: tyngden av en mørk masse i et hjørne, tiltrekningen til et ensomt element omgitt av luft, øyets ubønnhørlige tendens til å falle mot det tette.
 

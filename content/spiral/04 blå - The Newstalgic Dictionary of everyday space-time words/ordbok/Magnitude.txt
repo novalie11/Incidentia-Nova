@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 4.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Et logaritmisk mål på lysstyrke slik den oppfattes fra et bestemt ståsted. Magnitude er relasjonell – den beskriver ikke en absolutt egenskap ved objektet, men en oppfattet en, avhengig av avstanden og forholdene til den som ser. Skalaen går motsatt vei av det man tror: jo sterkere lys, jo lavere tall. Visuelt hierarki følger den samme logikken.
 

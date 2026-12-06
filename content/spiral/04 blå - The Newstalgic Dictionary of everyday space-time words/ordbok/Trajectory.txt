@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 2.1
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Veien et legeme tar gjennom et felt under påvirkning av alle kreftene som virker på det – startfart, tyngdekraft fra flere kilder, motstand fra mediet det beveger seg gjennom. En ferdsbane er resultatet av en pågående forhandling mellom kryssende krefter. Den kan ikke forutsies fullt ut fra utgangspunktet. Den kan bare kartlegges mens den tilbakelegges.
 

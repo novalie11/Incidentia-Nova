@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 2.3
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Når et mindre legeme passerer foran et større, og oppdages på dempingen det skaper, ikke ved at man ser selve legemet. Eksoplaneten er for liten og svak til å ses direkte; den kjennes på skyggen den kaster. En passasje gjør det usynlige synlig gjennom virkningen – gjennom forandringen den skaper i det som kan måles. Øyets ferd over en overflate setter et lignende spor.
 

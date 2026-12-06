@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 4.1
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Et område i rommet der en målbar tilstand – gravitasjonell, elektromagnetisk, perseptuell – er til stede i hvert punkt og virker på alt i det. Feltet er aldri tomt. Det er ladet med spenningen mellom alt det rommer og alt som grenser til det. Negativt rom er ikke fravær av felt. Det er feltet gjort synlig ved at objektene er tatt bort.
 

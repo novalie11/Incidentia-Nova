@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 7.3
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Elementet som løfter seg fra grunnen – som skiller seg ut fra det udifferensierte feltet gjennom kontrast, nærhet eller en betrakters rettede oppmerksomhet. Figurer finnes ikke uavhengig av grunner; de skapes av blikket i en bestemt retning med et bestemt instrument. Hver figur er en avgjørelse. Hvert stjernebilde er en figur.
 

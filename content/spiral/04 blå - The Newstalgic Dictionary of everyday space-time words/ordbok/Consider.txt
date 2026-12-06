@@ -5,7 +5,6 @@ ordklasse: verb
 class: verb
 kapittel: 4.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Det engelske «consider» kommer fra latin con-sidus – med stjernene. Å tenke grundig over noe er, ved roten av ordet, å ta det inn under himmelen og sitte med det lenge nok til at lyset er nok til å lese i. Å betrakte er å drive en tålmodig astronomi av problemet.
 

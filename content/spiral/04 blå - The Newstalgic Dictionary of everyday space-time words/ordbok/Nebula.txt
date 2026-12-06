@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 1.5
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 En diffus sky av gass og støv i ferd med å bli til – et område der materien ennå ikke har satt seg i fast form, der kantene er gjennomtrengelige og der det indre rommer flere mulige framtider samtidig. Lysende i noen bølgelengder, ugjennomsiktig i andre, gjennomsiktig i atter andre. En stjernetåke kan aldri beskrives fullt ut fra ett ståsted, og forblir til syvende og sist umulig å oppsummere.
 

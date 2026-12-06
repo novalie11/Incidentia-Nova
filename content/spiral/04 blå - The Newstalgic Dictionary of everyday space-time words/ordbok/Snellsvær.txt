@@ -1,5 +1,5 @@
 tittel: Snellsvær
-title: Snellsvær
+title: Snell's weather
 norsk: Snellsvær
 ordklasse: substantiv
 class: noun
@@ -11,6 +11,6 @@ Nyord: vær der man kan se lyset brytes i vann – regn i motlys, dis, dugg, rim
 Overført: et øyeblikk der verden er den samme, men ligger litt forskjøvet, fordi man har sett den gjennom et annet medium. Det eldre ordet snell betyr også «skarp, bitende» – snellsvær er klar luft og høyt lys som kjennes på huden.
 
 --- EN ---
-Neologism: weather in which you can see light being refracted through water – rain against the light, mist, dew, frost, droplets on a bus window. From Snell's law, which describes how light changes direction as it passes from air into water, and the Norwegian vær, 'weather'. It is the light that makes it snellsvær, not the rain: a grey day of rain is not snellsvær, but a frosty morning can be.
+Neologism: weather in which you can see light being refracted through water – rain against the light, mist, dew, frost, droplets on a bus window. From Snell's law, which describes how light changes direction as it passes from air into water, and weather (in Norwegian: snellsvær). It is the light that makes it Snell's weather, not the rain: a grey day of rain is not Snell's weather, but a frosty morning can be.
 
-Figurative: a moment when the world is the same but lies slightly shifted, because you have seen it through another medium. The older word snell also means 'sharp, biting' – snellsvær is clear air and high light that you feel on your skin.
+Figurative: a moment when the world is the same but lies slightly shifted, because you have seen it through another medium. In Norwegian the older word snell also means 'sharp, biting' – Snell's weather is clear air and high light that you feel on your skin.

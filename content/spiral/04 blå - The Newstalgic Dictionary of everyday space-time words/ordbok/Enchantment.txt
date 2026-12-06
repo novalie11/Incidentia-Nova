@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 8.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Fra latin incantare – å synge en trolldom over, å forhekse. Tilstanden av svevende, skjerpet oppmerksomhet som oppstår når en overflate eller en himmel overstiger evnen vår til raskt å gi den mening. En presemiotisk tilstand – den kommer før tolkningen, før språket, før det kategoriserende sinnet rekker å lukke seg rundt det som oppleves. Fortryllelse er det som blir igjen når instrumentet når kanten av sitt rekkevidde og fenomenet fortsetter.
 

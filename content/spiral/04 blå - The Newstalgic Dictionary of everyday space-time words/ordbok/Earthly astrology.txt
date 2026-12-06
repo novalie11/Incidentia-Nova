@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 8.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Å lese overflater slik man leser et fødselshoroskop: som et felt av konjunksjoner der mening dannes ved at den som ser, trekker sine egne linjer mellom spredte punkter. En jordisk astrologi i design spår ingenting. Den legger merke til det som stiger opp over den visuelle horisonten, og lar mening skifte, flimre og danne stjernebilder etter tilbøyelighet.
 

@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 5.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Hastigheten energi beveger seg gjennom et gitt område på en gitt tid. En overflate i fluks er en overflate der forholdene fortsatt endrer seg – der likevekten ikke er nådd, og sluttilstanden ennå ikke kan forutsies. Alle designede overflater er i fluks. Alle stjerneoverflater er i fluks. Forskjellen er bare tidsskalaen endringen måles mot.
 

@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 5.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Veien et legeme går rundt et annet under gjensidig tiltrekning – aldri helt lukket, alltid litt elliptisk, hele tiden påvirket av alle de andre legemene i systemet. En bane er ikke gjentakelse, men gjenkomst: hver gang legemet passerer omtrent samme sted, kommer det fra et system som har forandret seg siden sist. Øyet som vender tilbake til den samme overflaten, er i bane rundt den. Det det finner, er aldri helt det samme.
 

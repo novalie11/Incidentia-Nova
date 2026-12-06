@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 4.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Legemer som stiller seg på linje slik at det ene går inn i skyggen av det andre, eller skyver seg inn mellom en lyskilde og en betrakter. Det som skjules, defineres av kanten på det som skjuler – den nøyaktige silhuetten av legemet som formørker, tegnet mot lyset det stenger ute.
 

@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 6.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 At en bølge – lys, lyd, all energi som brer seg – bøyes når den går fra ett medium over i et annet med annen tetthet. Lysbrytning er grunnen til at en rett stang ser bøyd ut når den stikkes ned i vann, og til at stjernene nær horisonten ser ut til å stå litt høyere enn de gjør. Hvert medium bryter lyset. Mening brytes alltid av mediet den sendes gjennom.
 

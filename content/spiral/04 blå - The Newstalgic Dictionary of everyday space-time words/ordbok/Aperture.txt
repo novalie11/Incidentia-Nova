@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 6.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Åpningen lyset slippes inn gjennom, og der et bilde begynner å ta form. Diameteren avgjør hvor følsomt instrumentet er – hvor mye av det svake som blir synlig, hvor mye av mørket som gir etter for lang betraktning. Å justere blenderåpningen er å bestemme, ved terskelen, hva som slipper inn og hva som blir stående utenfor. Alle bilder er en følge av denne avgjørelsen.
 

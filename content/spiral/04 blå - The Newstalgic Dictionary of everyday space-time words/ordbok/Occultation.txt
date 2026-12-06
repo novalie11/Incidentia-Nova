@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 3.3
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Når ett legeme forsvinner bak et annet – øyeblikket der det synlige glir bak kanten av den dekkende formen og ikke lenger kan ses. Okkultasjon er ikke ødeleggelse. Legemet finnes fortsatt; bare synligheten har endret seg. Kanten av den dekkende formen blir i dette øyeblikket det mest talende i feltet: den tegner den nøyaktige silhuetten av det den skjuler.
 

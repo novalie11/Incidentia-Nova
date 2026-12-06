@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 2.3
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Astronomens teknikk: å vende blikket litt bort fra det svake objektet, slik at den mer følsomme ytterkanten av netthinnen kan fange det direkte oppmerksomhet ikke kan. En måte å lese verden på – tålmodig, i halvskyggen, fra siden.
 

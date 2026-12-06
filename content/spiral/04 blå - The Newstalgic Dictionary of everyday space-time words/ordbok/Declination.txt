@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 4.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Vinkelavstanden til et objekt over eller under et referanseplan – et mål på avvik fra det forventede vannrette. Å deklinere er også å skråne bort, å avvike, å falle i vinkel fra den forventede aksen. Deklinasjon er det presise navnet på hvor mye et legeme holder sin egen posisjon i stedet for den det er tildelt.
 

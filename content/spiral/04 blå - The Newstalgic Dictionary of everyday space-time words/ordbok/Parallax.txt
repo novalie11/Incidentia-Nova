@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 3.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Den tilsynelatende forskyvningen av et objekt når det ses fra to ulike posisjoner. Parallakse er å måle dybde gjennom uenighet – to observasjoner fra ulike ståsteder, ingen av dem nok alene, som sammen gir en triangulering av avstand. Avstanden til en nær stjerne og dybden i en komposisjon måles med samme logikk: hvor mye objektet ser ut til å flytte seg når betrakteren beveger seg.
 

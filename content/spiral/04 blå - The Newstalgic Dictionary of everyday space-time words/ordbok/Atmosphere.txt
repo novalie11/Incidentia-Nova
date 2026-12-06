@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 5.1
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Omhyllingen av forhold som formidler mellom et objekt og den som ser – laget alt må passere før det kan oppfattes. Den filtrerer, farger, forvrenger og klargjør av og til. Den er ikke nøytral. Enhver overflate ses gjennom en atmosfære, og enhver atmosfære bærer en temperatur, et trykk og en kjemisk sammensetning som setter spor i alt som reiser gjennom den. Atmosfæren er alltid en del av bildet.
 

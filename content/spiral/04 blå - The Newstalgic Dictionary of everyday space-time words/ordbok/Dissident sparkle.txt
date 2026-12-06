@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 6.1
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Et lite, lysende avbrudd i synsfeltet – et glimt av glimmer i våt asfalt, lys som brytes gjennom en sprukket overflate, et metallisk blink i materiale som lenge har stått i UV-lys. Slike hendelser er perifere og flyktige, og de lar seg vanskelig dokumentere. De kommer i bestemte vinkler og forsvinner når vinkelen endres. Spektrale i begge betydninger: spøkelsesaktige, og elektromagnetiske. Den dissidente funklingen er antimonumental – og likevel evig, fordi den kommer igjen.
 

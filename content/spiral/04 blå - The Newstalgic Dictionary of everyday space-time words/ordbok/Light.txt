@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 6.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Den eneste budbringeren fra fjerne objekter – bæreren av all visuell informasjon. Det som når fram, er alltid allerede fortid: lyset som treffer øyet, forlot kilden minutter, år eller årtusener før øyeblikket det blir sett. Å se på en opplyst flate er å se inn i fortiden til lyset som faller på den. Lyset bærer med seg et fullstendig spor av alt det har passert gjennom. Det er arkiv og medium på en gang.
 

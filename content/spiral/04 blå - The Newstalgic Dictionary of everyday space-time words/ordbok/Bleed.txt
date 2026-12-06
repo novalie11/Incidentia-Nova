@@ -5,7 +5,6 @@ ordklasse: substantiv / verb
 class: noun / verb
 kapittel: 7.1
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Tilstanden der noe går ut over rammen – strekker seg forbi den fastsatte grensen og ut i feltet rundt, uten en ren kant. Lyset fra en stjerne flyter ut i rommet uten en tydelig omkrets. Et bilde går ut til kanten av flaten, der skjæringen avgjør hva som blir igjen. Å være utfallende er å nekte rammen å være endelig. Det antyder at fantasien flyter over i virkeligheten: den designede verden som lekker forbi sin egen skjærelinje.
 

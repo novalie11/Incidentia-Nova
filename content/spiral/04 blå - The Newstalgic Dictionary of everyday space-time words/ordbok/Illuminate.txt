@@ -5,7 +5,6 @@ ordklasse: verb
 class: verb
 kapittel: 6.2
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Fra latin illuminare – å lyse opp, å kaste lys over. Å gjøre synlig ved å tilføre lys. Hver illustrasjon er en belysning: den tegnede linjen, det trykte blekket og den designede flaten er alle måter å rette lys mot noe slik at det kan leses.
 

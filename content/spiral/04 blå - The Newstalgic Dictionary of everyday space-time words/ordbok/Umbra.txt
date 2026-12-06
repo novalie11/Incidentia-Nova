@@ -5,7 +5,6 @@ ordklasse: substantiv
 class: noun
 kapittel: 3.3
 type: ord
-kilde: Nova Lie, «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026)
 
 Det dypeste skyggeområdet, der lyskilden er helt blokkert av legemet foran – den innerste sonen i en formørkelse. Kjerneskyggen er total. I midten når ikke noe direkte lys fram. Og likevel finnes det spredt lys selv der: lys som bøyes rundt kantene av det som blokkerer, lys som kastes tilbake fra flater i nærheten. Totalt mørke er en tilstand universet nærmer seg, men aldri når.
 
