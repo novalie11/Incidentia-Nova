@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { readStore, writeStore } from './hooks.js';
 
 /**
  * Dark mode.
@@ -9,7 +8,6 @@ import { readStore, writeStore } from './hooks.js';
  * so they stay exactly as they are. The twins only count when <html> has the class «theme-dark».
  */
 
-const KEY = 'nova-cosmografia:theme';
 const DARK = ':where(html.theme-dark)';
 
 // black, white and the see-through greys built from them
@@ -91,7 +89,7 @@ export function prepareDarkRules() {
 }
 
 /* ── the shared light / dark state (the buttons on both spirals use the same one) ── */
-let dark = readStore(KEY, 'light') === 'dark';
+let dark = false; // the site always opens in light mode; dark lasts only until the page is closed or reloaded
 const subs = new Set();
 
 function apply() {
@@ -111,7 +109,6 @@ if (typeof window !== 'undefined') {
 
 export function setTheme(next) {
   dark = next;
-  writeStore(KEY, dark ? 'dark' : 'light');
   apply();
   subs.forEach((f) => f());
 }

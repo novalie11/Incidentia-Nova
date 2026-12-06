@@ -17,7 +17,8 @@ export const LANDING_VIDEO = landingVideoFromFolder || '';
 /* ───────────────────────────── Information ───────────────────────────── */
 export const information = {
   kicker: { no: '01 — Informasjon', en: '01 — Information' },
-  title: { no: 'INCIDENTIA NOVA', en: 'INCIDENTIA NOVA' },
+  title: { no: 'Incidentia Nova', en: 'Incidentia Nova' },
+  titleLogo: true, // the Nova Drew logo beside the title
   // «Om INCIDENTIA NOVA»: plain { no, en } pairs are paragraphs; { kind } marks a heading, the quote, the pictures or the footnote
   about: [
     {

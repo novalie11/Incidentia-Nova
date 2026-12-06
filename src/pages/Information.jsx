@@ -28,7 +28,7 @@ const SWATCHES = [
 
 export default function Information({ lang }) {
   return (
-    <SubPage className="subpage--info" content={c} lang={lang}>
+    <SubPage className="subpage--info" content={c} lang={lang} titleLogo={novaDrewLogo}>
       <div className="info-grid">
         <section className="info-about">
           {c.about.map((p, i) => {
@@ -40,12 +40,11 @@ export default function Information({ lang }) {
                 <div key={i} className="info-about__pictures">
                   <figure><img src={nancyGif1} alt="" loading="lazy" /></figure>
                   <figure><img src={nancyGif2} alt="" loading="lazy" /></figure>
-                  <figure className="info-about__logo"><img src={novaDrewLogo} alt="Nova Drew" loading="lazy" data-art="" /></figure>
                   <p className="info-about__credit">{lang === 'no' ? 'Kilde' : 'Source'}: Nancy Drew (2007), {lang === 'no' ? 'regi' : 'directed by'} Andrew Fleming</p>
                 </div>
               );
             }
-            return <p key={i} className={i === 0 ? 'lede' : ''}>{tx(p, lang)}</p>;
+            return <p key={i}>{tx(p, lang)}</p>;
           })}
 
           {chapters.length > 0 && (

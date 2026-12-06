@@ -2479,3 +2479,10 @@ html.theme-dark { color-scheme: dark; }
 .info-about__credit { grid-column: 1 / -1; margin: 0; font-size: 13px; opacity: 0.7; font-style: italic; font-weight: 300; }
 @media (max-width: 640px) { .info-about__pictures { grid-template-columns: 1fr; } }
 .subpage--info .info-about__quote, .subpage--info .info-about__credit { font-style: italic !important; }
+
+/* the information page: «Incidentia Nova» as written (not all capitals), with the Nova Drew logo beside it */
+.subpage--info .subpage__head h1 { text-transform: none !important; }
+.subpage__title--logo { display: flex; align-items: center; gap: 0.35em; flex-wrap: wrap; }
+.subpage__title-logo { height: 1.15em; width: auto; display: block; }
+/* the about text: one size for all the paragraphs */
+.subpage--info .info-about p { font-size: inherit; }
