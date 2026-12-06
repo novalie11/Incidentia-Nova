@@ -1,6 +1,9 @@
 import { information as c } from '../data/siteContent.js';
 import { chapters } from '../data/loadContent.js';
 import ContactForm from '../components/ContactForm.jsx';
+import nancyGif1 from '../../content/blog/Gif 1.gif?url';
+import nancyGif2 from '../../content/blog/Gif 2.gif?url';
+import novaDrewLogo from '../../content/spiral/05 rød - Design/nova drew.png?url';
 import { archiveItems, BANDS } from '../data/archiveItems.js';
 
 /** What each colour on the spiral stands for (keyed by the colour of its folder in content/spiral). */
@@ -28,11 +31,22 @@ export default function Information({ lang }) {
     <SubPage className="subpage--info" content={c} lang={lang}>
       <div className="info-grid">
         <section className="info-about">
-          {c.about.map((p, i) => (
-            <p key={i} className={i === 0 ? 'lede' : ''}>
-              {tx(p, lang)}
-            </p>
-          ))}
+          {c.about.map((p, i) => {
+            if (p.kind === 'heading') return <h2 key={i} className="section-label info-about__heading">{tx(p, lang)}</h2>;
+            if (p.kind === 'quote') return <blockquote key={i} className="info-about__quote">{tx(p, lang)}</blockquote>;
+            if (p.kind === 'note') return <p key={i} className="info-about__note">{tx(p, lang)}</p>;
+            if (p.kind === 'pictures') {
+              return (
+                <div key={i} className="info-about__pictures">
+                  <figure><img src={nancyGif1} alt="" loading="lazy" /></figure>
+                  <figure><img src={nancyGif2} alt="" loading="lazy" /></figure>
+                  <figure className="info-about__logo"><img src={novaDrewLogo} alt="Nova Drew" loading="lazy" data-art="" /></figure>
+                  <p className="info-about__credit">{lang === 'no' ? 'Kilde' : 'Source'}: Nancy Drew (2007), {lang === 'no' ? 'regi' : 'directed by'} Andrew Fleming</p>
+                </div>
+              );
+            }
+            return <p key={i} className={i === 1 ? 'lede' : ''}>{tx(p, lang)}</p>;
+          })}
 
           {chapters.length > 0 && (
             <>

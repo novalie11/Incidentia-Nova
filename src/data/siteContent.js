@@ -22,19 +22,60 @@ export const information = {
     no: 'En levende indeks og en tegneplate: en kosmografi over vanlige ting.',
     en: 'A living index and a drawing board: a cosmography of ordinary things.',
   },
+  // «Om INCIDENTIA NOVA»: plain { no, en } pairs are paragraphs; { kind } marks a heading, the quote, the pictures or the footnote
   about: [
+    { kind: 'heading', no: 'Om INCIDENTIA NOVA', en: 'About INCIDENTIA NOVA' },
     {
-      no: 'INCIDENTIA NOVA samler bilder, skjermbilder, loops og tekstfragmenter langs en logaritmisk spiral – den samme kurven som former snegleskall, galakser og minnets langsomme tilbakekomst. Rull innover for å gå dypere; rull utover for å se hvor langt du har kommet.',
-      en: 'INCIDENTIA NOVA gathers images, screenshots, loops and text fragments along a logarithmic spiral — the same curve that shapes seashells, galaxies and the slow return of memory. Scroll inward to go deeper; scroll outward to see how far you have come.',
+      no: 'Velkommen til dette virtuelle landskapet, «overfladisk» på skjerm. En total eksponering av mitt indre og ytre liv.',
+      en: 'Welcome to this virtual landscape, «superficial» on screen. A total exposure of my inner and outer life.',
     },
     {
-      no: 'Prosjektet er forankret i Oslo og i begrepet nystalgi: lengselen etter en nåtid mens den fortsatt pågår. Spiralen fortelles i åtte kapitler – fra visuelt bevis og vandring, via tid, romtid, natur, glamour og kopi, til magi og drøm. Fargene viser hvilken del av indeksen et element kommer fra; inne i hvert kapittel blandes de, så bevisene møter hverandre.',
-      en: 'The project is rooted in Oslo and in the notion of newstalgia: a longing for the present while it is still happening. The spiral is told in eight chapters – from visual evidence and walking, through time, space-time, nature, glamour and copy, to magic and dream. The colours show which part of the index an element comes from; inside each chapter they are mixed, so the pieces of evidence meet one another.',
+      no: 'Graphic events, decay decor, bleak joys, vibrant matter etc. etc. The living and dead material that shape and actively contribute to the formation of the visual landscape.',
+      en: 'Graphic events, decay decor, bleak joys, vibrant matter etc. etc. The living and dead material that shape and actively contribute to the formation of the visual landscape.',
     },
     {
-      no: 'INCIDENTIA NOVA er en indeks snarere enn et arkiv. Et arkiv bevarer; en indeks peker. Elementene her er spor og henvisninger – til steder i Oslo, til tekster, til fotografier og til samlingene på Are.na – ordnet slik at de kan slås opp, kobles sammen og leses i en ny rekkefølge. Spiralen er registeret, kapitlene er oppslagsordene, og hvert spor peker videre, slik en sprekk peker mot frosten som laget den.',
-      en: 'INCIDENTIA NOVA is an index rather than an archive. An archive preserves; an index points. The elements here are traces and references – to places in Oslo, to texts, to photographs and to the collections on Are.na – arranged so they can be looked up, connected and read in a new order. The spiral is the register, the chapters are the headwords, and every trace points onward, the way a crack points to the frost that made it.',
+      no: 'Jeg ble døpt Nova, som betyr ny på latin. En nominativ determinisme som har satt meg i retning av stjernehimmelen. Til dåpsgave fikk jeg en krystallkule, som foreldrene mine mente ville være godt for et barn: å se verden opp-ned. Å bli oppkalt Nova og få en krystallkule i dåpsgave har gjort mye med meg.',
+      en: 'I was christened Nova, which means new in Latin. A nominative determinism that has set me on course for the starry sky. As a christening gift I was given a crystal ball, which my parents thought would be good for a child: to see the world upside down. Being named Nova and given a crystal ball at my christening has done a lot to me.',
     },
+    {
+      no: 'Incidentia er etymologisk en hendelse, at noe faller ned i hendene dine. Det er også begrepet for lys som treffer et materiale og endres på veien gjennom det, slik som i Snells lov. Mønstrene og hendelsene begynte jeg å legge merke til på alvor i Nederland, etter en søken etter naturen.',
+      en: 'Incidentia is, etymologically, an event: something falling into your hands. It is also the term for light that strikes a material and is changed on its way through it, as in Snell’s law. I began to notice the patterns and the events in earnest in the Netherlands, in a search for nature.',
+    },
+    {
+      no: 'Alle nye incidenter er av interesse i denne søken mot meningen med livet, og i betraktningen av illustrasjon og grafisk design i en bredere forstand. Mønstre og sammentreff møtes i virkeligheten og i drømmeverdenen. Et savn etter fortiden og en glede for nåtiden fører meg inn i nystalgiens verden, mot synkroniteter, byen og stjernene. Alt dette skjer i et multitemporalt teater, synlig i en parallakse med alle ting.',
+      en: 'Every new incident is of interest in this search for the meaning of life, and in thinking about illustration and graphic design in a wider sense. Patterns and coincidences meet in reality and in the dream world. A longing for the past and a joy in the present lead me into the world of newstalgia, towards synchronicities, the city and the stars. All of this takes place in a multitemporal theatre, visible in a parallax with all things.',
+    },
+    {
+      no: 'Kvantefysikkens kvaliteter spiller inn. I det vi ser noe, har vi endret det og satt igjen usynlige spor.',
+      en: 'The qualities of quantum physics come into play. The moment we see something, we have changed it and left invisible traces.',
+    },
+    {
+      no: 'Jeg ser på meg selv som en visuell detektiv, en kronoflaneuse som går gjennom byen og samler bevis: sprekker i asfalten, rust, klistremerker på trafikkskilt, vannskader.',
+      en: 'I see myself as a visual detective, a chrono-flâneuse walking through the city gathering evidence: cracks in the asphalt, rust, stickers on traffic signs, water damage.',
+    },
+    {
+      no: 'Hvis design er en slags teater, så tilhører det meste av det vi kaller design den lille dramaturgien. Her følger jeg Marianne Van Kerkhovens teori om liten og stor dramaturgi, slik den tas opp i essayet «The rock, the butterfly, the moon and the cloud: Notes on dramaturgy in an ecological age» i Compromised by Magic (2019). Den lille dramaturgien er det teatralske i menneskelig skala som vi er vant til: scenen og det som skjer på den.',
+      en: 'If design is a kind of theatre, then most of what we call design belongs to the small dramaturgy. Here I follow Marianne Van Kerkhoven’s theory of small and large dramaturgy, as taken up in the essay «The rock, the butterfly, the moon and the cloud: Notes on dramaturgy in an ecological age» in Compromised by Magic (2019). The small dramaturgy is the theatrical on a human scale that we are used to: the stage and what happens on it.',
+    },
+    {
+      kind: 'quote',
+      no: '«Utenfor den, i stadig videre baner, finner vi den store dramaturgien: ‘Rundt forestillingen ligger teateret, og rundt teateret ligger byen, og rundt byen, så langt vi kan se, ligger hele verden og til og med himmelen og alle dens stjerner.’ … Van Kerkhovens forslag ville innebære et eksepsjonelt skifte i skala. Denne umulig ‘utvidede’ dramaturgien ville kreve en radikal omforming av selve teateret, og av hele det begrepsapparatet vi bruker for å konstruere og oppfatte handlinger, menneskelige eller ikke. Hvis vi virkelig skulle ta med himmel og stjerner som dramaturgiske elementer (ikke bare som ‘rekvisitter’ eller malte bakgrunner), måtte vi begynne å skrive manifester for et teater basert på kosmiske sammenhenger. Det ville være et teater med subatomær materie og ikke-materie, og med entiteter, skalaer og temporaliteter som unnslipper menneskelig forståelse helt. Kort sagt måtte vi erklære den humanistiske tradisjonen som fortsatt ligger til grunn for vestlig teater og dets altfor menneskelige dramaturgier, for håpløst foreldet.»*',
+      en: '«Outside it, in ever wider orbits, we find the large dramaturgy: ‘Around the performance lies the theatre, and around the theatre lies the city, and around the city, as far as we can see, lies the whole world and even the sky and all its stars.’ … Van Kerkhoven’s proposal would entail an exceptional shift in scale. This impossibly ‘expanded’ dramaturgy would demand a radical reshaping of the theatre itself, and of the whole conceptual apparatus we use to construct and perceive actions, human or not. If we were truly to include the sky and the stars as dramaturgical elements (not merely as ‘props’ or painted backdrops), we would have to start writing manifestos for a theatre based on cosmic connections. It would be a theatre of subatomic matter and non-matter, and of entities, scales and temporalities that escape human understanding altogether. In short, we would have to declare the humanist tradition that still underlies Western theatre and its all-too-human dramaturgies hopelessly obsolete.»*',
+    },
+    {
+      no: 'Det er her ute jeg jobber. På nettsiden har jeg tegnet meg selv som Nancy Drew, et slags alter ego. I Nancy Drew-filmen fra 2007 finner vi henne fanget i en haug av bokstaver og oppe i sceneriggen i kulissene av teateret (designet).',
+      en: 'This is where I work, out here. On the website I have drawn myself as Nancy Drew, a kind of alter ego. In the 2007 Nancy Drew film we find her trapped in a pile of letters and up in the stage rigging in the wings of the theatre (the design).',
+    },
+    { kind: 'pictures' },
+    {
+      no: 'Dette er kroppslig (embodied) grafisk forskning, en etterforskning av virkeligheten, drømmeverdenen, nystalgien og fortidens spor. Synkroniteter, tilfeldigheter, byen, stjernene og plantene spiller alle en rolle i dette teateret. Syklusene, og en realisering av liv og død.',
+      en: 'This is embodied graphic research, an investigation of reality, the dream world, newstalgia and the traces of the past. Synchronicities, coincidences, the city, the stars and the plants all play a part in this theatre. The cycles, and a realisation of life and death.',
+    },
+    {
+      no: 'Det er duket for en reise gjennom den kulturelle matematikkens visuelle økologi. Velkommen til dette digitale landskapet. Rull, sveip eller bruk piltastene for å finne ting og tang.',
+      en: 'The stage is set for a journey through the visual ecology of cultural mathematics. Welcome to this digital landscape. Scroll, swipe or use the arrow keys to find odds and ends.',
+    },
+    { kind: 'note', no: '* Min oversettelse.', en: '* My translation (here put back into English from my Norwegian).' },
   ],
   howTo: {
     title: { no: 'Slik navigerer du', en: 'How to navigate' },
