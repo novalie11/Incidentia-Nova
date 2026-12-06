@@ -31,7 +31,7 @@ export const information = {
     },
     {
       no: 'Jeg ble døpt Nova, som betyr ny på latin. En nominativ determinisme som har satt meg i retning av stjernehimmelen. Til dåpsgave fikk jeg en krystallkule, som foreldrene mine mente ville være godt for et barn: å se verden opp-ned.',
-      en: 'I was christened Nova, which means new in Latin. A nominative determinism that has set me on course for the starry sky. As a christening gift I was given a crystal ball, which my parents thought would be good for a child: to see the world upside down.',
+      en: 'I was named Nova, which means new in Latin. A nominative determinism that has set me on course for the starry sky. As a christening gift I was given a crystal ball, which my parents thought would be good for a child: to see the world upside down.',
     },
     {
       no: 'Incidentia er etymologisk en hendelse, at noe faller ned i hendene dine. Det er også begrepet for lys som treffer et materiale og endres på veien gjennom det, slik som i Snells lov. Mønstrene og hendelsene begynte jeg å legge merke til på alvor i Nederland, etter en søken etter naturen.',
@@ -71,7 +71,7 @@ export const information = {
       no: 'Velkommen til dette digitale landskapet. Rull, sveip eller bruk piltastene for å finne ting og tang.',
       en: 'Welcome to this digital landscape. Scroll, swipe or use the arrow keys to find odds and ends.',
     },
-    { kind: 'note', no: '* Min oversettelse.', en: '* My translation (here put back into English from my Norwegian).' },
+    { kind: 'note', no: '* Fra mitt essay «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026). Norsk oversettelse av meg.', en: '* From my essay «On Light, Life & Synchronicities: A Cosmological Consideration of Design (Dissident Sparkles)» (2026).' },
   ],
   howTo: {
     title: { no: 'Slik navigerer du', en: 'How to navigate' },
