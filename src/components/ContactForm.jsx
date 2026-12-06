@@ -6,11 +6,11 @@ import { tx } from '../i18n.js';
  * The messages go through Web3Forms (web3forms.com), which sends them on to Nova's e-mail.
  * Put the access key Web3Forms e-mails you in CONTACT_KEY below.
  */
-export const CONTACT_KEY = ''; // ← the Web3Forms access key goes here
+export const CONTACT_KEY = '3b3f2d25-6765-49ce-9d9a-0b8cd529e49f'; // the Web3Forms access key (made to be public: it can only send to Nova)
 
 const L = {
   name: { no: 'Navn', en: 'Name' },
-  email: { no: 'Din e-post (hvis du vil ha svar)', en: 'Your e-mail (if you want an answer)' },
+  email: { no: 'Din e-post', en: 'Your e-mail' },
   message: { no: 'Melding', en: 'Message' },
   send: { no: 'Send', en: 'Send' },
   sending: { no: 'Sender …', en: 'Sending …' },
