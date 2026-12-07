@@ -78,6 +78,7 @@ function useHeading(on) {
 /** A small pink compass button in the top right corner; tapped, it opens large and works as a compass on a phone. */
 export default function Compass({ lang }) {
   const no = lang === 'no';
+  const [phone] = useState(() => !window.matchMedia?.('(hover: hover) and (pointer: fine)').matches);
   const [open, setOpen] = useState(false);
   const [on, setOn] = useState(false);
   const [msg, setMsg] = useState('');
@@ -100,6 +101,7 @@ export default function Compass({ lang }) {
     }
   };
   const h = heading ?? 0;
+  if (!phone) return null; // only on phones: a computer has no compass
   return (
     <>
       <button type="button" className="compass-btn" onClick={() => setOpen(true)} title={no ? 'Kompass' : 'Compass'} aria-label={no ? 'Kompass' : 'Compass'}>
