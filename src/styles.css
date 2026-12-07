@@ -2541,7 +2541,9 @@ html.theme-dark .pw-gate__logo { filter: invert(1); }
 
 /* information page: a much wider margin on both sides */
 .subpage--info .subpage__inner { max-width: 1100px; padding-left: 14vw; padding-right: 14vw; box-sizing: content-box; }
-@media (max-width: 1150px) { .subpage--info .info-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .subpage--info .info-grid { grid-template-columns: 1fr; } }
+.subpage--info .info-grid { gap: 40px; }
+@media (max-width: 1150px) { .subpage--info .subpage__inner { padding-left: 8vw; padding-right: 8vw; } }
 @media (max-width: 700px) {
   .subpage--info .subpage__inner { padding-left: 32px; padding-right: 32px; }
 }
