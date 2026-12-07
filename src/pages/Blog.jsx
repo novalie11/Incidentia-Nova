@@ -141,13 +141,13 @@ function FolderPosts({ lang }) {
 export default function Blog({ lang }) {
   if (blogItems.length) {
     return (
-      <SubPage content={c} lang={lang} wide titleExtra={<Compass lang={lang} />}>
+      <SubPage content={c} lang={lang} wide className="subpage--blog" titleExtra={<Compass lang={lang} />}>
         <FolderPosts lang={lang} />
       </SubPage>
     );
   }
   return (
-    <SubPage content={c} lang={lang} wide titleExtra={<Compass lang={lang} />}>
+    <SubPage content={c} lang={lang} wide className="subpage--blog" titleExtra={<Compass lang={lang} />}>
       <div className="blog-grid">
         {c.posts.map((p, i) => {
           const style = { '--accent': BANDS[p.band]?.color ?? '#000000' };

@@ -37,7 +37,7 @@ function RoseSvg({ heading, big }) {
   const { outer, inner } = Rose();
   return (
     <svg viewBox="0 -40 600 680" className={`compass__svg ${big ? 'compass__svg--big' : ''}`} aria-hidden="true">
-      <g stroke={PINK} fill="none" strokeWidth={big ? 1.1 : 2.4} fontFamily="Baskerville, 'Libre Baskerville', Georgia, serif" fontSize="11" textAnchor="middle" dominantBaseline="middle">
+      <g stroke={PINK} fill="none" strokeWidth={big ? 1.1 : 5} fontFamily="Baskerville, 'Libre Baskerville', Georgia, serif" fontSize="11" textAnchor="middle" dominantBaseline="middle">
         <g className="compass__dial" style={{ transform: `rotate(${-heading}deg)` }}>{outer}</g>
         <g className="compass__dial" style={{ transform: `rotate(${-heading + DECL}deg)` }}>{inner}</g>
         {big && (
@@ -78,7 +78,6 @@ function useHeading(on) {
 /** A small pink compass button in the top right corner; tapped, it opens large and works as a compass on a phone. */
 export default function Compass({ lang }) {
   const no = lang === 'no';
-  const [phone] = useState(() => !window.matchMedia?.('(hover: hover) and (pointer: fine)').matches);
   const [open, setOpen] = useState(false);
   const [on, setOn] = useState(false);
   const [msg, setMsg] = useState('');
@@ -101,7 +100,6 @@ export default function Compass({ lang }) {
     }
   };
   const h = heading ?? 0;
-  if (!phone) return null; // a compass is only useful on a phone
   return (
     <>
       <button type="button" className="compass-btn" onClick={() => setOpen(true)} title={no ? 'Kompass' : 'Compass'} aria-label={no ? 'Kompass' : 'Compass'}>
