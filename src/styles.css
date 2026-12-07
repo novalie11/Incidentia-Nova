@@ -2621,3 +2621,14 @@ html.theme-dark .theme-btns--page { background: rgba(0, 0, 0, 0.8); }
   .subpage--info .info-small-wrap { width: auto; margin-left: 0; }
   .subpage--info .info-small .chapters { columns: 1; }
 }
+
+/* information page: the quote in Baskerville italic with a ragged right edge; the footnote left aligned */
+.subpage--info .info-about__quote {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-style: italic !important;
+  text-align: left !important; hyphens: manual !important; -webkit-hyphens: manual !important;
+  text-wrap: pretty;
+}
+.subpage--info .info-about p.info-about__note, .subpage--info .info-about__note {
+  text-align: left !important; hyphens: manual !important; -webkit-hyphens: manual !important;
+}
