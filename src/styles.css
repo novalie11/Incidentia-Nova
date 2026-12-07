@@ -2545,3 +2545,18 @@ html.theme-dark .pw-gate__logo { filter: invert(1); }
 @media (max-width: 700px) {
   .subpage--info .subpage__inner { padding-left: 32px; padding-right: 32px; }
 }
+
+/* the quote on the information page: Baskerville, indented, justified, in blue */
+.subpage--info .info-about__quote {
+  font-family: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif !important;
+  font-variant-caps: normal !important;
+  font-style: normal !important;
+  letter-spacing: 0 !important;
+  font-size: 1em !important;
+  line-height: 1.5 !important;
+  text-align: justify; hyphens: auto; -webkit-hyphens: auto;
+  border-left: 0 !important;
+  margin: 1.4em 0 1.4em 2.5em !important; padding: 0 !important;
+  color: #0011FF !important;
+}
+.subpage--info .info-about__quote * { color: inherit !important; font-family: inherit !important; font-variant-caps: normal !important; }
