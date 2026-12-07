@@ -299,7 +299,6 @@ Linjer som starter med # leses ikke.
 8.2 | 03 svart - Tekstlig bevis/0400 referanse [51300518]
 8.2 | 03 svart - Tekstlig bevis/0420 referanse [51431876]
 8.2 | 03 svart - Tekstlig bevis/0480 referanse [43920675]
-8.2 | 03 svart - Tekstlig bevis/0540 NOVA AND THE BIRD By Emilie Korneliussen [51349764]
 8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0170 ordbok [44164536]
 8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0180 Gramarye noun necromancy, magic, encha [43884026]
 8.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0220 spell-check [46873483]
