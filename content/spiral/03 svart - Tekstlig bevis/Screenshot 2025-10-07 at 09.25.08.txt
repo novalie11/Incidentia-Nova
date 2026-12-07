@@ -2,8 +2,3 @@ tittel: Kreativitet i en digital tid
 title: Creativity in a digital age
 kapittel: 7.3
 kilde: Per Israelson, gjesteforeleser i Studio 1, 2025
-
-Lysbilde om fortelling og kreativitet når livet er gjennomgående digitalt.
-
---- EN ---
-Slide on storytelling and creativity when life is thoroughly digital.
