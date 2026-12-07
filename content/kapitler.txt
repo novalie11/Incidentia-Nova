@@ -18,9 +18,9 @@ Format:
 Linjer før første # (som disse) leses ikke.
 
 # 1 | Visuelt bevis | Visual Evidence
-Forfall blir dekor. Her samles bevisene: sprekker, flekker, lapper og rust – små hendelser der menneskeskapte overflater møter naturens langsomme redesign. Jeg kaller dem graphic events, og jeg finner det sublime i detaljene ingen legger merke til.
+Forfall blir dekor. Her samles bevisene: sprekker, flekker, lapper og rust – små hendelser der menneskeskapte overflater møter naturens langsomme redesign.
 --- EN ---
-Decay becomes decor. Here the evidence is gathered: cracks, stains, patches and rust – small events where human-made surfaces meet nature's slow redesign. I call them graphic events, and I find the sublime in the details no one notices.
+Decay becomes decor. Here the evidence is gathered: cracks, stains, patches and rust – small events where human-made surfaces meet nature's slow redesign.
 
 ## 1.1 | Sprekker | Cracking
 nøkkelord: cracking, crack*, sprekk*, krakeler*, knust*, smashed, broken glass
@@ -88,9 +88,9 @@ nøkkelord: stone, stein, rock, fjell*, kohei, big book, mosayebi
 standard: 02
 
 # 5 | Naturens redesign | Nature's Redesign
-Mose, frost og rust er medforfattere. Naturen tegner om det vi har designet, i sykluser vi ikke kontrollerer. Materialet gjør motstand – og i den motstanden finner jeg en egen skjønnhet.
+Mose, frost og rust er medforfattere. Naturen tegner om det vi har designet, i sykluser vi ikke kontrollerer. Materialet gjør motstand.
 --- EN ---
-Moss, frost and rust are co-authors. Nature redraws what we have designed, in cycles we do not control. The material resists – and in that resistance I find a beauty of its own.
+Moss, frost and rust are co-authors. Nature redraws what we have designed, in cycles we do not control. The material resists.
 
 ## 5.1 | Vær og elementer | Weather and Elements
 nøkkelord: regn*, rain*, snø*, snow*, ice, frost*, fog, tåke*, water, vann, fire, ild, air, earth, wind, storm*, dråpe*, droplet*, puddle*, sølepytt*, sky, skyer, cloud*, weather*
@@ -116,7 +116,7 @@ nøkkelord: surface*, overflate*, reflect*, refleks*, speil*, mirror*, lenticula
 nøkkelord: ornament*, camp, sontag, ngai, poptimism, fashion*, mote, pearl*, perle*, rouge, chanel, vanguard, avantgard*
 
 # 7 | Kopi og arkiv | Copy and Archive
-Å kopiere er å ta noe og sette det inn i en ny temporalitet. Jeg lager arkiver igjen og igjen, fordi det å sette ting sammen skaper nye utfall – som en alkymi. Ethvert faktum blir viktig når det kobles til et annet.
+Å kopiere er å ta noe og sette det inn i en ny temporalitet. Jeg lager arkiver, fordi det å sette ting sammen skaper nye utfall – som en alkymi. Ethvert faktum blir viktig når det kobles til et annet.
 --- EN ---
 To copy is to take something and place it in a new temporality. I keep making archives, because putting things together creates new outcomes – like an alchemy. Any fact becomes important when it is connected to another.
 
@@ -133,9 +133,9 @@ nøkkelord: referanse*, reference*, logocentrism, designer positivism
 standard: 03
 
 # 8 | Magi og drøm | Magic and Dream
-Hverdagsmagi: en rosa stjerneformet ballong som lander i et tre. Drømmer skrevet ned om morgenen, sammentreff som føles perfekt timet. Her blir indeksen magisk realisme – halvt fiksjon, halvt fakta.
+Hverdagsmagi. Drømmer skrevet ned om morgenen, sammentreff som føles perfekt timet. Magisk realisme – halvt fiksjon, halvt fakta.
 --- EN ---
-Everyday magic: a pink star-shaped balloon landing in a tree. Dreams written down in the morning, coincidences that feel perfectly timed. Here the index becomes magical realism – half fiction, half fact.
+Everyday magic. Dreams written down in the morning, coincidences that feel perfectly timed. Magical realism – half fiction, half fact.
 
 ## 8.1 | Drømmer | Dreams
 nøkkelord: drømmerapport*, dream*, drøm*

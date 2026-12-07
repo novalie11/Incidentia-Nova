@@ -69,11 +69,6 @@ export default function Information({ lang }) {
           )}
 
           <h2 className="section-label">{lang === 'no' ? 'Fargene i spiralen' : 'The colours of the spiral'}</h2>
-          <p className="bands__intro">
-            {lang === 'no'
-              ? 'Hver farge viser hvilken samling et element kommer fra. Fargen sitter som en tynn ramme rundt elementet og som et bånd langs spiralen. Inne i kapitlene blandes fargene, så samlingene møter hverandre.'
-              : 'Each colour shows which collection an element comes from. It appears as a thin frame around the element and as a band along the spiral. Inside the chapters the colours are mixed, so the collections meet.'}
-          </p>
           <ul className="bands">
             {Object.entries(BANDS)
               .filter(([key]) => key !== 'kapittel')

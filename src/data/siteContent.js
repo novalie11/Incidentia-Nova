@@ -22,14 +22,6 @@ export const information = {
   // «Om INCIDENTIA NOVA»: plain { no, en } pairs are paragraphs; { kind } marks a heading, the quote, the pictures or the footnote
   about: [
     {
-      no: 'Velkommen til dette virtuelle landskapet, «overfladisk» på skjerm. En total eksponering av mitt indre og ytre liv.',
-      en: 'Welcome to this virtual landscape, «superficial» on screen. A total exposure of my inner and outer life.',
-    },
-    {
-      no: 'Graphic events, decay decor, bleak joys, vibrant matter etc. etc.',
-      en: 'Graphic events, decay decor, bleak joys, vibrant matter etc. etc.',
-    },
-    {
       no: 'Jeg ble døpt Nova, som betyr ny på latin. En nominativ determinisme som har satt meg i retning av stjernehimmelen. Til dåpsgave fikk jeg en krystallkule, som foreldrene mine mente ville være godt for et barn: å se verden opp-ned.',
       en: 'I was named Nova, which means new in Latin. A nominative determinism that has set me on course for the starry sky. As a christening gift I was given a crystal ball, which my parents thought would be good for a child: to see the world upside down.',
     },
