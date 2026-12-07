@@ -2651,3 +2651,4 @@ html.theme-dark .theme-btns--page { background: rgba(0, 0, 0, 0.8); }
     rgba(127, 215, 255, 0.55) calc(var(--lx) + 18%),
     rgba(255, 255, 255, 0) calc(var(--lx) + 40%));
 }
+@media (hover: hover) and (pointer: fine) { .foil__sheen { display: none; } }

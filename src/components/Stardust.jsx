@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 const icons = Object.values(import.meta.glob('../assets/stardust/*.png', { eager: true, query: '?url', import: 'default' }));
 
 /**
- * «Stjernestøv»: small pink symbols trail the mouse (or a finger dragged over the screen),
+ * «Stjernestøv»: on the blog, small pink symbols trail the mouse (or a finger dragged over the screen),
  * then fall a little, turn and fade. A layer on top that never takes clicks.
  */
 export default function Stardust() {
@@ -16,6 +16,7 @@ export default function Stardust() {
     let live = 0;
     const onMove = (e) => {
       const t = performance.now();
+      if (!/^#\/blogg?(\/|$)/.test(window.location.hash)) return; // only on the blog
       if (t - last < 40 || live > 40 || !icons.length) return;
       last = t;
       const img = document.createElement('img');

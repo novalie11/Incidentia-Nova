@@ -16,7 +16,7 @@ export function askTilt() {
 
 /** Moves the light (--lx, --ly in %) on `el` until the returned function is called. */
 export function startFoil(el) {
-  if (!el) return () => {};
+  if (!el || window.matchMedia?.('(hover: hover) and (pointer: fine)').matches) return () => {}; // phones and tablets only
   const set = (x, y) => {
     el.style.setProperty('--lx', `${Math.round(Math.min(1, Math.max(0, x)) * 1000) / 10}%`);
     el.style.setProperty('--ly', `${Math.round(Math.min(1, Math.max(0, y)) * 1000) / 10}%`);
