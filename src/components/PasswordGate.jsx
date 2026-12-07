@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { sendToNova } from './ContactForm.jsx';
 
 /**
  * A simple password screen in front of the whole site, for the preview before the launch.
@@ -86,6 +87,73 @@ export default function PasswordGate({ onUnlock }) {
         {wrong && <p className="pw-gate__wrong">Feil passord / Wrong password</p>}
         <button type="submit" className="pw-gate__btn">Gå inn ★</button>
       </form>
+      <PasswordRequest />
     </div>
+  );
+}
+
+/**
+ * «Be om passord»: a small sign-up form under the password field.
+ * The name and a way to reach the person (mobile, e-mail or something else) go to Nova's e-mail,
+ * so she knows who asks and can send them the password herself.
+ */
+function PasswordRequest() {
+  const [open, setOpen] = useState(false);
+  const [status, setStatus] = useState(null); // null | 'sending' | 'sent' | 'fail'
+  const onSubmit = async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const data = Object.fromEntries(new FormData(form));
+    if (data.botcheck) return; // a robot filled in the hidden field
+    delete data.botcheck;
+    setStatus('sending');
+    const ok = await sendToNova(
+      { 'Navn': data.name, 'Kontakt': data.contact, 'Melding': data.message || '–' },
+      `Forespørsel om passord: ${data.name}`,
+    );
+    setStatus(ok ? 'sent' : 'fail');
+    if (ok) form.reset();
+  };
+  if (status === 'sent') {
+    return (
+      <p className="pw-gate__box pw-req__done">
+        Takk! Forespørselen er sendt. Du får passordet så snart jeg har sett den.<br />
+        Thank you! The request has been sent. You will get the password as soon as I have seen it.
+      </p>
+    );
+  }
+  if (!open) {
+    return (
+      <div className="pw-gate__box pw-req">
+        <button type="button" className="pw-req__toggle" onClick={() => setOpen(true)}>
+          Har du ikke passord? Be om det her → <br /><span>No password? Ask for it here →</span>
+        </button>
+      </div>
+    );
+  }
+  return (
+    <form className="pw-gate__box pw-req pw-req--open" onSubmit={onSubmit}>
+      <p className="pw-gate__text">
+        Skriv navnet ditt og hvordan jeg kan nå deg, så sender jeg deg passordet.<br />
+        Write your name and how I can reach you, and I will send you the password.
+      </p>
+      <label className="pw-gate__label">
+        <span>Navn / Name</span>
+        <input type="text" name="name" required maxLength={120} autoComplete="name" autoFocus />
+      </label>
+      <label className="pw-gate__label">
+        <span>Mobil, e-post eller annet / Phone, e-mail or other</span>
+        <input type="text" name="contact" required maxLength={200} autoComplete="email" />
+      </label>
+      <label className="pw-gate__label">
+        <span>Melding (valgfritt) / Message (optional)</span>
+        <textarea name="message" rows={3} maxLength={2000} />
+      </label>
+      <input type="checkbox" name="botcheck" className="contact-form__trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <button type="submit" className="pw-gate__btn pw-req__btn" disabled={status === 'sending'}>
+        {status === 'sending' ? 'Sender … / Sending …' : 'Be om passord / Ask for the password'}
+      </button>
+      {status === 'fail' && <p className="pw-gate__wrong">Forespørselen kom ikke fram. Prøv igjen litt senere. / It did not get through, please try again later.</p>}
+    </form>
   );
 }

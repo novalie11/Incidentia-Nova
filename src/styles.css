@@ -2514,3 +2514,15 @@ html.theme-dark { color-scheme: dark; }
 /* the story column and the star system's panel scroll on their own when the text is longer than the screen */
 .story-nav, .story-bar.story-bar--phone { overflow-y: auto !important; overscroll-behavior: contain; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
 .film-seek, .film-seek * { font-style: normal !important; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; }
+
+/* password screen: the request form under the password field */
+.pw-gate { overflow-y: auto; align-content: center; gap: 26px; padding: 40px 0; }
+.pw-req { gap: 12px; padding-top: 18px; border-top: 1px solid rgba(0,0,0,0.25); }
+.pw-req__toggle { all: unset; cursor: pointer; font-size: 14px; line-height: 1.45; color: #000; }
+.pw-req__toggle span { color: rgba(0,0,0,0.6); }
+.pw-req__toggle:hover, .pw-req__toggle:hover span { color: #FF00B3; }
+.pw-req textarea { font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid #000; border-radius: 0; outline: none; resize: vertical; }
+.pw-req textarea:focus { border-color: #FF00B3; box-shadow: 0 0 0 2px rgba(255,0,179,0.2); }
+.pw-req__btn { background: #fff; }
+.pw-req__btn:hover { background: #FF00B3; color: #fff; }
+.pw-req__done { margin: 0; font-size: 14px; line-height: 1.45; color: #FF00B3; }

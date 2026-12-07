@@ -19,6 +19,22 @@ const L = {
   off: { no: 'Skjemaet er ikke koblet til ennå.', en: 'The form is not connected yet.' },
 };
 
+/** Sends a form's fields to Nova's e-mail through Web3Forms. Returns true when it got through. */
+export async function sendToNova(fields, subject) {
+  if (!CONTACT_KEY) return false;
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ ...fields, access_key: CONTACT_KEY, subject, from_name: 'Incidentia Nova' }),
+    });
+    const json = await res.json().catch(() => ({}));
+    return res.ok && json.success !== false;
+  } catch {
+    return false;
+  }
+}
+
 export default function ContactForm({ lang }) {
   const [status, setStatus] = useState(null); // null | 'sending' | 'sent' | 'fail' | 'off'
   const onSubmit = async (e) => {
@@ -28,17 +44,7 @@ export default function ContactForm({ lang }) {
     if (data.botcheck) return; // a robot filled in the hidden field
     if (!CONTACT_KEY) { setStatus('off'); return; }
     setStatus('sending');
-    try {
-      const res = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ ...data, access_key: CONTACT_KEY, subject: 'Melding fra Incidentia Nova', from_name: 'Incidentia Nova' }),
-      });
-      const json = await res.json().catch(() => ({}));
-      if (res.ok && json.success !== false) { setStatus('sent'); form.reset(); } else setStatus('fail');
-    } catch {
-      setStatus('fail');
-    }
+    if (await sendToNova(data, 'Melding fra Incidentia Nova')) { setStatus('sent'); form.reset(); } else setStatus('fail');
   };
   if (status === 'sent') return <p className="contact-form__done">{tx(L.sent, lang)}</p>;
   return (
