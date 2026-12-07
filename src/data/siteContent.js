@@ -68,7 +68,7 @@ export const information = {
       { no: 'Piltastene → og ← går til neste og forrige element.', en: 'The arrow keys → and ← go to the next and previous element.' },
       { no: 'Hold musen over et element for å se det større.', en: 'Hover over an element to see it larger.' },
       { no: 'Klikk på et element for å åpne det i sidepanelet.', en: 'Click an element to open it in the side panel.' },
-      { no: 'Gi elementer en stjerne – de samles i din egen spiral under «Stjerner». Der kan du dra dem i ny rekkefølge, gjøre dem større eller mindre med + og −, og lagre spiralen som bilde.', en: 'Give elements a star – they gather in a spiral of your own under «Stars». There you can drag them into a new order, make them bigger or smaller with + and −, and save the spiral as an image.' },
+      { no: 'Lag ditt eget stjernesystem: gi elementer en stjerne – de samles i din egen spiral under «Stjerner». Der kan du dra dem i ny rekkefølge, gjøre dem større eller mindre med + og −, og lagre spiralen som bilde.', en: 'Make your own star system: give elements a star – they gather in a spiral of your own under «Stars». There you can drag them into a new order, make them bigger or smaller with + and −, and save the spiral as an image.' },
       { no: 'Knappen øverst til venstre viser eller skjuler fortellingen.', en: 'The button at the top left shows or hides the story.' },
       { no: 'Bytt mellom norsk og engelsk med NO / EN-knappen.', en: 'Switch between Norwegian and English with the NO / EN button.' },
     ],
