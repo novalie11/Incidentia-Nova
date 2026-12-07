@@ -2533,3 +2533,8 @@ html.theme-dark { color-scheme: dark; }
 .pw-gate__logo { display: block; width: 150px; height: auto; }
 html.theme-dark .pw-gate__logo { filter: invert(1); }
 .pw-gate__logo { width: 260px; max-width: 70vw; margin: 0 auto 6px; }
+/* the circle (not the whole picture with the ponytail) sits in the middle of the page:
+   in the PNG the circle's centre is 79 px of 884 left of the picture's centre, so the picture moves right by that share */
+.pw-gate__logo { width: 400px; max-width: 78vw; margin: 0 auto 10px; transform: translateX(8.94%); }
+.pw-gate__title { width: 100%; }
+.pw-gate__title { display: flex; justify-content: center; margin: 0 0 10px; } .pw-gate__logo { margin: 0; flex: none; }
