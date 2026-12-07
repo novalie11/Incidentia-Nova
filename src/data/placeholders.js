@@ -8,7 +8,7 @@
  */
 
 export const PALETTE = {
-  pink: '#FF00B3',
+  pink: '#FF69C4',
   green: '#00FF00',
   black: '#000000',
   paper: '#FFFFFF',

@@ -5,7 +5,7 @@ import SubPage from '../components/SubPage.jsx';
 import { StarToggle } from '../components/StarIcon.jsx';
 import { useStars } from '../lib/hooks.js';
 
-const ACCENTS = ['#FF00B3']; // the dictionary in the strong pink only
+const ACCENTS = ['#FF69C4']; // the dictionary in the strong pink only
 
 /** Words come from the  ordbok/  folder in content/spiral (one .txt per word). Falls back to siteContent.js. */
 function useEntries() {

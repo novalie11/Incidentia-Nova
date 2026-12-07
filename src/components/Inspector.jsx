@@ -77,7 +77,7 @@ export default function Inspector({ item, items, lang, setLang, onClose, onNavig
 
   if (!shown) return <aside className="inspector" aria-hidden="true" />;
 
-  const band = BANDS[shown.band] || { color: '#FF9AD5', label: { no: 'Blogg', en: 'Blog' } };
+  const band = BANDS[shown.band] || { color: '#FFB3DF', label: { no: 'Blogg', en: 'Blog' } };
   const list = items || archiveItems; // follows the visitor's own order along the spiral
   const N = list.length;
   const index = list.findIndex((i) => i.id === shown.id);

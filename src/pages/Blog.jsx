@@ -20,7 +20,7 @@ const shuffle = (list) => {
   return a;
 };
 
-const ACCENTS = ['#FF00B3', '#00FF00', '#0011FF', '#000000', '#FF0000'];
+const ACCENTS = ['#FF69C4', '#00FF00', '#0011FF', '#000000', '#FF0000'];
 
 const fmt = (iso, lang) => {
   try {

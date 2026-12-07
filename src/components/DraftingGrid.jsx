@@ -2,7 +2,7 @@ import { memo, useMemo } from 'react';
 import { useViewport } from '../lib/hooks.js';
 
 const PHI = (1 + Math.sqrt(5)) / 2;
-const C = { pink: '#FF00B3', green: '#00FF00', black: '#000000', blue: '#0011FF' };
+const C = { pink: '#FF69C4', green: '#00FF00', black: '#000000', blue: '#0011FF' };
 
 const B = Math.log(PHI) / (Math.PI / 2); // same golden spiral as Spiral.jsx: ×φ per quarter turn
 

@@ -24,7 +24,7 @@ import { placeholderImage, placeholderScreenshot, placeholderLoop } from './plac
 
 const SAMPLE_BANDS = {
   pink: {
-    color: '#FF00B3',
+    color: '#FF69C4',
     label: { no: 'Strålende skygger', en: 'Radiant Shadows' },
   },
   green: {
@@ -343,5 +343,5 @@ export const archiveItems = usingOwnArchive ? content.items : sampleItems;
 export const BANDS = {
   ...(usingOwnArchive ? content.bands : SAMPLE_BANDS),
   // blog posts that a visitor has starred, shown in «Mitt stjernesystem»
-  blog: { color: '#FF9AD5', label: { no: 'Blogg', en: 'Blog' } },
+  blog: { color: '#FFB3DF', label: { no: 'Blogg', en: 'Blog' } },
 };

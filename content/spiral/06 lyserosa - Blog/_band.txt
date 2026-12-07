@@ -1,2 +1,2 @@
 name: Blog
-farge: #FF9AD5
+farge: #FFB3DF

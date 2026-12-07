@@ -2,7 +2,7 @@
 
 :root {
   --paper: #ffffff;
-  --pink: #FF00B3;
+  --pink: #FF69C4;
   --green: #00FF00;
   --black: #000000;
   --ink-2: rgba(0, 0, 0, 0.64);
@@ -1879,7 +1879,7 @@ body.has-lightbox { overflow: hidden; }
 .footer { background: #00FF00; padding: 0 20px 0 12px; }
 .footer__link { padding: 0 20px; }
 .footer__link:hover { color: #000; border-bottom-color: #000; }
-.footer__link.is-active { color: #000; border-bottom-color: #FF00B3; border-bottom-width: 4px; }
+.footer__link.is-active { color: #000; border-bottom-color: #FF69C4; border-bottom-width: 4px; }
 
 /* a little less room above the menu text than below it */
 .footer { align-items: stretch; }
@@ -1918,7 +1918,7 @@ body.has-lightbox { overflow: hidden; }
 .pw-gate__text { margin: 0; font-size: 14px; line-height: 1.4; color: rgba(0,0,0,0.65); }
 .pw-gate__label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 0.04em; }
 .pw-gate__label input { font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid #000; border-radius: 0; outline: none; }
-.pw-gate__label input:focus { border-color: #FF00B3; box-shadow: 0 0 0 2px rgba(255,0,179,0.2); }
+.pw-gate__label input:focus { border-color: #FF69C4; box-shadow: 0 0 0 2px rgba(255,105,196,0.2); }
 .pw-gate__wrong { margin: 0; color: #FF0000; font-size: 13px; }
 .pw-gate__btn { font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid #000; background: #00FF00; color: #000; cursor: pointer; }
 .pw-gate__btn:hover { background: #000; color: #00FF00; }
@@ -2000,7 +2000,7 @@ body.has-lightbox { overflow: hidden; }
 }
 .footer__link.footer__link--spiral { border-right: 0; margin-right: 6px !important; }
 .footer__link:hover { border-bottom-color: #000 !important; }
-.footer__link.is-active { border-bottom-color: #FF00B3 !important; }
+.footer__link.is-active { border-bottom-color: #FF69C4 !important; }
 
 /* menu buttons: the white box reaches down to the bottom of the screen; no black frame on NO / EN */
 .footer__nav { align-items: flex-end; height: 100%; }
@@ -2186,7 +2186,7 @@ h2.dict-entry__word a,
 .subpage--dict .subpage__subtitle { max-width: none !important; }
 
 /* the dictionary: every colour the strong pink, links blue */
-.subpage--dict .dict-entry { --accent: #FF00B3 !important; }
+.subpage--dict .dict-entry { --accent: #FF69C4 !important; }
 .subpage--dict .dict-entry__link a, .subpage--dict a[target="_blank"] { color: var(--blue) !important; }
 /* the translation in the other language: the same type as «adjektiv · IV. Hverdagslig romtid» */
 .dict-entry__alt {
@@ -2197,7 +2197,7 @@ h2.dict-entry__word a,
 }
 
 /* the bottom menu: «Spiral» turns the strong pink when it is the page you are on */
-.footer .footer__link.footer__link--spiral.is-active { color: #FF00B3 !important; }
+.footer .footer__link.footer__link--spiral.is-active { color: #FF69C4 !important; }
 
 /* the Information page's title: the same type as the blog's title (Geist, light) */
 .subpage--info .subpage__head h1 {
@@ -2223,7 +2223,7 @@ h2.dict-entry__word a,
 .spiral-item > .asset .asset-dictcard { pointer-events: auto; cursor: pointer; }
 
 /* the dictionary: the word that is open in the sidebar */
-.dict-entry.is-open h2.dict-entry__word a { color: var(--accent, #FF00B3) !important; }
+.dict-entry.is-open h2.dict-entry__word a { color: var(--accent, #FF69C4) !important; }
 .dict-entry h2.dict-entry__word a { cursor: zoom-in; }
 
 /* «Mitt stjernesystem»: everything in the panel fits on the screen (tighter type and spacing) */
@@ -2283,7 +2283,7 @@ h2.dict-entry__word a,
   font-size: 12px; line-height: 1; cursor: pointer;
 }
 .film-ctrl button svg { width: 15px; height: 15px; }
-.film-ctrl button:hover { background: #FF00B3; }
+.film-ctrl button:hover { background: #FF69C4; }
 .film-ctrl button.is-muted { background: #fff; color: #000; box-shadow: inset 0 0 0 1.5px #000; }
 /* on the spiral: in the middle of the film, at its bottom */
 .film-ctrl--spiral { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); z-index: 3; }
@@ -2354,11 +2354,11 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
 .story-bar__list, .story-bar__subs { list-style: none; margin: 0; padding: 0; }
 .story-bar__list { display: grid; gap: 2px; padding: 4px 0; border-top: 1px solid rgba(0, 0, 0, 0.15); }
 .story-bar__list > li > button { font-size: 16px; padding: 5px 0; color: #000; }
-.story-bar__list > li.is-current > button { color: #FF00B3; }
+.story-bar__list > li.is-current > button { color: #FF69C4; }
 .story-bar__list .story-nav__roman { display: inline-block; min-width: 2.4em; color: rgba(0, 0, 0, 0.5); }
 .story-bar__subs { padding: 0 0 6px 2.4em; display: grid; gap: 1px; }
 .story-bar__subs button { font-size: 14px; padding: 3px 0; color: rgba(0, 0, 0, 0.75); }
-.story-bar__subs li.is-current button { color: #FF00B3; }
+.story-bar__subs li.is-current button { color: #FF69C4; }
 
 /* film buttons: the icons sit exactly in the middle of their circles */
 .film-ctrl button { line-height: 0; }
@@ -2367,16 +2367,16 @@ body:has(.film-bar) .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px
 .film-bar .film-ctrl { align-items: center; }
 .film-bar .film-ctrl button svg { width: 14px; height: 14px; }
 .film-bar__title { color: #000; text-decoration: none; }
-.film-bar__title:hover { color: #FF00B3; text-decoration: underline; }
+.film-bar__title:hover { color: #FF69C4; text-decoration: underline; }
 .film-bar__stop { display: inline-grid; place-items: center; height: 26px; }
 .film-bar__title { font-style: normal !important; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; }
 .film-bar__title { font-weight: 300 !important; letter-spacing: 0.01em; }
 .film-bar__title { font-weight: 100 !important; }
 
 /* the film's play and sound buttons in the strong pink (black on hover) */
-.film-ctrl button { background: #FF00B3; color: #fff; }
+.film-ctrl button { background: #FF69C4; color: #fff; }
 .film-ctrl button:hover { background: #000; }
-.film-ctrl button.is-muted { background: #fff; color: #FF00B3; box-shadow: inset 0 0 0 1.5px #FF00B3; }
+.film-ctrl button.is-muted { background: #fff; color: #FF69C4; box-shadow: inset 0 0 0 1.5px #FF69C4; }
 .film-ctrl--spiral { z-index: 60 !important; }
 .film-ctrl, .film-ctrl button { pointer-events: auto !important; }
 
@@ -2459,16 +2459,16 @@ html.theme-dark { color-scheme: dark; }
   font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
 }
 .contact-form textarea { resize: vertical; min-height: 110px; }
-.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid #FF00B3; outline-offset: 0; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid #FF69C4; outline-offset: 0; }
 .contact-form .btn { justify-self: start; }
 .contact-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .contact-form__note, .contact-form__done { margin: 0; font-size: 14px; }
-.contact-form__done { margin-top: 16px; color: #FF00B3; }
+.contact-form__done { margin-top: 16px; color: #FF69C4; }
 
 /* «Om INCIDENTIA NOVA» on the information page */
 .info-about__heading { margin-top: 0; }
 .info-about__quote {
-  margin: 1.2em 0; padding: 0 0 0 18px; border-left: 3px solid #FF00B3;
+  margin: 1.2em 0; padding: 0 0 0 18px; border-left: 3px solid #FF69C4;
   font-style: italic; font-weight: 300;
 }
 .info-about__note { font-size: 13px; opacity: 0.7; }
@@ -2506,7 +2506,7 @@ html.theme-dark { color-scheme: dark; }
 .film-full { justify-items: stretch !important; }
 .film-full__bar { display: flex; align-items: center; gap: 12px; }
 .film-seek { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-variant-numeric: tabular-nums; }
-.film-seek input[type="range"] { flex: 1; min-width: 60px; accent-color: #FF00B3; cursor: pointer; margin: 0; }
+.film-seek input[type="range"] { flex: 1; min-width: 60px; accent-color: #FF69C4; cursor: pointer; margin: 0; }
 .film-seek__time { white-space: nowrap; font-weight: 300; }
 .film-seek--bar { width: 220px; flex: 0 1 220px; }
 @media (max-width: 520px) { .film-seek--bar { width: 120px; flex-basis: 120px; } .film-seek--bar .film-seek__time:first-child { display: none; } }
@@ -2520,12 +2520,12 @@ html.theme-dark { color-scheme: dark; }
 .pw-req { gap: 12px; padding-top: 18px; border-top: 1px solid rgba(0,0,0,0.25); }
 .pw-req__toggle { all: unset; cursor: pointer; font-size: 14px; line-height: 1.45; color: #000; }
 .pw-req__toggle span { color: rgba(0,0,0,0.6); }
-.pw-req__toggle:hover, .pw-req__toggle:hover span { color: #FF00B3; }
+.pw-req__toggle:hover, .pw-req__toggle:hover span { color: #FF69C4; }
 .pw-req textarea { font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid #000; border-radius: 0; outline: none; resize: vertical; }
-.pw-req textarea:focus { border-color: #FF00B3; box-shadow: 0 0 0 2px rgba(255,0,179,0.2); }
+.pw-req textarea:focus { border-color: #FF69C4; box-shadow: 0 0 0 2px rgba(255,105,196,0.2); }
 .pw-req__btn { background: #fff; }
-.pw-req__btn:hover { background: #FF00B3; color: #fff; }
-.pw-req__done { margin: 0; font-size: 14px; line-height: 1.45; color: #FF00B3; }
+.pw-req__btn:hover { background: #FF69C4; color: #fff; }
+.pw-req__done { margin: 0; font-size: 14px; line-height: 1.45; color: #FF69C4; }
 /* password page: the green bar with NO / EN at the bottom, like the site's footer */
 .pw-gate { padding-bottom: calc(var(--footer-h) + 40px); }
 .pw-gate .pw-gate__footer { z-index: 1; }

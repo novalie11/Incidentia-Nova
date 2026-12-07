@@ -19,7 +19,7 @@ import SubPage from '../components/SubPage.jsx';
 
 const SWATCHES = [
   ['Grønn / Green', '#00FF00'],
-  ['Rosa / Pink', '#FF00B3'],
+  ['Rosa / Pink', '#FF69C4'],
   ['Svart / Black', '#000000'],
   ['Hvit / White', '#FFFFFF'],
   ['Blå / Blue', '#0011FF'],
