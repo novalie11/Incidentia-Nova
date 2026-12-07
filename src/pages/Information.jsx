@@ -47,6 +47,7 @@ export default function Information({ lang }) {
             return <p key={i}>{tx(p, lang)}</p>;
           })}
 
+          <div className="info-small">
           {chapters.length > 0 && (
             <>
               <h2 className="section-label">{lang === 'no' ? `${chapters.length} kapitler` : `${chapters.length} chapters`}</h2>
@@ -105,6 +106,7 @@ export default function Information({ lang }) {
               <li key={i}>{tx(item, lang)}</li>
             ))}
           </ol>
+          </div>
         </section>
 
         <aside className="info-side">

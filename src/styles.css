@@ -2600,3 +2600,6 @@ html.theme-dark .compass__close { background: #000; color: #fff; border-color: #
 .theme-btns--page { position: fixed !important; }
 .theme-btns--page { background: rgba(255, 255, 255, 0.88); padding: 3px; border-radius: 4px; }
 html.theme-dark .theme-btns--page { background: rgba(0, 0, 0, 0.8); }
+
+/* information page: chapters, colours and «how to navigate» much smaller than the about text */
+.subpage--info .info-small { zoom: 0.68; margin-top: 3.5em; }
