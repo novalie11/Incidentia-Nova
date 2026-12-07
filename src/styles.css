@@ -1876,7 +1876,7 @@ body.has-lightbox { overflow: hidden; }
 .lightbox__figure { cursor: zoom-out; }
 
 /* the menu at the bottom: more room, on a green band */
-.footer { background: #00FF00; padding: 0 20px 0 12px; }
+.footer { background: #F2F2F2; padding: 0 20px 0 12px; }
 .footer__link { padding: 0 20px; }
 .footer__link:hover { color: #000; border-bottom-color: #000; }
 .footer__link.is-active { color: #000; border-bottom-color: #FF69C4; border-bottom-width: 4px; }
@@ -2526,7 +2526,7 @@ html.theme-dark { color-scheme: dark; }
 .pw-req__btn { background: #fff; }
 .pw-req__btn:hover { background: #FF69C4; color: #fff; }
 .pw-req__done { margin: 0; font-size: 14px; line-height: 1.45; color: #FF69C4; }
-/* password page: the green bar with NO / EN at the bottom, like the site's footer */
+/* password page: the bar with NO / EN at the bottom, like the site's footer */
 .pw-gate { padding-bottom: calc(var(--footer-h) + 40px); }
 .pw-gate .pw-gate__footer { z-index: 1; }
 .pw-gate .pw-gate__footer .lang-toggle, .pw-gate .pw-gate__footer .lang-toggle * { font-family: inherit; }
@@ -2570,3 +2570,4 @@ html.theme-dark .pw-gate__logo { filter: invert(1); }
 .subpage--info .info-grid li p {
   text-align: justify; hyphens: auto; -webkit-hyphens: auto;
 }
+html.theme-dark .footer { background: #1E1E1E !important; }
