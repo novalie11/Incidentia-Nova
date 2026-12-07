@@ -6,7 +6,6 @@ import { useLang } from '../lib/hooks.js';
 
 /* the password page's texts, one language at a time (NO / EN in the green bar at the bottom) */
 const T = {
-  intro: { no: 'Forhåndsvisning – åpner 11. desember.', en: 'Preview – opens 11 December.' },
   password: { no: 'Passord', en: 'Password' },
   wrong: { no: 'Feil passord', en: 'Wrong password' },
   enter: { no: 'Gå inn ★', en: 'Enter ★' },
@@ -101,7 +100,6 @@ export default function PasswordGate({ onUnlock }) {
     <div className="pw-gate">
       <form className="pw-gate__box" onSubmit={submit}>
         <h1 className="pw-gate__title"><img className="pw-gate__logo" src={novaDrewLogo} alt="Incidentia Nova" /></h1>
-        <p className="pw-gate__text">{L('intro')}</p>
         <label className="pw-gate__label">
           <span>{L('password')}</span>
           <input type="password" value={value} onChange={(e) => { setValue(e.target.value); setWrong(false); }} autoFocus autoComplete="current-password" />

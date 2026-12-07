@@ -2532,3 +2532,4 @@ html.theme-dark { color-scheme: dark; }
 .pw-gate .pw-gate__footer .lang-toggle, .pw-gate .pw-gate__footer .lang-toggle * { font-family: inherit; }
 .pw-gate__logo { display: block; width: 150px; height: auto; }
 html.theme-dark .pw-gate__logo { filter: invert(1); }
+.pw-gate__logo { width: 260px; max-width: 70vw; margin: 0 auto 6px; }
