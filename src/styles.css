@@ -2526,3 +2526,7 @@ html.theme-dark { color-scheme: dark; }
 .pw-req__btn { background: #fff; }
 .pw-req__btn:hover { background: #FF00B3; color: #fff; }
 .pw-req__done { margin: 0; font-size: 14px; line-height: 1.45; color: #FF00B3; }
+/* password page: the green bar with NO / EN at the bottom, like the site's footer */
+.pw-gate { padding-bottom: calc(var(--footer-h) + 40px); }
+.pw-gate .pw-gate__footer { z-index: 1; }
+.pw-gate .pw-gate__footer .lang-toggle, .pw-gate .pw-gate__footer .lang-toggle * { font-family: inherit; }

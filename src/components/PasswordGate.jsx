@@ -1,5 +1,24 @@
 import { useState } from 'react';
 import { sendToNova } from './ContactForm.jsx';
+import LangToggle from './LangToggle.jsx';
+import { useLang } from '../lib/hooks.js';
+
+/* the password page's texts, one language at a time (NO / EN in the green bar at the bottom) */
+const T = {
+  intro: { no: 'Forhåndsvisning – åpner 11. desember.', en: 'Preview – opens 11 December.' },
+  password: { no: 'Passord', en: 'Password' },
+  wrong: { no: 'Feil passord', en: 'Wrong password' },
+  enter: { no: 'Gå inn ★', en: 'Enter ★' },
+  ask: { no: 'Har du ikke passord? Be om det her →', en: 'No password? Ask for it here →' },
+  askIntro: { no: 'Skriv navnet ditt og hvordan jeg kan nå deg, så sender jeg deg passordet.', en: 'Write your name and how I can reach you, and I will send you the password.' },
+  name: { no: 'Navn', en: 'Name' },
+  contact: { no: 'Mobil, e-post eller annet', en: 'Phone, e-mail or other' },
+  message: { no: 'Melding (valgfritt)', en: 'Message (optional)' },
+  send: { no: 'Be om passord', en: 'Ask for the password' },
+  sending: { no: 'Sender …', en: 'Sending …' },
+  sent: { no: 'Takk! Forespørselen er sendt. Du får passordet så snart jeg har sett den.', en: 'Thank you! The request has been sent. You will get the password as soon as I have seen it.' },
+  fail: { no: 'Forespørselen kom ikke fram. Prøv igjen litt senere.', en: 'The request did not get through. Please try again later.' },
+};
 
 /**
  * A simple password screen in front of the whole site, for the preview before the launch.
@@ -63,6 +82,8 @@ export function isUnlocked() {
 }
 
 export default function PasswordGate({ onUnlock }) {
+  const [lang, setLang] = useLang();
+  const L = (k) => T[k][lang];
   const [value, setValue] = useState('');
   const [wrong, setWrong] = useState(false);
   const submit = async (e) => {
@@ -79,15 +100,19 @@ export default function PasswordGate({ onUnlock }) {
     <div className="pw-gate">
       <form className="pw-gate__box" onSubmit={submit}>
         <p className="pw-gate__title">INCIDENTIA NOVA</p>
-        <p className="pw-gate__text">Forhåndsvisning – åpner 11. desember.<br />Preview – opens 11 December.</p>
+        <p className="pw-gate__text">{L('intro')}</p>
         <label className="pw-gate__label">
-          <span>Passord / Password</span>
+          <span>{L('password')}</span>
           <input type="password" value={value} onChange={(e) => { setValue(e.target.value); setWrong(false); }} autoFocus autoComplete="current-password" />
         </label>
-        {wrong && <p className="pw-gate__wrong">Feil passord / Wrong password</p>}
-        <button type="submit" className="pw-gate__btn">Gå inn ★</button>
+        {wrong && <p className="pw-gate__wrong">{L('wrong')}</p>}
+        <button type="submit" className="pw-gate__btn">{L('enter')}</button>
       </form>
-      <PasswordRequest />
+      <PasswordRequest L={L} />
+      <footer className="footer pw-gate__footer">
+        <span />
+        <div className="footer__right"><LangToggle lang={lang} setLang={setLang} /></div>
+      </footer>
     </div>
   );
 }
@@ -97,7 +122,7 @@ export default function PasswordGate({ onUnlock }) {
  * The name and a way to reach the person (mobile, e-mail or something else) go to Nova's e-mail,
  * so she knows who asks and can send them the password herself.
  */
-function PasswordRequest() {
+function PasswordRequest({ L }) {
   const [open, setOpen] = useState(false);
   const [status, setStatus] = useState(null); // null | 'sending' | 'sent' | 'fail'
   const onSubmit = async (e) => {
@@ -117,8 +142,7 @@ function PasswordRequest() {
   if (status === 'sent') {
     return (
       <p className="pw-gate__box pw-req__done">
-        Takk! Forespørselen er sendt. Du får passordet så snart jeg har sett den.<br />
-        Thank you! The request has been sent. You will get the password as soon as I have seen it.
+        {L('sent')}
       </p>
     );
   }
@@ -126,7 +150,7 @@ function PasswordRequest() {
     return (
       <div className="pw-gate__box pw-req">
         <button type="button" className="pw-req__toggle" onClick={() => setOpen(true)}>
-          Har du ikke passord? Be om det her → <br /><span>No password? Ask for it here →</span>
+          {L('ask')}
         </button>
       </div>
     );
@@ -134,26 +158,25 @@ function PasswordRequest() {
   return (
     <form className="pw-gate__box pw-req pw-req--open" onSubmit={onSubmit}>
       <p className="pw-gate__text">
-        Skriv navnet ditt og hvordan jeg kan nå deg, så sender jeg deg passordet.<br />
-        Write your name and how I can reach you, and I will send you the password.
+        {L('askIntro')}
       </p>
       <label className="pw-gate__label">
-        <span>Navn / Name</span>
+        <span>{L('name')}</span>
         <input type="text" name="name" required maxLength={120} autoComplete="name" autoFocus />
       </label>
       <label className="pw-gate__label">
-        <span>Mobil, e-post eller annet / Phone, e-mail or other</span>
+        <span>{L('contact')}</span>
         <input type="text" name="contact" required maxLength={200} autoComplete="email" />
       </label>
       <label className="pw-gate__label">
-        <span>Melding (valgfritt) / Message (optional)</span>
+        <span>{L('message')}</span>
         <textarea name="message" rows={3} maxLength={2000} />
       </label>
       <input type="checkbox" name="botcheck" className="contact-form__trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <button type="submit" className="pw-gate__btn pw-req__btn" disabled={status === 'sending'}>
-        {status === 'sending' ? 'Sender … / Sending …' : 'Be om passord / Ask for the password'}
+        {L(status === 'sending' ? 'sending' : 'send')}
       </button>
-      {status === 'fail' && <p className="pw-gate__wrong">Forespørselen kom ikke fram. Prøv igjen litt senere. / It did not get through, please try again later.</p>}
+      {status === 'fail' && <p className="pw-gate__wrong">{L('fail')}</p>}
     </form>
   );
 }
