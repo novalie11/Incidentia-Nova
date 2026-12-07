@@ -367,6 +367,9 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     const el = stageRef.current;
     if (!el || !active) return undefined;
     const onWheel = (e) => {
+      // over the story column (or the star system's panel): scroll its text when it is longer than the column
+      const panel = e.target.closest?.('.story-nav, .story-bar');
+      if (panel && panel.scrollHeight > panel.clientHeight + 1) return;
       e.preventDefault();
       const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? opts.current.vp.h : 1;
       const d = (Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX) * unit;

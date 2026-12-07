@@ -2510,3 +2510,6 @@ html.theme-dark { color-scheme: dark; }
 .film-seek__time { white-space: nowrap; font-weight: 300; }
 .film-seek--bar { width: 220px; flex: 0 1 220px; }
 @media (max-width: 520px) { .film-seek--bar { width: 120px; flex-basis: 120px; } .film-seek--bar .film-seek__time:first-child { display: none; } }
+
+/* the story column and the star system's panel scroll on their own when the text is longer than the screen */
+.story-nav, .story-bar.story-bar--phone { overflow-y: auto !important; overscroll-behavior: contain; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
