@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { sendToNova } from './ContactForm.jsx';
 import LangToggle from './LangToggle.jsx';
+import novaDrewLogo from '../../content/spiral/05 rød - Design/nova drew.png?url';
 import { useLang } from '../lib/hooks.js';
 
 /* the password page's texts, one language at a time (NO / EN in the green bar at the bottom) */
@@ -99,7 +100,7 @@ export default function PasswordGate({ onUnlock }) {
   return (
     <div className="pw-gate">
       <form className="pw-gate__box" onSubmit={submit}>
-        <p className="pw-gate__title">INCIDENTIA NOVA</p>
+        <h1 className="pw-gate__title"><img className="pw-gate__logo" src={novaDrewLogo} alt="Incidentia Nova" /></h1>
         <p className="pw-gate__text">{L('intro')}</p>
         <label className="pw-gate__label">
           <span>{L('password')}</span>
