@@ -2513,3 +2513,4 @@ html.theme-dark { color-scheme: dark; }
 
 /* the story column and the star system's panel scroll on their own when the text is longer than the screen */
 .story-nav, .story-bar.story-bar--phone { overflow-y: auto !important; overscroll-behavior: contain; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
+.film-seek, .film-seek * { font-style: normal !important; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif !important; }
