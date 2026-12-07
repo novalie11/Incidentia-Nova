@@ -2632,3 +2632,8 @@ html.theme-dark .theme-btns--page { background: rgba(0, 0, 0, 0.8); }
 .subpage--info .info-about p.info-about__note, .subpage--info .info-about__note {
   text-align: left !important; hyphens: manual !important; -webkit-hyphens: manual !important;
 }
+
+/* information page: no empty line above the text; the text a little thinner; the quote a little larger */
+.subpage--info .info-about > :first-child { margin-top: 0 !important; }
+.subpage--info .info-about p { font-weight: 300 !important; }
+.subpage--info .info-about .info-about__quote { font-size: 1.2em !important; line-height: 1.55 !important; font-weight: 400 !important; }
