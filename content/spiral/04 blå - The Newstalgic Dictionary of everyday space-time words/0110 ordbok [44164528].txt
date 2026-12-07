@@ -1,6 +1,7 @@
 tittel: Ordbok: oppslag
 title: Dictionary: spread
 kapittel: 7.2
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 Et oppslag i ordboken med et diagram over ordslekter. Norsk etymologisk ordbok:
 

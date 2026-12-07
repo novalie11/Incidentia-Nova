@@ -1,6 +1,7 @@
 tittel: Ordbok: penumbra og perigeum
 title: Dictionary: penumbra and perigee
 kapittel: 6.2
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 Penumbra – halvskyggen ved en formørkelse – og perigeum, punktet der månen er nærmest jorda. Norsk etymologisk ordbok.
 

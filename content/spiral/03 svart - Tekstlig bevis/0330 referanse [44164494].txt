@@ -1,5 +1,6 @@
 tittel: Norsk etymologisk ordbok: metafysikk
 title: Norwegian etymological dictionary: metaphysics
 kapittel: 4.1
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 

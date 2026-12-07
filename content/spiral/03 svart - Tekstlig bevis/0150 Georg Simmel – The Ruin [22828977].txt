@@ -2,6 +2,7 @@ tittel: Georg Simmel – The Ruin
 title: Georg Simmel – The Ruin
 lenke: https://maxryynanen.net/wp-content/uploads/2016/06/Simmel_Ruins.pdf
 kapittel: 5.3
+kilde: Georg Simmel, «Die Ruine», i Philosophische Kultur, Werner Klinkhardt, 1911
 
 Georg Simmel, «The Ruin» (1911) – essayet om ruinen som stedet der naturen tar tilbake det mennesket har bygget.
 

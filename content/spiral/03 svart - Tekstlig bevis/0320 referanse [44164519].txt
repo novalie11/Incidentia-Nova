@@ -1,5 +1,6 @@
 tittel: Norsk etymologisk ordbok: fortuna
 title: Norwegian etymological dictionary: fortuna
 kapittel: 8.3
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 

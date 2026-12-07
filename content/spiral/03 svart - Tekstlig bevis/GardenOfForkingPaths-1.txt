@@ -1,6 +1,7 @@
 tittel: Hagen med stier som deler seg (I)
 title: The Garden of Forking Paths (I)
 kapittel: 3.2
+kilde: Jorge Luis Borges, «El jardín de senderos que se bifurcan», Editorial Sur, 1941
 
 Første oppslag av Jorge Luis Borges' novelle «The Garden of Forking Paths», skannet og bearbeidet.
 

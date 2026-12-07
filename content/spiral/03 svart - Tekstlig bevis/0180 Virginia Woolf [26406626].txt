@@ -1,6 +1,7 @@
 tittel: Virginia Woolf om skjønnhet
 title: Virginia Woolf on beauty
 kapittel: 2.2
+kilde: Virginia Woolf, Selected Diaries, red. Anne Olivier Bell, Vintage, 2008
 
 Fra Virginia Woolfs dagbøker: om en skjønnhet så overveldende at man nesten misliker ikke å kunne fange alt.
 

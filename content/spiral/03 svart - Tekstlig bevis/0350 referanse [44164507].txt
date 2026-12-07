@@ -1,6 +1,7 @@
 tittel: Norsk etymologisk ordbok: Oksidenten
 title: Norwegian etymological dictionary: the Occident
 kapittel: 4.1
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 Oksidenten – «der sola går ned».
 

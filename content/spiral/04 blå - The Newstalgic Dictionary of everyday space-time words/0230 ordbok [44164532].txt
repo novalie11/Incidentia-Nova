@@ -1,6 +1,7 @@
 tittel: Ordbok: simsalabim og sjaman
 title: Dictionary: simsalabim and shaman
 kapittel: 8.2
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 Trylleordet «simsalabim», sirenen og sjamanen.
 

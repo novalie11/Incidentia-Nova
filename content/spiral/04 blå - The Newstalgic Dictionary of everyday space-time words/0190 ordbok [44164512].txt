@@ -1,6 +1,7 @@
 tittel: Ordbok: majevtikk
 title: Dictionary: maieutics
 kapittel: 7.2
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 Majevtikk – med rosa lapper i boken. Norsk etymologisk ordbok.
 

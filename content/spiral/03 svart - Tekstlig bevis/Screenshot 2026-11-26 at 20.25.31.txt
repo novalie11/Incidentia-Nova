@@ -1,6 +1,7 @@
 tittel: The Ruin, bearbeidet (I)
 title: The Ruin, reworked (I)
 kapittel: 5.3
+kilde: Georg Simmel, «Die Ruine», i Philosophische Kultur, Werner Klinkhardt, 1911
 
 Simmels «The Ruin» med en svart fugl klippet inn over teksten.
 

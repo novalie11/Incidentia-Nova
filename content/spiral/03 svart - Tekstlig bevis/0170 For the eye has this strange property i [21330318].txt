@@ -1,6 +1,7 @@
 kapittel: 2.2
 tittel: Virginia Woolf – Street Haunting (1927)
 title: Virginia Woolf – Street Haunting (1927)
+kilde: Virginia Woolf, «Street Haunting: A London Adventure», The Yale Review, 1927
 
 “For øyet har denne merkelige egenskapen: det hviler bare på skjønnhet; som en sommerfugl søker det farger og varmer seg i lyset. Timen bør være kveld og årstiden vinter.”
 

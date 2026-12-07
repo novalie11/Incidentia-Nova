@@ -2,6 +2,7 @@ tittel: Walter Benjamin Passasjeverket (Das Passagen-Werk)
 kapittel: 7.2
 title: Walter Benjamin's The Arcades Project. (Das Passagen-Werk)
 sted: ILFR
+kilde: Walter Benjamin, Passasjeverket (Das Passagen-Werk, Suhrkamp, 1982)
 
 Skan
 

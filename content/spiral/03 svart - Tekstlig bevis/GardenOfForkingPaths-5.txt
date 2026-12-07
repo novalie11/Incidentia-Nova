@@ -1,6 +1,7 @@
 tittel: Hagen med stier som deler seg (V)
 title: The Garden of Forking Paths (V)
 kapittel: 3.2
+kilde: Jorge Luis Borges, «El jardín de senderos que se bifurcan», Editorial Sur, 1941
 
 Oppslag med markeringer der tiden forgreiner seg i mange samtidige fremtider.
 

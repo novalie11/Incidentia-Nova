@@ -1,6 +1,7 @@
 tittel: Norsk etymologisk ordbok: glamour
 title: Norwegian etymological dictionary: glamour
 kapittel: 6.1
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 Oppslaget om «glamour», som kommer av «grammar» – magisk skjønnhet og lærdom i samme ord.
 

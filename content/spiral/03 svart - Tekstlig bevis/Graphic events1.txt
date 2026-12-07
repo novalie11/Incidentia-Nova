@@ -1,6 +1,7 @@
 tittel: Graphic events i mørket
 title: Graphic events in the dark
 kapittel: 1.5
+kilde: James Dyer og Nick Deakin (red.), Graphic Events: A Realist Account of Graphic Design, Onomatopee, 2022
 
 Et oppslag fra «Graphic Events» invertert til svart, med tegnede stjerner og en liten figur.
 

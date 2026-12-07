@@ -1,6 +1,7 @@
 tittel: The Ruin, bearbeidet (II)
 title: The Ruin, reworked (II)
 kapittel: 5.3
+kilde: Georg Simmel, «Die Ruine», i Philosophische Kultur, Werner Klinkhardt, 1911
 
 Teksten revner som en mur: «a return to earth» blir bokstavelig.
 

@@ -1,5 +1,6 @@
 tittel: Norsk etymologisk ordbok: parallakse
 title: Norwegian etymological dictionary: parallax
 kapittel: 4.2
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 

@@ -1,6 +1,7 @@
 tittel: Hagen med stier som deler seg (IV)
 title: The Garden of Forking Paths (IV)
 kapittel: 3.2
+kilde: Jorge Luis Borges, «El jardín de senderos que se bifurcan», Editorial Sur, 1941
 
 Labyrinten som en bok, og boken som en labyrint.
 

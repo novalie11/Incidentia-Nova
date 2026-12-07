@@ -1,6 +1,7 @@
 tittel: Graphic Events, skannet oppslag
 title: Graphic Events, scanned spread
 kapittel: 7.3
+kilde: James Dyer og Nick Deakin (red.), Graphic Events: A Realist Account of Graphic Design, Onomatopee, 2022
 
 Et skannet oppslag fra «Graphic Events» med fargede markeringer.
 

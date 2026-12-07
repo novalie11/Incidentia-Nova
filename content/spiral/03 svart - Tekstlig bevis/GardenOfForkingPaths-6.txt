@@ -1,6 +1,7 @@
 tittel: Hagen med stier som deler seg (VI)
 title: The Garden of Forking Paths (VI)
 kapittel: 3.2
+kilde: Jorge Luis Borges, «El jardín de senderos que se bifurcan», Editorial Sur, 1941
 
 «The Garden of Forking Paths» – romanen som er en gåte om tid.
 

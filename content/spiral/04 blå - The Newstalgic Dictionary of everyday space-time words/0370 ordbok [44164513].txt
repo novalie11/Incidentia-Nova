@@ -1,5 +1,6 @@
 tittel: Ordbok: transcendent
 title: Dictionary: transcendent
 kapittel: 4.1
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 

@@ -1,6 +1,7 @@
 tittel: The Ruin (III)
 title: The Ruin (III)
 kapittel: 5.3
+kilde: Georg Simmel, «Die Ruine», i Philosophische Kultur, Werner Klinkhardt, 1911
 
 Oppslaget der en sprekk begynner å gå gjennom siden.
 

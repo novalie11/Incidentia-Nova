@@ -1,6 +1,7 @@
 tittel: Ordbok: lykke
 title: Dictionary: luck
 kapittel: 8.3
+kilde: Yann de Caprona, Norsk etymologisk ordbok. Tematisk ordnet, Kagge forlag, 2013
 
 Ordet «lykke» – skjebne, hell og velvære – og hvordan det ble til.
 
