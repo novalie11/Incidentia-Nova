@@ -3,7 +3,7 @@ import DraftingGrid from './DraftingGrid.jsx';
 import ThemeButtons from './ThemeButtons.jsx';
 
 /** Interface 4 — shared scrollable layout for the four sub-pages. */
-export default function SubPage({ content, lang, wide = false, className = '', titleLogo = null, children }) {
+export default function SubPage({ content, lang, wide = false, className = '', titleLogo = null, titleExtra = null, children }) {
   return (
     <div className={`subpage ${className}`}>
       <ThemeButtons lang={lang} className="theme-btns--page" />
@@ -16,9 +16,10 @@ export default function SubPage({ content, lang, wide = false, className = '', t
         </a>
         <header className="subpage__head">
           {content.kicker && <p className="kicker mono">{tx(content.kicker, lang)}</p>}
-          <h1 className={`${content.titleSans ? 'subpage__title--sans' : ''} ${titleLogo ? 'subpage__title--logo' : ''}`}>
+          <h1 className={`${content.titleSans ? 'subpage__title--sans' : ''} ${titleLogo || titleExtra ? 'subpage__title--logo' : ''}`}>
             {tx(content.title, lang)}
             {titleLogo && <img className="subpage__title-logo" src={titleLogo} alt="Nova Drew" data-art="" />}
+            {titleExtra}
           </h1>
           {content.subtitle && <p className="subpage__subtitle">{tx(content.subtitle, lang)}</p>}
         </header>

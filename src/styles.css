@@ -2593,3 +2593,10 @@ html.theme-dark .compass { background: rgba(0, 0, 0, 0.92); }
 html.theme-dark .compass__close { background: #000; color: #fff; border-color: #fff; }
 @media (max-width: 760px) { .theme-btns .compass-btn { width: 26px; height: 26px; } }
 .compass__svg text { stroke: none; fill: #FF69C4; }
+
+/* the compass beside the «Blogg» title (phones only) */
+.subpage__head .compass-btn { width: 1.05em; height: 1.05em; padding: 0; border: 0; background: transparent; cursor: pointer; display: block; }
+/* the moon and the star stay in the top right corner while the page scrolls */
+.theme-btns--page { position: fixed !important; }
+.theme-btns--page { background: rgba(255, 255, 255, 0.88); padding: 3px; border-radius: 4px; }
+html.theme-dark .theme-btns--page { background: rgba(0, 0, 0, 0.8); }

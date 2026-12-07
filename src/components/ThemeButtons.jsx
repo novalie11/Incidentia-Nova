@@ -1,7 +1,6 @@
 import { useTheme } from '../lib/darkMode.js';
 import moonIcon from '../assets/theme-moon.png';
 import starIcon from '../assets/theme-star.png';
-import Compass from './Compass.jsx';
 
 /** Light and dark, hidden by the mathematics in the top right corner: the moon for dark, the star for light. */
 export default function ThemeButtons({ lang, className = '' }) {
@@ -15,7 +14,6 @@ export default function ThemeButtons({ lang, className = '' }) {
       <button type="button" className={!dark ? 'is-on' : ''} aria-pressed={!dark} onClick={() => setDark(false)} title={no ? 'Lys modus' : 'Light mode'} aria-label={no ? 'Lys modus' : 'Light mode'}>
         <img src={starIcon} alt="" data-art="" />
       </button>
-      <Compass lang={lang} />
     </div>
   );
 }

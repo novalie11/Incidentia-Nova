@@ -5,6 +5,7 @@ import { BANDS } from '../data/archiveItems.js';
 import { blogItems } from '../data/loadContent.js';
 import { tx, locale } from '../i18n.js';
 import SubPage from '../components/SubPage.jsx';
+import Compass from '../components/Compass.jsx';
 import PlaceLink from '../components/PlaceLink.jsx';
 import { StarToggle } from '../components/StarIcon.jsx';
 import { useStars } from '../lib/hooks.js';
@@ -134,13 +135,13 @@ function FolderPosts({ lang }) {
 export default function Blog({ lang }) {
   if (blogItems.length) {
     return (
-      <SubPage content={c} lang={lang} wide>
+      <SubPage content={c} lang={lang} wide titleExtra={<Compass lang={lang} />}>
         <FolderPosts lang={lang} />
       </SubPage>
     );
   }
   return (
-    <SubPage content={c} lang={lang} wide>
+    <SubPage content={c} lang={lang} wide titleExtra={<Compass lang={lang} />}>
       <div className="blog-grid">
         {c.posts.map((p, i) => {
           const style = { '--accent': BANDS[p.band]?.color ?? '#000000' };
