@@ -47,66 +47,6 @@ export default function Information({ lang }) {
             return <p key={i}>{tx(p, lang)}</p>;
           })}
 
-          <div className="info-small">
-          {chapters.length > 0 && (
-            <>
-              <h2 className="section-label">{lang === 'no' ? `${chapters.length} kapitler` : `${chapters.length} chapters`}</h2>
-              <ol className="chapters">
-                {chapters.map((ch) => (
-                  <li key={ch.num} className="chapter">
-                    <a className="chapter__title" href={`#/spiral/kapittel-${ch.num}`}>
-                      <span className="mono">{ch.roman}.</span> {tx(ch.title, lang)}
-                    </a>
-                    {ch.intro && <p className="chapter__intro">{tx(ch.intro, lang)}</p>}
-                    {ch.subs.length > 1 && (
-                      <p className="chapter__subs mono">
-                        {ch.subs.map((s) => `${s.key} ${tx(s.title, lang)}`).join('  ·  ')}
-                      </p>
-                    )}
-                  </li>
-                ))}
-              </ol>
-            </>
-          )}
-
-          <h2 className="section-label">{lang === 'no' ? 'Fargene i spiralen' : 'The colours of the spiral'}</h2>
-          <ul className="bands">
-            {Object.entries(BANDS)
-              .filter(([key]) => key !== 'kapittel')
-              .map(([key, b]) => {
-                const n = archiveItems.filter((i) => i.band === key && !i.isChapter).length;
-                if (!n) return null;
-                return (
-                  <li key={key} className="band-key">
-                    <span className="band-key__swatch" style={{ background: b.color }} aria-hidden="true" />
-                    <span className="band-key__body">
-                      <span className="band-key__label">{tx(b.label, lang)}</span>
-                      <span className="band-key__meta mono">
-                        {b.color} · {n} {lang === 'no' ? 'elementer' : 'elements'}
-                      </span>
-                      {BAND_TEXT[key] && <span className="band-key__text">{tx(BAND_TEXT[key], lang)}</span>}
-                    </span>
-                  </li>
-                );
-              })}
-            <li className="band-key">
-              <span className="band-key__swatch" style={{ background: '#000000' }} aria-hidden="true" />
-              <span className="band-key__body">
-                <span className="band-key__label">{lang === 'no' ? 'Kapittelkort' : 'Chapter cards'}</span>
-                <span className="band-key__text">
-                  {lang === 'no' ? 'De svarte kortene åpner hvert av de åtte kapitlene.' : 'The black cards open each of the eight chapters.'}
-                </span>
-              </span>
-            </li>
-          </ul>
-
-          <h2 className="section-label">{tx(c.howTo.title, lang)}</h2>
-          <ol className="numbered">
-            {c.howTo.items.map((item, i) => (
-              <li key={i}>{tx(item, lang)}</li>
-            ))}
-          </ol>
-          </div>
         </section>
 
         <aside className="info-side">
@@ -150,6 +90,74 @@ export default function Information({ lang }) {
             </ul>
           </div>
         </aside>
+      </div>
+      <div className="info-small-wrap">
+      <div className="info-small">
+      <div className="info-small__col info-small__col--chapters">
+      {chapters.length > 0 && (
+        <>
+          <h2 className="section-label">{lang === 'no' ? `${chapters.length} kapitler` : `${chapters.length} chapters`}</h2>
+          <ol className="chapters">
+            {chapters.map((ch) => (
+              <li key={ch.num} className="chapter">
+                <a className="chapter__title" href={`#/spiral/kapittel-${ch.num}`}>
+                  <span className="mono">{ch.roman}.</span> {tx(ch.title, lang)}
+                </a>
+                {ch.intro && <p className="chapter__intro">{tx(ch.intro, lang)}</p>}
+                {ch.subs.length > 1 && (
+                  <p className="chapter__subs mono">
+                    {ch.subs.map((s) => `${s.key} ${tx(s.title, lang)}`).join('  ·  ')}
+                  </p>
+                )}
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+
+      </div>
+      <div className="info-small__col">
+      <h2 className="section-label">{lang === 'no' ? 'Fargene i spiralen' : 'The colours of the spiral'}</h2>
+      <ul className="bands">
+        {Object.entries(BANDS)
+          .filter(([key]) => key !== 'kapittel')
+          .map(([key, b]) => {
+            const n = archiveItems.filter((i) => i.band === key && !i.isChapter).length;
+            if (!n) return null;
+            return (
+              <li key={key} className="band-key">
+                <span className="band-key__swatch" style={{ background: b.color }} aria-hidden="true" />
+                <span className="band-key__body">
+                  <span className="band-key__label">{tx(b.label, lang)}</span>
+                  <span className="band-key__meta mono">
+                    {b.color} · {n} {lang === 'no' ? 'elementer' : 'elements'}
+                  </span>
+                  {BAND_TEXT[key] && <span className="band-key__text">{tx(BAND_TEXT[key], lang)}</span>}
+                </span>
+              </li>
+            );
+          })}
+        <li className="band-key">
+          <span className="band-key__swatch" style={{ background: '#000000' }} aria-hidden="true" />
+          <span className="band-key__body">
+            <span className="band-key__label">{lang === 'no' ? 'Kapittelkort' : 'Chapter cards'}</span>
+            <span className="band-key__text">
+              {lang === 'no' ? 'De svarte kortene åpner hvert av de åtte kapitlene.' : 'The black cards open each of the eight chapters.'}
+            </span>
+          </span>
+        </li>
+      </ul>
+
+      </div>
+      <div className="info-small__col">
+      <h2 className="section-label">{tx(c.howTo.title, lang)}</h2>
+      <ol className="numbered">
+        {c.howTo.items.map((item, i) => (
+          <li key={i}>{tx(item, lang)}</li>
+        ))}
+      </ol>
+      </div>
+      </div>
       </div>
     </SubPage>
   );

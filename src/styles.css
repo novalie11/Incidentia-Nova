@@ -2603,3 +2603,21 @@ html.theme-dark .theme-btns--page { background: rgba(0, 0, 0, 0.8); }
 
 /* information page: chapters, colours and «how to navigate» much smaller than the about text */
 .subpage--info .info-small { zoom: 0.68; margin-top: 3.5em; }
+/* … in columns across (almost) the whole width at the bottom of the page */
+.subpage--info .info-small {
+  zoom: 0.72; margin-top: 0; padding-top: 2em; border-top: 1px solid #000;
+  display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 56px;
+}
+.subpage--info .info-small-wrap { width: calc(100vw - 12vw); margin: 4em 0 0 calc(50% - 50vw + 6vw); }
+.subpage--info .info-small .chapters { columns: 2; column-gap: 48px; }
+.subpage--info .info-small .chapter { break-inside: avoid; }
+.subpage--info .info-small .section-label:first-child { margin-top: 0; }
+@media (max-width: 1100px) {
+  .subpage--info .info-small { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .subpage--info .info-small__col--chapters { grid-column: 1 / -1; }
+}
+@media (max-width: 700px) {
+  .subpage--info .info-small { grid-template-columns: 1fr; }
+  .subpage--info .info-small-wrap { width: auto; margin-left: 0; }
+  .subpage--info .info-small .chapters { columns: 1; }
+}
