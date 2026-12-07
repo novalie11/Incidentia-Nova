@@ -5,11 +5,12 @@ import { BANDS } from '../data/archiveItems.js';
 import { blogItems } from '../data/loadContent.js';
 import { tx, locale } from '../i18n.js';
 import SubPage from '../components/SubPage.jsx';
+import { askTilt, startFoil } from '../lib/foil.js';
 import Compass from '../components/Compass.jsx';
 import PlaceLink from '../components/PlaceLink.jsx';
 import { StarToggle } from '../components/StarIcon.jsx';
 import { useStars } from '../lib/hooks.js';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useRef } from 'react';
 
 /** Fisher–Yates: a fresh random order. */
 const shuffle = (list) => {
@@ -35,6 +36,8 @@ const fmt = (iso, lang) => {
 /** A click on a picture on the blog shows it large; ← → step through the pictures, Esc or a click closes it. */
 function Lightbox({ list, index, setIndex, lang }) {
   const p = list[index];
+  const foilRef = useRef(null);
+  useEffect(() => startFoil(foilRef.current), [index]);
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === 'Escape') setIndex(null);
@@ -55,7 +58,10 @@ function Lightbox({ list, index, setIndex, lang }) {
         {p.kind === 'video' ? (
           <video key={p.id} src={p.src} muted loop autoPlay playsInline controls onClick={(e) => e.stopPropagation()} />
         ) : (
-          <img key={p.id} src={p.src} onLoad={markArt} alt={p.title ? tx(p.title, lang) : ''} />
+          <span className="foil" ref={foilRef}>
+            <img key={p.id} src={p.src} onLoad={markArt} alt={p.title ? tx(p.title, lang) : ''} />
+            <span className="foil__sheen" aria-hidden="true" />
+          </span>
         )}
         {(p.title || p.text) && (
           <figcaption>
@@ -86,7 +92,7 @@ function FolderPosts({ lang }) {
               key={p.id}
               className={`post post--image is-zoomable ${p.pdf ? 'post--pdf' : ''}`}
               style={style}
-              onClick={() => (p.pdf ? window.open(p.src, '_blank', 'noopener') : setOpen(pictures.indexOf(p)))}
+              onClick={() => { if (p.pdf) { window.open(p.src, '_blank', 'noopener'); return; } askTilt(); setOpen(pictures.indexOf(p)); }}
               title={p.pdf ? (lang === 'no' ? 'Åpne PDF-en i et nytt vindu' : 'Open the PDF in a new window') : lang === 'no' ? 'Klikk for å se større' : 'Click to see it larger'}
             >
               {p.pdf && <span className="pdf-badge mono">PDF ↗</span>}

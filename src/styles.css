@@ -2637,3 +2637,17 @@ html.theme-dark .theme-btns--page { background: rgba(0, 0, 0, 0.8); }
 .subpage--info .info-about > :first-child { margin-top: 0 !important; }
 .subpage--info .info-about p { font-weight: 300 !important; }
 .subpage--info .info-about .info-about__quote { font-size: 1.2em !important; line-height: 1.55 !important; font-weight: 400 !important; }
+
+/* «Foliesveip»: a faint hologram sweep over a picture opened large on the blog */
+.foil { position: relative; display: block; line-height: 0; --lx: 50%; --ly: 40%; }
+.foil__sheen {
+  position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light; opacity: 0.75;
+  background: linear-gradient(115deg,
+    rgba(255, 255, 255, 0) calc(var(--lx) - 40%),
+    rgba(255, 111, 168, 0.55) calc(var(--lx) - 18%),
+    rgba(255, 226, 140, 0.55) calc(var(--lx) - 6%),
+    rgba(255, 255, 255, 0.9) var(--lx),
+    rgba(140, 255, 190, 0.5) calc(var(--lx) + 8%),
+    rgba(127, 215, 255, 0.55) calc(var(--lx) + 18%),
+    rgba(255, 255, 255, 0) calc(var(--lx) + 40%));
+}
