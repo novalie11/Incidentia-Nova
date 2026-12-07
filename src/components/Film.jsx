@@ -21,7 +21,7 @@ function ensure(src, title, id) {
     master.preload = 'auto';
     master.style.display = 'none';
     document.body.appendChild(master);
-    ['play', 'pause', 'volumechange', 'ended', 'loadedmetadata'].forEach((ev) => master.addEventListener(ev, emit));
+    ['play', 'pause', 'volumechange', 'ended', 'loadedmetadata', 'durationchange', 'timeupdate', 'seeked'].forEach((ev) => master.addEventListener(ev, emit));
   }
   if (currentSrc !== src) {
     master.src = src;
@@ -43,6 +43,12 @@ export const film = {
     const v = ensure(src, title, id);
     v.muted = !v.muted;
     emit();
+  },
+  seek(src, t, title, id) {
+    const v = ensure(src, title, id);
+    const go = () => { try { v.currentTime = Math.max(0, Math.min(t, v.duration || t)); } catch { /* not ready */ } emit(); };
+    if (v.readyState >= 1) go();
+    else v.addEventListener('loadedmetadata', go, { once: true });
   },
   stop() {
     if (!master) return;
@@ -69,6 +75,8 @@ export function useFilm(src) {
     playing: mine && !master.paused,
     muted: mine ? master.muted : false,
     started: mine && (!master.paused || master.currentTime > 0),
+    time: mine ? master.currentTime : 0,
+    duration: mine && Number.isFinite(master.duration) ? master.duration : 0,
     title: currentTitle,
     id: currentId,
     src: currentSrc,
@@ -99,6 +107,45 @@ export function FilmControls({ item, lang, className = '' }) {
   );
 }
 
+const clock = (t) => {
+  const s = Math.max(0, Math.floor(t || 0));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+};
+
+/** A slider to move around in the film, with the time so far and the full length. */
+export function FilmSeek({ item, className = '' }) {
+  const f = useFilm(item.src);
+  const [dur, setDur] = useState(0);
+  // before the film has been started, its length is read from the file itself
+  useEffect(() => {
+    if (f.duration) return undefined;
+    const v = document.createElement('video');
+    v.preload = 'metadata';
+    v.src = item.src;
+    const done = () => Number.isFinite(v.duration) && setDur(v.duration);
+    v.addEventListener('loadedmetadata', done);
+    return () => { v.removeEventListener('loadedmetadata', done); v.removeAttribute('src'); v.load(); };
+  }, [item.src, f.duration]);
+  const total = f.duration || dur;
+  const stop = (e) => e.stopPropagation();
+  return (
+    <span className={`film-seek ${className}`} onPointerDown={stop} onClick={stop}>
+      <span className="film-seek__time">{clock(f.time)}</span>
+      <input
+        type="range"
+        min="0"
+        max={total || 1}
+        step="0.5"
+        value={Math.min(f.time, total || 1)}
+        onChange={(e) => film.seek(item.src, Number(e.target.value), item.title, item.id)}
+        aria-label="Spol i filmen / Seek in the film"
+        disabled={!total}
+      />
+      <span className="film-seek__time">{clock(total)}</span>
+    </span>
+  );
+}
+
 /** A silent copy of the film that follows the hidden player (and shows the film quietly before it is started). */
 export function FilmVideo({ item, className, style, variant }) {
   const ref = useRef(null);
@@ -123,6 +170,12 @@ export function FilmVideo({ item, className, style, variant }) {
     }
     return undefined;
   }, [f.playing, f.started, item.src]);
+  // moved with the slider while paused: the picture follows
+  useEffect(() => {
+    const v = ref.current;
+    if (!v || f.playing || !f.started || !master || currentSrc !== item.src) return;
+    if (Math.abs(v.currentTime - master.currentTime) > 0.25) { try { v.currentTime = master.currentTime; } catch { /* not ready */ } }
+  }, [f.time, f.playing, f.started, item.src]);
   return (
     <video
       ref={ref}
@@ -151,6 +204,7 @@ export function FilmBar({ lang }) {
         {f.title ? tx(f.title, lang) : 'Film'}
       </a>
       <FilmControls item={item} lang={lang} />
+      <FilmSeek item={item} className="film-seek--bar" />
       <button type="button" className="film-bar__stop" onClick={() => film.stop()} aria-label={tx(L.stop, lang)} title={tx(L.stop, lang)}>×</button>
     </div>
   );

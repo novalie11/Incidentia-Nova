@@ -2501,3 +2501,12 @@ html.theme-dark { color-scheme: dark; }
 /* if a part of the site runs into an error: a calm note instead of an empty page */
 .error-note { position: fixed; z-index: 60; left: 50%; top: 40%; transform: translate(-50%, -50%); padding: 18px 20px; background: #fff; border: 1px solid #000; text-align: center; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
 .error-note p { margin: 0 0 10px; }
+
+/* Oslo 1964: the slider to move around in the film */
+.film-full { justify-items: stretch !important; }
+.film-full__bar { display: flex; align-items: center; gap: 12px; }
+.film-seek { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-variant-numeric: tabular-nums; }
+.film-seek input[type="range"] { flex: 1; min-width: 60px; accent-color: #FF00B3; cursor: pointer; margin: 0; }
+.film-seek__time { white-space: nowrap; font-weight: 300; }
+.film-seek--bar { width: 220px; flex: 0 1 220px; }
+@media (max-width: 520px) { .film-seek--bar { width: 120px; flex-basis: 120px; } .film-seek--bar .film-seek__time:first-child { display: none; } }

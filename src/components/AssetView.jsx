@@ -1,6 +1,6 @@
 import { tx } from '../i18n.js';
 import { markArt } from '../lib/artCheck.js';
-import { FilmVideo, FilmControls } from './Film.jsx';
+import { FilmVideo, FilmControls, FilmSeek } from './Film.jsx';
 
 /**
  * Renders one archive item — an <img> for image/screenshot/gif, or a
@@ -93,7 +93,10 @@ export default function AssetView({ item, lang, variant = 'thumb', size }) {
     return (
       <div className="film-full">
         <FilmVideo item={item} className={cls} style={style} variant={variant} />
-        <FilmControls item={item} lang={lang} className="film-ctrl--full" />
+        <div className="film-full__bar">
+          <FilmControls item={item} lang={lang} className="film-ctrl--full" />
+          <FilmSeek item={item} className="film-seek--full" />
+        </div>
       </div>
     );
   }
