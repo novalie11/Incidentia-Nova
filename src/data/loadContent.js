@@ -617,6 +617,9 @@ export const blogAsItems = blogItems.map((p, i) => {
     thumb: p.thumb,
     band: 'blog',
     title: p.title || label,
+    untitled: !p.title, // a post without a title shows no heading in the side panel (only «◆ Blogg» above)
+    credit: p.credit,
+    link: p.link,
     text: isMedia ? undefined : p.text || { no: '', en: '' },
     description: isMedia ? p.text : undefined,
     coords: p.coords,
