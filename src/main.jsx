@@ -6,6 +6,7 @@ import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
 import PasswordGate, { isUnlocked } from './components/PasswordGate.jsx';
 import { useState } from 'react';
+import Stardust from './components/Stardust.jsx';
 
 /* Every visit — and every reload — starts the story from the beginning. The star system is kept: the stars you gave stay ready.
    A reload also goes back to the front page; a shared link to an element still opens that element. */
@@ -25,7 +26,12 @@ if (reloaded && window.location.hash) {
 /** The preview password comes first; then the site as usual. */
 function Root() {
   const [ok, setOk] = useState(isUnlocked);
-  return ok ? <App /> : <PasswordGate onUnlock={() => setOk(true)} />;
+  return (
+    <>
+      {ok ? <App /> : <PasswordGate onUnlock={() => setOk(true)} />}
+      <Stardust />
+    </>
+  );
 }
 
 createRoot(document.getElementById('root')).render(

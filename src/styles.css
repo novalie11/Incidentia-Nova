@@ -2571,3 +2571,25 @@ html.theme-dark .pw-gate__logo { filter: invert(1); }
   text-align: justify; hyphens: auto; -webkit-hyphens: auto;
 }
 html.theme-dark .footer { background: #1E1E1E !important; }
+
+/* «Stjernestøv»: Nova's pink symbols trail the mouse or a finger */
+.stardust { position: fixed; inset: 0; pointer-events: none; z-index: 2147483000; overflow: hidden; }
+.stardust__p { position: absolute; pointer-events: none; will-change: transform, opacity; }
+
+/* the compass: a small rose beside the moon and the star; tapped, it opens large */
+.theme-btns .compass-btn { width: 30px; height: 30px; padding: 0; opacity: 1; }
+.theme-btns .compass-btn:hover { transform: scale(1.12); }
+.compass__svg { display: block; width: 100%; height: auto; overflow: visible; }
+.compass__dial { transform-origin: 300px 300px; transition: transform 0.25s ease-out; }
+.compass {
+  position: fixed; inset: 0 0 var(--footer-h) 0; z-index: 950; display: grid; place-items: center; align-content: center; gap: 10px;
+  background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(3px); animation: page-in 0.3s var(--ease);
+}
+.compass .compass__svg--big { width: min(560px, 90vw, calc(100vh - var(--footer-h) - 140px)); }
+.compass__close { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border: 1px solid #000; background: #fff; font-size: 26px; line-height: 1; cursor: pointer; }
+.compass__bar { display: grid; justify-items: center; gap: 6px; min-height: 60px; }
+.compass__msg { margin: 0; font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 14px; color: #FF69C4; font-variant-numeric: tabular-nums; }
+html.theme-dark .compass { background: rgba(0, 0, 0, 0.92); }
+html.theme-dark .compass__close { background: #000; color: #fff; border-color: #fff; }
+@media (max-width: 760px) { .theme-btns .compass-btn { width: 26px; height: 26px; } }
+.compass__svg text { stroke: none; fill: #FF69C4; }
