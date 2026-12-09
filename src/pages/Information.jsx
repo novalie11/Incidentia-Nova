@@ -6,26 +6,18 @@ import nancyGif1 from '../../content/blog/Gif 1.gif?url';
 import nancyGif2 from '../../content/blog/Gif 2.gif?url';
 import novaDrewLogo from '../../content/spiral/05 rød - Design/nova drew.png?url';
 
-/** What each colour on the spiral stands for (keyed by the colour of its folder in content/spiral). */
-const BAND_TEXT = {
-  pink: { no: 'Fotografier av forfall og spor i byen – Decay Decor.', en: 'Photographs of decay and traces in the city – Decay Decor.' },
-  green: { no: 'Tid og rom i hverdagen: kvante, stjerner og stein.', en: 'Time and space in everyday life: quantum, stars and stone.' },
-  black: { no: 'Tekster og referanser som bærer prosjektet.', en: 'Texts and references that carry the project.' },
-  blue: { no: 'Ord og begreper fra den nystalgiske ordboken.', en: 'Words and terms from the newstalgic dictionary.' },
-  red: { no: 'Eget design: logoer, skisser og grafikk.', en: 'Own design: logos, sketches and graphics.' },
-};
 import { tx } from '../i18n.js';
 import SubPage from '../components/SubPage.jsx';
 
 /* the colophon's colours: the colours the elements carry (their frames and bands), plus the paper */
 const SWATCHES = [
-  ['Visuelt bevis / Visual evidence', '#FF69C4', BAND_TEXT.pink],
-  ['Hverdagslig romtid / Everyday space-time', '#00FF00', BAND_TEXT.green],
-  ['Tekstlig bevis / Textual evidence', '#000000', { no: 'Tekster og referanser som bærer prosjektet, og kortene som åpner de åtte kapitlene.', en: 'Texts and references that carry the project, and the cards that open the eight chapters.' }],
-  ['Ordboken / The dictionary', '#0011FF', BAND_TEXT.blue],
-  ['Design', '#FF8DE4', BAND_TEXT.red],
-  ['Blogg / Blog', '#FFB3DF', { no: 'Bloggen og footeren.', en: 'The blog and the footer.' }],
-  ['Papir / Paper', '#FFFFFF', { no: 'Bakgrunnen alt ligger på.', en: 'The ground everything lies on.' }],
+  [{ no: 'Visuelt bevis', en: 'Visual evidence' }, '#FF69C4'],
+  [{ no: 'Hverdagslig romtid', en: 'Everyday space-time' }, '#00FF00'],
+  [{ no: 'Tekstlig bevis', en: 'Textual evidence' }, '#000000'],
+  [{ no: 'Ordboken', en: 'The dictionary' }, '#0011FF'],
+  [{ no: 'Design', en: 'Design' }, '#FF8DE4'],
+  [{ no: 'Blogg', en: 'Blog' }, '#FFB3DF'],
+  [{ no: 'Papir', en: 'Paper' }, '#FFFFFF'],
 ];
 
 export default function Information({ lang }) {
@@ -87,14 +79,13 @@ export default function Information({ lang }) {
             <h2 className="section-label">{tx(c.colophon.title, lang)}</h2>
             <p className="colophon-text">{tx(c.colophon.text, lang)}</p>
             <ul className="swatches">
-              {SWATCHES.map(([name, hex, text]) => (
+              {SWATCHES.map(([name, hex]) => (
                 <li key={hex}>
                   <span className="swatch" style={{ background: hex }} />
                   <span className="mono">
-                    {name}
+                    {tx(name, lang)}
                     <br />
                     {hex}
-                    {text && <span className="swatch__text">{tx(text, lang)}</span>}
                   </span>
                 </li>
               ))}
