@@ -1,7 +1,7 @@
 sted: Oslo
 tittel: Bokstaver i gult
 title: Letters in yellow
-kapittel: 2.4
+kapittel: 1.5
 
 Nærbilde av svarte bokstaver på et refleksgult skilt, med sprekker som greiner seg som et tre.
 

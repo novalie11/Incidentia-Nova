@@ -66,7 +66,7 @@ Linjer som starter med # leses ikke.
 2.4 | 01 rosa - Visuellt Bevis/tøyenstasjon2
 2.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0280 ordbok [50731373]
 2.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0730 Rubbernecking [19179051]
-2.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0760 ordbok [24970667]
+1.5 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0760 ordbok [24970667]
 2.4 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0960 Extraordinary [49846351]
 2.4 | 05 rød - Design/Artboard 9@2x-8
 
