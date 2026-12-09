@@ -6,7 +6,7 @@ class: noun
 kapittel: 3.2
 type: ord
 
-Den tilsynelatende forskyvningen av et objekt når det ses fra to ulike posisjoner. Parallakse er å måle dybde gjennom uenighet – to observasjoner fra ulike ståsteder, ingen av dem nok alene, som sammen gir en triangulering av avstand. Avstanden til en nær stjerne og dybden i en komposisjon måles med samme logikk: hvor mye objektet ser ut til å flytte seg når betrakteren beveger seg.
+At noe ser ut til å flytte seg når du ser det fra to steder. Hold opp en finger og blunk med ett øye av gangen. Slik måler man avstanden til stjernene – og slik får et bilde dybde.
 
 --- EN ---
-The apparent displacement of an object when viewed from two different positions. Parallax is the technique of measuring depth through disagreement — two observations from different vantage points, neither alone sufficient, together producing a triangulation of distance. The distance to a nearby star, and the depth of a composition, are both measured by the same logic: the degree to which the object appears to shift when the observer moves.
+When something seems to move as you look at it from two places. Hold up a finger and blink one eye at a time. This is how the distance to the stars is measured – and how a picture gets depth.

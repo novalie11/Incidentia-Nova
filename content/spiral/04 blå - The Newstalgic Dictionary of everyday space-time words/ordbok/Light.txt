@@ -6,7 +6,7 @@ class: noun
 kapittel: 6.2
 type: ord
 
-Den eneste budbringeren fra fjerne objekter – bæreren av all visuell informasjon. Det som når fram, er alltid allerede fortid: lyset som treffer øyet, forlot kilden minutter, år eller årtusener før øyeblikket det blir sett. Å se på en opplyst flate er å se inn i fortiden til lyset som faller på den. Lyset bærer med seg et fullstendig spor av alt det har passert gjennom. Det er arkiv og medium på en gang.
+Budbringeren som bærer alt vi ser. Lyset som når øyet, har alltid reist en stund, så det vi ser, er alltid litt fortid – fra noen minutter til flere tusen år.
 
 --- EN ---
-The only messenger from distant objects — the carrier of all visual information, the medium through which every surface makes itself known to an observer. What arrives is always already past: the light reaching the eye has left its source minutes, years, or millennia before the moment of perception. To look at a lit surface is to look into the past of the light that falls upon it. Light carries within it the complete record of everything it has passed through. It is archive and medium simultaneously.
+The messenger that carries everything we see. The light that reaches the eye has always travelled for a while, so what we see is always a little in the past – from a few minutes to thousands of years.

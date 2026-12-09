@@ -6,7 +6,7 @@ class: noun
 kapittel: 2.1
 type: ord
 
-Veien et legeme tar gjennom et felt under påvirkning av alle kreftene som virker på det – startfart, tyngdekraft fra flere kilder, motstand fra mediet det beveger seg gjennom. En ferdsbane er resultatet av en pågående forhandling mellom kryssende krefter. Den kan ikke forutsies fullt ut fra utgangspunktet. Den kan bare kartlegges mens den tilbakelegges.
+Veien noe tar når mange krefter drar i det samtidig, som en ball i vinden. Banen kan ikke regnes ut på forhånd – bare følges etterpå.
 
 --- EN ---
-The path of a body through a field under the combined influence of all forces acting upon it — initial velocity, gravitational pull from multiple sources, resistance from any medium through which it passes. A trajectory is the continuous result of an ongoing negotiation between competing forces. It cannot be fully predicted from initial conditions alone. It can only be mapped as it is traversed.
+The path something takes when many forces pull at it at once, like a ball in the wind. The path cannot be worked out in advance – only followed afterwards.

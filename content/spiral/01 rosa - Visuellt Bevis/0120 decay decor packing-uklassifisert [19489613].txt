@@ -1,4 +1,4 @@
-kapittel: 1.2
+kapittel: 1.1
 størrelse: XL
 
 

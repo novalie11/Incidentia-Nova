@@ -2662,3 +2662,38 @@ html.theme-dark .theme-btns--page { background: rgba(0, 0, 0, 0.8); }
 
 /* pictures are always shown in ordinary (not HDR) brightness, so bright phone photos keep their details */
 img, video { dynamic-range-limit: standard; }
+
+/* information page: the two Nancy Drew gifs one above the other, the full width of the text; a click shows them large */
+.subpage--info .info-about__pictures { grid-template-columns: 1fr !important; gap: 14px; }
+.info-about__gif { all: unset; display: block; width: 100%; cursor: zoom-in; }
+.info-about__gif img { display: block; width: 100%; height: auto; }
+.gif-big { position: fixed; inset: 0 0 var(--footer-h) 0; z-index: 950; display: grid; place-items: center; background: rgba(255, 255, 255, 0.96); cursor: zoom-out; padding: 24px; }
+.gif-big img { max-width: 100%; max-height: calc(100vh - var(--footer-h) - 48px); width: auto; height: auto; object-fit: contain; }
+html.theme-dark .gif-big { background: rgba(0, 0, 0, 0.94); }
+
+/* words from the dictionary in the text on the information page: underlined; the definition shows on hover or tap */
+.dict-link { position: relative; display: inline; }
+.dict-link__word { all: unset; cursor: help; color: inherit; text-decoration: underline; text-decoration-color: #0011FF; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.dict-link__word:hover, .dict-link.is-open .dict-link__word { color: #0011FF; }
+.dict-link__pop {
+  position: absolute; left: 0; top: calc(100% + 6px); z-index: 30; width: min(320px, 80vw);
+  display: none; flex-direction: column; gap: 6px; padding: 12px 14px; background: #fff; border: 1px solid #0011FF;
+  font-size: 15px; line-height: 1.45; text-align: left; hyphens: manual; font-weight: 400;
+}
+.dict-link:hover .dict-link__pop, .dict-link.is-open .dict-link__pop, .dict-link:focus-within .dict-link__pop { display: flex; }
+.dict-link__pop::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
+.dict-link__title { font-family: Baskerville, 'Libre Baskerville', serif; font-style: italic; font-size: 19px; color: #0011FF; }
+.dict-link__def { font-family: Baskerville, 'Libre Baskerville', serif; color: #000; }
+.dict-link__more { font-size: 13px; color: #0011FF; text-decoration: none; }
+html.theme-dark .dict-link__pop { background: #000; }
+html.theme-dark .dict-link__def { color: #fff; }
+
+/* dark mode: what is blue in light mode (the dictionary, its words and frames, links) turns green */
+html.theme-dark { --blue: #00FF00; }
+html.theme-dark [style*="#0011FF" i], html.theme-dark [style*="rgb(0, 17, 255)"] { --band: #00FF00 !important; --accent: #00FF00 !important; }
+html.theme-dark [style*="color: rgb(0, 17, 255)"] { color: #00FF00 !important; }
+html.theme-dark [style*="background: rgb(0, 17, 255)"], html.theme-dark [style*="background-color: rgb(0, 17, 255)"] { background: #00FF00 !important; }
+html.theme-dark .subpage--info .info-about__quote,
+html.theme-dark .dict-link__title, html.theme-dark .dict-link__more, html.theme-dark .dict-link__word:hover, html.theme-dark .dict-link.is-open .dict-link__word { color: #00FF00 !important; }
+html.theme-dark .dict-link__word { text-decoration-color: #00FF00; }
+html.theme-dark .dict-link__pop { border-color: #00FF00; }

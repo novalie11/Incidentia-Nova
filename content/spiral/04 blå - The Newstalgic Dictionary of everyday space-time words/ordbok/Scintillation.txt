@@ -6,7 +6,7 @@ class: noun
 kapittel: 6.1
 type: ord
 
-Den tilsynelatende blinkingen i et fjernt lyspunkt, skapt av uro i mediet det ses gjennom – atmosfæren som bryter, bøyer og et øyeblikk sprer signalet. Scintillasjon er ikke en egenskap ved kilden. Den er en egenskap ved rommet mellom kilden og øyet. Gnistringen er alltid atmosfærisk. Den er alltid et tegn på mediet.
+Blinkingen i en stjerne, som kommer av uro i lufta mellom stjernen og oss. Glimtet sier mer om lufta enn om stjernen.
 
 --- EN ---
-The apparent flickering of a distant point of light caused by turbulence in the medium through which it is observed — the atmosphere refracting, bending, and momentarily dispersing the incoming signal. Scintillation is not a property of the source. It is a property of the space between the source and the eye. The sparkle is always atmospheric. It is always a sign of the medium.
+The twinkling of a star, caused by turbulence in the air between the star and us. The flicker says more about the air than about the star.

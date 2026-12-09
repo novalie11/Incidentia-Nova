@@ -6,7 +6,7 @@ class: noun
 kapittel: 1.5
 type: ord
 
-En diffus sky av gass og støv i ferd med å bli til – et område der materien ennå ikke har satt seg i fast form, der kantene er gjennomtrengelige og der det indre rommer flere mulige framtider samtidig. Lysende i noen bølgelengder, ugjennomsiktig i andre, gjennomsiktig i atter andre. En stjernetåke kan aldri beskrives fullt ut fra ett ståsted, og forblir til syvende og sist umulig å oppsummere.
+En sky av gass og støv der stjerner blir til. Noe som ennå ikke har fått fast form, og som fortsatt kan bli mange ting.
 
 --- EN ---
-A diffuse cloud of gas and dust in the process of becoming — a region where matter has not yet resolved into solid structure, where the edges are permeable, where the interior contains multiple possible futures simultaneously. Luminous in some wavelengths, opaque in others, transparent in others still. A nebula cannot be fully described from any single observational position or at any single wavelength. It requires composite imaging to approach completeness, and even then remains essentially beyond summary.
+A cloud of gas and dust where stars are born. Something that has not yet taken a fixed shape and could still become many things.

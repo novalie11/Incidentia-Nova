@@ -6,7 +6,7 @@ class: noun
 kapittel: 5.1
 type: ord
 
-Omhyllingen av forhold som formidler mellom et objekt og den som ser – laget alt må passere før det kan oppfattes. Den filtrerer, farger, forvrenger og klargjør av og til. Den er ikke nøytral. Enhver overflate ses gjennom en atmosfære, og enhver atmosfære bærer en temperatur, et trykk og en kjemisk sammensetning som setter spor i alt som reiser gjennom den. Atmosfæren er alltid en del av bildet.
+Laget av luft og lys mellom en ting og den som ser på den. Alt vi ser, ser vi gjennom en atmosfære – den kan farge, sløre eller skjerpe bildet, og er alltid en del av det.
 
 --- EN ---
-The envelope of conditions that mediates between an object and its observer — the layer through which everything must pass before it can be perceived. It filters, colours, distorts, and occasionally clarifies. It is not neutral. Every surface is seen through an atmosphere; every atmosphere carries a temperature, a pressure, a chemical composition that leaves its mark on whatever travels through it. The atmosphere is always part of the image.
+The layer of air and light between a thing and the person looking at it. Everything we see, we see through an atmosphere – it can colour, blur or sharpen the image, and it is always part of it.

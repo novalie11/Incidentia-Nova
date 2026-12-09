@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.2
 type: ord
 
-Et mønster trukket mellom spredte lyspunkter av en betrakter fra en bestemt posisjon, i en bestemt tid, under en bestemt kulturell himmel. Punktene kan ligge ufattelig langt fra hverandre uten noen fysisk forbindelse – figuren lages av blikket, ikke av hvordan tingene er ordnet. Hvert stjernebilde er et samarbeid mellom det som er der og den som ser, og hvorfra.
+Et mønster vi tegner mellom stjerner som i virkeligheten kan ligge svært langt fra hverandre. Figuren finnes i blikket, ikke på himmelen.
 
 --- EN ---
-A pattern traced between distributed points of light by an observer from a specific position, in a specific era, under a specific cultural sky. The points themselves may be separated by unimaginable distances and bear no physical relation to one another — the figure is produced by the act of looking, not by the arrangement of the objects. Every constellation is a collaboration between what is there and who is attending to it, and from where.
+A pattern we draw between stars that may in reality lie very far apart. The figure exists in the eye, not in the sky.

@@ -6,7 +6,7 @@ class: noun
 kapittel: 5.2
 type: ord
 
-Veien et legeme går rundt et annet under gjensidig tiltrekning – aldri helt lukket, alltid litt elliptisk, hele tiden påvirket av alle de andre legemene i systemet. En bane er ikke gjentakelse, men gjenkomst: hver gang legemet passerer omtrent samme sted, kommer det fra et system som har forandret seg siden sist. Øyet som vender tilbake til den samme overflaten, er i bane rundt den. Det det finner, er aldri helt det samme.
+Veien et himmellegeme går rundt et annet. Banen er aldri helt den samme to ganger – hver runde kommer det tilbake til et system som har forandret seg litt.
 
 --- EN ---
-The path a body traces around another under the sustained influence of mutual attraction — never quite closed, always slightly elliptical, continuously subject to the gravitational effects of every other body in the system. An orbit is not repetition but recurrence: each pass through the same approximate position arrives from a system that has changed since the last one. The eye that returns to the same surface is in orbit around it. What it finds is never identical.
+The path one celestial body takes around another. The orbit is never quite the same twice – each time round it returns to a system that has changed a little.

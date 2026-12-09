@@ -1,4 +1,4 @@
-kapittel: 1.1
+kapittel: 1.2
 sted: Fjellhus, Oslo
 
 

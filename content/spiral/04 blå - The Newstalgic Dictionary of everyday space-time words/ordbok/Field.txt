@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.1
 type: ord
 
-Et område i rommet der en målbar tilstand – gravitasjonell, elektromagnetisk, perseptuell – er til stede i hvert punkt og virker på alt i det. Feltet er aldri tomt. Det er ladet med spenningen mellom alt det rommer og alt som grenser til det. Negativt rom er ikke fravær av felt. Det er feltet gjort synlig ved at objektene er tatt bort.
+Et område der noe virker overalt, som tyngdekraft eller magnetisme. Et felt er aldri tomt – også det tomme rommet i et bilde er ladet med spenning.
 
 --- EN ---
-A region of space in which a measurable condition — gravitational, electromagnetic, compositional, perceptual — is present at every point and exerts force on everything within it. The field is never empty. It is charged with the relational tension between everything it contains and everything that borders it. Negative space is not the absence of a field. It is the field made visible by the removal of objects.
+An area where something acts everywhere, like gravity or magnetism. A field is never empty – even the empty space in a picture is charged with tension.

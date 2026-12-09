@@ -1,6 +1,8 @@
 import { information as c } from '../data/siteContent.js';
 import { chapters } from '../data/loadContent.js';
 import ContactForm from '../components/ContactForm.jsx';
+import DictText from '../components/DictLinks.jsx';
+import { useState } from 'react';
 import nancyGif1 from '../../content/blog/Gif 1.gif?url';
 import nancyGif2 from '../../content/blog/Gif 2.gif?url';
 import novaDrewLogo from '../../content/spiral/05 rød - Design/nova drew.png?url';
@@ -17,16 +19,20 @@ const BAND_TEXT = {
 import { tx } from '../i18n.js';
 import SubPage from '../components/SubPage.jsx';
 
+/* the colophon's colours: the colours the elements carry (their frames and bands), plus the paper */
 const SWATCHES = [
-  ['Grønn / Green', '#00FF00'],
-  ['Rosa / Pink', '#FF69C4'],
-  ['Svart / Black', '#000000'],
-  ['Hvit / White', '#FFFFFF'],
-  ['Blå / Blue', '#0011FF'],
-  ['Rød / Red', '#FF0000'],
+  ['Visuelt bevis / Visual evidence', '#FF69C4'],
+  ['Hverdagslig romtid / Everyday space-time', '#00FF00'],
+  ['Tekstlig bevis / Textual evidence', '#000000'],
+  ['Ordboken / The dictionary', '#0011FF'],
+  ['Design', '#FF8DE4'],
+  ['Blogg / Blog', '#FFB3DF'],
+  ['Papir / Paper', '#FFFFFF'],
 ];
 
 export default function Information({ lang }) {
+  const [bigGif, setBigGif] = useState(null);
+  const used = new Set(); // each dictionary word is linked once on the page
   return (
     <SubPage className="subpage--info" content={c} lang={lang} titleLogo={novaDrewLogo}>
       <div className="info-grid">
@@ -38,13 +44,18 @@ export default function Information({ lang }) {
             if (p.kind === 'pictures') {
               return (
                 <div key={i} className="info-about__pictures">
-                  <figure><img src={nancyGif1} alt="" loading="lazy" /></figure>
-                  <figure><img src={nancyGif2} alt="" loading="lazy" /></figure>
+                  {[nancyGif1, nancyGif2].map((g) => (
+                    <figure key={g}>
+                      <button type="button" className="info-about__gif" onClick={() => setBigGif(g)} aria-label={lang === 'no' ? 'Vis større' : 'Show larger'}>
+                        <img src={g} alt="" loading="lazy" />
+                      </button>
+                    </figure>
+                  ))}
                   <p className="info-about__credit">{lang === 'no' ? 'Kilde' : 'Source'}: Nancy Drew (2007), {lang === 'no' ? 'regi' : 'directed by'} Andrew Fleming</p>
                 </div>
               );
             }
-            return <p key={i}>{tx(p, lang)}</p>;
+            return <p key={i}><DictText text={tx(p, lang)} lang={lang} used={used} /></p>;
           })}
 
         </section>
@@ -159,6 +170,12 @@ export default function Information({ lang }) {
       </div>
       </div>
       </div>
+      {bigGif && (
+        <div className="gif-big" role="dialog" aria-modal="true" onClick={() => setBigGif(null)}>
+          <button type="button" className="lightbox__close" onClick={() => setBigGif(null)} aria-label={lang === 'no' ? 'Lukk' : 'Close'}>×</button>
+          <img src={bigGif} alt="" />
+        </div>
+      )}
     </SubPage>
   );
 }

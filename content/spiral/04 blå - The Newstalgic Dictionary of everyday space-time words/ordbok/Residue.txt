@@ -3,10 +3,10 @@ title: Residue
 norsk: Rest
 ordklasse: substantiv
 class: noun
-kapittel: 1.1
+kapittel: 1.2
 type: ord
 
-Det som blir igjen etter at hendelsen som skapte det, er over – sporet av opphavet, båret videre inn i forhold opphavet ikke bestemte. Den kosmiske bakgrunnsstrålingen er universets rest: varmeminnet etter Big Bang, fortsatt målbart i alle retninger 13,8 milliarder år senere. En overflate bærer resten av hver tilstand den har gått gjennom: gjenferdet av laget under, det gulnede limet, skyggen av bokstaven som en gang satt der. Rester er den eldste informasjonen vi har.
+Det som blir igjen etter at noe har skjedd. Sporet av en hendelse som lever videre – som varmen etter Big Bang som fortsatt kan måles, eller merkene en overflate bærer fra alt den har vært gjennom.
 
 --- EN ---
-What remains after the event that produced it has concluded — the evidence of origin carried forward into conditions the origin did not determine. The cosmic microwave background radiation is the universe's residue: the thermal memory of the Big Bang, still measurable in every direction 13.8 billion years later. A surface carries the residue of every state through which it has passed: the ghost of the previous layer, the yellowing of old adhesive, the shadow of the letterform that once held there. Residue is the oldest information available.
+What is left after something has happened. The trace of an event that lives on – like the heat from the Big Bang that can still be measured, or the marks a surface carries from everything it has been through.

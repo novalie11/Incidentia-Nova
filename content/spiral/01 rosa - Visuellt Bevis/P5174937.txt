@@ -2,4 +2,4 @@
 kapittel: 6.2
 sted: Den Haag
 
-Bilde av et bilde på en klistremerke på en stolpe :)
+Bilde av et bilde på et klistremerke på en stolpe :)

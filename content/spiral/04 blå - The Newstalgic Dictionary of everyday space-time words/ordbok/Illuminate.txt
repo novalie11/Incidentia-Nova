@@ -6,7 +6,7 @@ class: verb
 kapittel: 6.2
 type: ord
 
-Fra latin illuminare – å lyse opp, å kaste lys over. Å gjøre synlig ved å tilføre lys. Hver illustrasjon er en belysning: den tegnede linjen, det trykte blekket og den designede flaten er alle måter å rette lys mot noe slik at det kan leses.
+Fra latin illuminare – å lyse opp. Å gjøre noe synlig ved å gi det lys. En illustrasjon er også en måte å kaste lys over noe på.
 
 --- EN ---
-From the Latin illuminare — to light up, to shed light upon. To make visible by the application of radiance. Every act of illustration is an act of illumination: the drawn line, the printed ink, the designed surface are all ways of directing light toward something so that it can be read.
+From Latin illuminare – to light up. To make something visible by giving it light. An illustration is also a way of shedding light on something.

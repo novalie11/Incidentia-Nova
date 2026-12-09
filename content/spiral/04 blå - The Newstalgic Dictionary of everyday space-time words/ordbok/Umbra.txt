@@ -6,7 +6,7 @@ class: noun
 kapittel: 3.3
 type: ord
 
-Det dypeste skyggeområdet, der lyskilden er helt blokkert av legemet foran – den innerste sonen i en formørkelse. Kjerneskyggen er total. I midten når ikke noe direkte lys fram. Og likevel finnes det spredt lys selv der: lys som bøyes rundt kantene av det som blokkerer, lys som kastes tilbake fra flater i nærheten. Totalt mørke er en tilstand universet nærmer seg, men aldri når.
+Den mørkeste delen av en skygge, der lyskilden er helt skjult. Selv der finnes det litt lys som bøyer seg rundt kantene – helt mørkt blir det nesten aldri.
 
 --- EN ---
-The region of deepest shadow, where the light source is completely blocked by the occulting body — the innermost zone of the eclipse. The umbra is total. At its centre, no direct light reaches. And yet, even within the umbra, scattered light persists: light refracted around the edges of the blocking body, light reflected from adjacent surfaces. Total darkness is a condition that the universe approaches but does not achieve.
+The darkest part of a shadow, where the light source is completely hidden. Even there, a little light bends around the edges – it almost never gets completely dark.

@@ -6,7 +6,7 @@ class: adjective
 kapittel: 7.3
 type: ord
 
-Det som kommer før tegnet: tilstanden der en ting oppleves gjennom sansene før den blir tolket, navngitt eller gitt mening. Materielle objekter kommer før tanken; de skaper forutsetningene for at språket kan oppstå. En forvitret overflate har vendt tilbake til det presemiotiske – mulig å oppleve, umulig å gi en endelig bildetekst.
+Det som skjer før noe får et navn eller en betydning – når vi bare sanser det. En forvitret overflate kan oppleves, men ikke helt forklares.
 
 --- EN ---
-Before the sign: the condition in which a thing is experienced through the senses before it is interpreted, named or given meaning. Material objects precede thought; they generate the conditions for language to emerge. A weathered surface has returned to the presemiotic — experienceable, yet resistant to definitive caption.
+What happens before something gets a name or a meaning – when we only sense it. A weathered surface can be experienced, but not fully explained.

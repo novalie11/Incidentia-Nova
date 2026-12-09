@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.2
 type: ord
 
-Legemer som stiller seg på linje slik at det ene går inn i skyggen av det andre, eller skyver seg inn mellom en lyskilde og en betrakter. Det som skjules, defineres av kanten på det som skjuler – den nøyaktige silhuetten av legemet som formørker, tegnet mot lyset det stenger ute.
+Når et himmellegeme går inn i skyggen av et annet, eller dekker lyset fra det. Det som skjules, tegnes av kanten på det som skjuler.
 
 --- EN ---
-The alignment of bodies such that one passes into the shadow of another, or interposes itself between a light source and an observer. What is obscured becomes defined by the edge of what obscures it — the precise silhouette of the eclipsing body described against the light it blocks.
+When a celestial body moves into the shadow of another, or blocks its light. What is hidden is drawn by the edge of what hides it.

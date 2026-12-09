@@ -6,7 +6,7 @@ class: noun
 kapittel: 8.2
 type: ord
 
-Å lese overflater slik man leser et fødselshoroskop: som et felt av konjunksjoner der mening dannes ved at den som ser, trekker sine egne linjer mellom spredte punkter. En jordisk astrologi i design spår ingenting. Den legger merke til det som stiger opp over den visuelle horisonten, og lar mening skifte, flimre og danne stjernebilder etter tilbøyelighet.
+Å lese overflater slik man leser et horoskop: å trekke sine egne linjer mellom spredte tegn i hverdagen og se mønstre oppstå – uten å spå noe.
 
 --- EN ---
-Reading surfaces the way one reads a birth chart: as a field of conjunctions in which meaning forms as the viewer draws their own lines between distributed points. An earthly astrology of design does not predict outcomes. It attends to what ascends on the visual horizon, allowing meaning to shift, flicker and form constellations by inclination.
+Reading surfaces the way you read a horoscope: drawing your own lines between scattered signs in everyday life and watching patterns appear – without predicting anything.

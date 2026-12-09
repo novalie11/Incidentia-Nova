@@ -6,7 +6,7 @@ class: noun
 kapittel: 5.2
 type: ord
 
-Hastigheten energi beveger seg gjennom et gitt område på en gitt tid. En overflate i fluks er en overflate der forholdene fortsatt endrer seg – der likevekten ikke er nådd, og sluttilstanden ennå ikke kan forutsies. Alle designede overflater er i fluks. Alle stjerneoverflater er i fluks. Forskjellen er bare tidsskalaen endringen måles mot.
+Bevegelse og forandring som ikke har stoppet. En overflate i fluks er ikke ferdig – den endrer seg fortsatt, bare i ulikt tempo.
 
 --- EN ---
-The rate at which energy moves through a given area in a given time. A surface in flux is a surface whose conditions are still changing — whose equilibrium has not been reached, whose final state cannot yet be predicted. All designed surfaces are in flux. All stellar surfaces are in flux. The difference is only the timescale against which the change is measured.
+Movement and change that has not stopped. A surface in flux is not finished – it is still changing, only at different speeds.

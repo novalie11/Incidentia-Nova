@@ -6,7 +6,7 @@ class: noun
 kapittel: 6.2
 type: ord
 
-Åpningen lyset slippes inn gjennom, og der et bilde begynner å ta form. Diameteren avgjør hvor følsomt instrumentet er – hvor mye av det svake som blir synlig, hvor mye av mørket som gir etter for lang betraktning. Å justere blenderåpningen er å bestemme, ved terskelen, hva som slipper inn og hva som blir stående utenfor. Alle bilder er en følge av denne avgjørelsen.
+Åpningen som slipper lyset inn, i et kamera, et teleskop eller et øye. Hvor stor den er, bestemmer hva som blir synlig og hva som blir stående igjen i mørket.
 
 --- EN ---
-The opening through which light is admitted and an image begins to form. Its diameter determines the sensitivity of the instrument — how much of the faint becomes visible, how much of the dark yields to prolonged looking. To adjust the aperture is to decide, at the threshold, what enters and what is left outside. All images are a consequence of this decision.
+The opening that lets light in, in a camera, a telescope or an eye. Its size decides what becomes visible and what is left in the dark.

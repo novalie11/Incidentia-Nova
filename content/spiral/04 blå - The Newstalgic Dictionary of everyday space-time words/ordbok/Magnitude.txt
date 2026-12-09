@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.2
 type: ord
 
-Et logaritmisk mål på lysstyrke slik den oppfattes fra et bestemt ståsted. Magnitude er relasjonell – den beskriver ikke en absolutt egenskap ved objektet, men en oppfattet en, avhengig av avstanden og forholdene til den som ser. Skalaen går motsatt vei av det man tror: jo sterkere lys, jo lavere tall. Visuelt hierarki følger den samme logikken.
+Et mål på hvor sterkt et lys ser ut fra der du står. Skalaen går baklengs: jo sterkere stjerne, jo lavere tall. Det sier like mye om avstanden som om stjernen.
 
 --- EN ---
-A logarithmic measure of brightness as perceived from a specific observational position. Magnitude is relational — it describes not an absolute property of the object but a perceived one, dependent on the distance and conditions of the observer. The same object has a different magnitude from different positions. Counterintuitively, the scale runs in reverse: the greater the brightness, the lower the number. Visual hierarchy operates by the same logic.
+A measure of how bright a light looks from where you stand. The scale runs backwards: the brighter the star, the lower the number. It says as much about the distance as about the star.

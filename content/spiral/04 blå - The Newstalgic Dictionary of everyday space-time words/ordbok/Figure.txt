@@ -6,7 +6,7 @@ class: noun
 kapittel: 7.3
 type: ord
 
-Elementet som løfter seg fra grunnen – som skiller seg ut fra det udifferensierte feltet gjennom kontrast, nærhet eller en betrakters rettede oppmerksomhet. Figurer finnes ikke uavhengig av grunner; de skapes av blikket i en bestemt retning med et bestemt instrument. Hver figur er en avgjørelse. Hvert stjernebilde er en figur.
+Det som skiller seg ut fra bakgrunnen og fanger blikket. En figur finnes bare mot en grunn, og hver figur er et valg om hva man vil se.
 
 --- EN ---
-The element that rises from the ground — that separates itself from the undifferentiated field by means of contrast, proximity, or the directed attention of an observer. Figures do not exist independently of grounds; they are produced by the act of looking in a particular direction with a particular instrument. Every figure is a decision. Every constellation is a figure.
+What stands out from the background and catches the eye. A figure only exists against a ground, and every figure is a choice of what to see.

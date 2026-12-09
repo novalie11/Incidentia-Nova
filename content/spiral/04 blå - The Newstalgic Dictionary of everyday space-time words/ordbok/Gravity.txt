@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.3
 type: ord
 
-Tiltrekningskraften mellom legemer med masse – det som trekker ting mot hverandre over avstand, holder systemer i forbindelse og får det spredte til å samle seg. I en komposisjon beskriver tyngdekraft hvordan ett element trekker i et annet: tyngden av en mørk masse i et hjørne, tiltrekningen til et ensomt element omgitt av luft, øyets ubønnhørlige tendens til å falle mot det tette.
+Kraften som trekker ting mot hverandre. I et bilde er det det som drar blikket: en mørk flate i et hjørne, eller en ensom form omgitt av luft.
 
 --- EN ---
-The attractive force between bodies with mass — the condition that draws things toward one another across distance, that holds systems in relation, that causes the distributed to collect. In visual composition, gravity describes the pull of one element on another: the weight of a dark mass in a corner, the attraction of an isolated element surrounded by space, the relentless tendency of the eye to fall toward density.
+The force that pulls things towards each other. In a picture it is what pulls the eye: a dark area in a corner, or a lone shape surrounded by air.

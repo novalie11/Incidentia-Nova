@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.3
 type: ord
 
-Grensen for hva som kan observeres fra en gitt posisjon – der det lesbare slutter og det ukjente begynner. Å arbeide ved horisonten er å arbeide ved kanten av det instrumentet kan oppløse – vel vitende om at horisonten trekker seg tilbake når instrumentet blir bedre, og at det som en gang lå bortenfor, med tiden blir det neste feltet.
+Grensen for hvor langt man kan se fra der man står. Der det kjente slutter og det ukjente begynner. Når du flytter deg, flytter horisonten seg også.
 
 --- EN ---
-The limit of observability from a given position — the boundary at which the legible ends and the unknown begins. Beyond the horizon is matter that light has not yet had time to reach from, or information that cannot escape the conditions it is held within. To work at the horizon is to work at the edge of what the current instrument can resolve — with the understanding that the horizon recedes as the instrument improves, and that what was once beyond it becomes, in time, the next field.
+The limit of how far you can see from where you stand. Where the known ends and the unknown begins. When you move, the horizon moves too.
