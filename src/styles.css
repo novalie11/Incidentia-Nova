@@ -2721,3 +2721,10 @@ html.theme-dark .copyright { color: #777; }
 html.theme-dark .stars-panel .stars-panel__copyright { color: #777; }
 /* book and journal titles in the running text: italic */
 .subpage--info .info-about p em { font-style: italic !important; font-synthesis: style; }
+
+/* the copyright line: in front of the pictures on the blog */
+.subpage--blog .copyright { z-index: 3; background: rgba(255, 255, 255, 0.88); padding: 2px 6px; left: 10px; }
+html.theme-dark .subpage--blog .copyright { background: rgba(0, 0, 0, 0.8); }
+/* «Tilbakestill rekkefølgen» and «Skjul» moved so they never cover the copyright line */
+.reset-order--float { left: auto !important; right: 26px; bottom: calc(var(--footer-h) + 30px) !important; }
+.story-toggle.is-compact { bottom: calc(var(--footer-h, 58px) + 30px) !important; }
