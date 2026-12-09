@@ -2668,7 +2668,7 @@ img, video { dynamic-range-limit: standard; }
 .info-about__gif { all: unset; display: block; width: 100%; cursor: zoom-in; }
 .info-about__gif img { display: block; width: 100%; height: auto; }
 .gif-big { position: fixed; inset: 0 0 var(--footer-h) 0; z-index: 950; display: grid; place-items: center; background: rgba(255, 255, 255, 0.96); cursor: zoom-out; padding: 24px; }
-.gif-big img { max-width: 100%; max-height: calc(100vh - var(--footer-h) - 48px); width: auto; height: auto; object-fit: contain; }
+.gif-big img { width: 100%; height: calc(100vh - var(--footer-h) - 48px); max-width: none; max-height: none; object-fit: contain; }
 html.theme-dark .gif-big { background: rgba(0, 0, 0, 0.94); }
 
 /* words from the dictionary in the text on the information page: underlined; the definition shows on hover or tap */
@@ -2697,3 +2697,8 @@ html.theme-dark .subpage--info .info-about__quote,
 html.theme-dark .dict-link__title, html.theme-dark .dict-link__more, html.theme-dark .dict-link__word:hover, html.theme-dark .dict-link.is-open .dict-link__word { color: #00FF00 !important; }
 html.theme-dark .dict-link__word { text-decoration-color: #00FF00; }
 html.theme-dark .dict-link__pop { border-color: #00FF00; }
+
+/* copyright line: fixed just above the footer, on the left, every page */
+.copyright { position: fixed; left: 16px; bottom: calc(var(--footer-h) + 6px); z-index: 45; margin: 0; pointer-events: none;
+  font-family: Geist, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 300; letter-spacing: .01em; line-height: 1.3; color: #9a9a9a; }
+html.theme-dark .copyright { color: #777; }

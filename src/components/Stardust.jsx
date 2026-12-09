@@ -17,29 +17,32 @@ export default function Stardust() {
     const onMove = (e) => {
       const t = performance.now();
       if (!/^#\/blogg?(\/|$)/.test(window.location.hash)) return; // only on the blog
-      if (t - last < 40 || live > 40 || !icons.length) return;
+      if (t - last < 16 || live > 160 || !icons.length) return;
       last = t;
-      const img = document.createElement('img');
-      img.src = icons[Math.floor(Math.random() * icons.length)];
-      img.alt = '';
-      img.className = 'stardust__p';
-      const s = 10 + Math.random() * 16;
-      img.style.width = `${s}px`;
-      img.style.left = `${e.clientX - s / 2 + (Math.random() * 10 - 5)}px`;
-      img.style.top = `${e.clientY - s / 2}px`;
-      el.appendChild(img);
-      live += 1;
-      const done = () => { img.remove(); live -= 1; };
-      if (!img.animate) { setTimeout(done, 900); return; }
-      const a = img.animate(
-        [
-          { transform: 'translate(0,0) rotate(0deg) scale(1)', opacity: 1 },
-          { transform: `translate(${Math.random() * 30 - 15}px, ${30 + Math.random() * 40}px) rotate(${Math.random() * 200 - 100}deg) scale(0.3)`, opacity: 0 },
-        ],
-        { duration: 900 + Math.random() * 500, easing: 'cubic-bezier(.2,.6,.4,1)' },
-      );
-      a.onfinish = done;
-      a.oncancel = done;
+      const n = 2 + Math.floor(Math.random() * 3); // a small burst of 2–4 per step
+      for (let k = 0; k < n; k += 1) {
+        const img = document.createElement('img');
+        img.src = icons[Math.floor(Math.random() * icons.length)];
+        img.alt = '';
+        img.className = 'stardust__p';
+        const s = 6 + Math.random() * 18;
+        img.style.width = `${s}px`;
+        img.style.left = `${e.clientX - s / 2 + (Math.random() * 24 - 12)}px`;
+        img.style.top = `${e.clientY - s / 2 + (Math.random() * 16 - 8)}px`;
+        el.appendChild(img);
+        live += 1;
+        const done = () => { img.remove(); live -= 1; };
+        if (!img.animate) { setTimeout(done, 900); continue; }
+        const a = img.animate(
+          [
+            { transform: 'translate(0,0) rotate(0deg) scale(1)', opacity: 1 },
+            { transform: `translate(${Math.random() * 50 - 25}px, ${30 + Math.random() * 60}px) rotate(${Math.random() * 240 - 120}deg) scale(0.3)`, opacity: 0 },
+          ],
+          { duration: 900 + Math.random() * 700, easing: 'cubic-bezier(.2,.6,.4,1)' },
+        );
+        a.onfinish = done;
+        a.oncancel = done;
+      }
     };
     window.addEventListener('pointermove', onMove, { passive: true });
     return () => window.removeEventListener('pointermove', onMove);

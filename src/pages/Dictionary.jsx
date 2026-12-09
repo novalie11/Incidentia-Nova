@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { dictionary as c } from '../data/siteContent.js';
 import { dictionaryWords } from '../data/loadContent.js';
 import { tx, locale } from '../i18n.js';
@@ -33,6 +34,17 @@ export default function Dictionary({ lang, selectedId = null, onBackground = nul
   const letters = [...new Set(entries.map((e) => label(e)[0].toUpperCase()))];
   const firstOf = (letter) => entries.findIndex((e) => label(e)[0].toUpperCase() === letter);
 
+  // with a word open in the side panel, a click anywhere else on the page (background, margins, text) closes it
+  useEffect(() => {
+    if (!onBackground) return undefined;
+    const onDown = (ev) => {
+      if (ev.button !== 0 || ev.target.closest('a, button, input, textarea, select, label, .inspector, .footer, .theme-btns, .copyright')) return;
+      onBackground();
+    };
+    document.addEventListener('click', onDown);
+    return () => document.removeEventListener('click', onDown);
+  }, [onBackground]);
+
   const jump = (letter) => {
     document.getElementById(`dict-${letter}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
@@ -40,7 +52,7 @@ export default function Dictionary({ lang, selectedId = null, onBackground = nul
   return (
     <SubPage content={c} lang={lang} wide className="subpage--dict">
       {/* a click on the page beside the words closes the enlarged word again */}
-      <div className="dict-page" onClick={(ev) => { if (onBackground && !ev.target.closest('a, button, input')) onBackground(); }}>
+      <div className="dict-page">
       {c.intro && <p className="lede">{tx(c.intro, lang)}</p>}
 
       <nav className="letter-index mono" aria-label="A–Ø">
