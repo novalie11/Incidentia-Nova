@@ -89,7 +89,6 @@ Linjer som starter med # leses ikke.
 
 # 3.3
 3.3 | 03 svart - Tekstlig bevis/0470 Hauntology - Department of Information [36912824]
-3.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0880 Hauntology - Department of Information [36912824]
 3.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0890 Hauntology [1020730]
 3.3 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1040 The Angel of History Goes to the Front - Journal nr 163 [47835357]
 

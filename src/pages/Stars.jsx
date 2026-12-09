@@ -158,6 +158,9 @@ export function StarsPanel({ lang, items, compact, onClearSizes, onTidy, onShuff
       )}
       {status === 'fail' && <p className="stars__fail">{tx(L.jpgFail, lang)}</p>}
       <a className="story-nav__next mono" href="#/spiral">{tx(L.back, lang)}</a>
+      <p className="stars-panel__copyright">{lang === 'no'
+        ? 'Fri til personlig bruk og deling, med navn: Incidentia Nova, Nova Lie 2026.'
+        : 'Free for personal use and sharing, with credit: Incidentia Nova, Nova Lie 2026.'}</p>
     </nav>
   );
 }
