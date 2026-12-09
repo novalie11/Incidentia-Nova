@@ -1,7 +1,7 @@
 import { information as c } from '../data/siteContent.js';
 import { chapters } from '../data/loadContent.js';
 import ContactForm from '../components/ContactForm.jsx';
-import DictText from '../components/DictLinks.jsx';
+import DictText, { useDictSplit } from '../components/DictLinks.jsx';
 import { useState } from 'react';
 import nancyGif1 from '../../content/blog/Gif 1.gif?url';
 import nancyGif2 from '../../content/blog/Gif 2.gif?url';
@@ -32,7 +32,9 @@ const SWATCHES = [
 
 export default function Information({ lang }) {
   const [bigGif, setBigGif] = useState(null);
-  const used = new Set(); // each dictionary word is linked once on the page
+  // the about text's paragraphs, with each dictionary word linked once on the page
+  const paras = c.about.filter((p) => !p.kind);
+  const split = useDictSplit(paras.map((p) => tx(p, lang)), lang);
   return (
     <SubPage className="subpage--info" content={c} lang={lang} titleLogo={novaDrewLogo}>
       <div className="info-grid">
@@ -55,7 +57,7 @@ export default function Information({ lang }) {
                 </div>
               );
             }
-            return <p key={i}><DictText text={tx(p, lang)} lang={lang} used={used} /></p>;
+            return <p key={i}><DictText pieces={split[paras.indexOf(p)]} lang={lang} /></p>;
           })}
 
         </section>

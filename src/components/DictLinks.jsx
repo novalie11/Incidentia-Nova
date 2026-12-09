@@ -33,28 +33,40 @@ function DictWord({ text, item, lang }) {
   );
 }
 
-/** Running text with the dictionary's words underlined; each word is marked once per page (`used` is shared between paragraphs). */
-export default function DictText({ text, lang, used }) {
+/**
+ * Splits several running texts into plain pieces and dictionary words, each word marked once in all of them.
+ * Pure (no state kept between renders), so React may render it as often as it likes.
+ */
+export function useDictSplit(texts, lang) {
   const matchers = useMatchers(lang);
-  if (!text) return null;
-  const parts = [];
-  let rest = text;
-  let key = 0;
-  // find the earliest next match of any not-yet-used word, repeat
-  for (;;) {
-    let best = null;
-    for (const m of matchers) {
-      if (used.has(m.item.id)) continue;
-      const re = new RegExp(`(^|[^\\p{L}])(${esc(m.name)}\\p{L}*)`, 'iu');
-      const r = re.exec(rest);
-      if (r && (!best || r.index + r[1].length < best.at)) best = { at: r.index + r[1].length, len: r[2].length, m };
-    }
-    if (!best) break;
-    parts.push(<Fragment key={key++}>{rest.slice(0, best.at)}</Fragment>);
-    parts.push(<DictWord key={key++} text={rest.slice(best.at, best.at + best.len)} item={best.m.item} lang={lang} />);
-    used.add(best.m.item.id);
-    rest = rest.slice(best.at + best.len);
-  }
-  parts.push(<Fragment key={key++}>{rest}</Fragment>);
-  return parts;
+  return useMemo(() => {
+    const used = new Set();
+    return texts.map((text) => {
+      const pieces = [];
+      let rest = text || '';
+      for (;;) {
+        let best = null;
+        for (const m of matchers) {
+          if (used.has(m.item.id)) continue;
+          const re = new RegExp(`(^|[^\\p{L}])(${esc(m.name)}\\p{L}*)`, 'iu');
+          const r = re.exec(rest);
+          if (r && (!best || r.index + r[1].length < best.at)) best = { at: r.index + r[1].length, len: r[2].length, m };
+        }
+        if (!best) break;
+        pieces.push(rest.slice(0, best.at));
+        pieces.push({ word: rest.slice(best.at, best.at + best.len), item: best.m.item });
+        used.add(best.m.item.id);
+        rest = rest.slice(best.at + best.len);
+      }
+      pieces.push(rest);
+      return pieces;
+    });
+  }, [texts.join('\u0000'), matchers]);
+}
+
+/** One text split by useDictSplit, with the dictionary words underlined. */
+export default function DictText({ pieces, lang }) {
+  return pieces.map((p, k) => (typeof p === 'string'
+    ? <Fragment key={k}>{p}</Fragment>
+    : <DictWord key={k} text={p.word} item={p.item} lang={lang} />));
 }
