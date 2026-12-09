@@ -6,7 +6,7 @@ import { tx } from '../i18n.js';
 import SubPage from '../components/SubPage.jsx';
 import PlaceLink from '../components/PlaceLink.jsx';
 
-const ACCENTS = ['#FF69C4', '#00FF00', '#0011FF', '#000000', '#FF0000'];
+const ACCENTS = ['#FF69C4', '#00FF00', '#0011FF', '#000000', '#FF8DE4'];
 
 /** Images and texts come from content/memorabilia/ (one file per element, optional .txt beside an image). */
 export default function Memorabilia({ lang }) {

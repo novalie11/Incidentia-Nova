@@ -10,7 +10,7 @@
   --hair: rgba(0, 0, 0, 0.16);
   --footer-h: 58px;
   --blue: #0011FF; /* accent */
-  --red: #FF0000; /* accent */
+  --red: #FF69C4; /* accent */
   /* Typography — three faces */
   --sc: 'EB Garamond', Garamond, serif; /* small caps: labels, menu, headings */
   --display: Baskerville, 'Libre Baskerville', 'Baskerville Old Face', serif; /* italic: titles & ledes */
@@ -1919,7 +1919,7 @@ body.has-lightbox { overflow: hidden; }
 .pw-gate__label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 0.04em; }
 .pw-gate__label input { font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid #000; border-radius: 0; outline: none; }
 .pw-gate__label input:focus { border-color: #FF69C4; box-shadow: 0 0 0 2px rgba(255,105,196,0.2); }
-.pw-gate__wrong { margin: 0; color: #FF0000; font-size: 13px; }
+.pw-gate__wrong { margin: 0; color: #FF69C4; font-size: 13px; }
 .pw-gate__btn { font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid #000; background: #00FF00; color: #000; cursor: pointer; }
 .pw-gate__btn:hover { background: #000; color: #00FF00; }
 
@@ -2035,18 +2035,18 @@ body.has-lightbox { overflow: hidden; }
 .size-ctrl { top: 50% !important; bottom: auto !important; left: 50% !important; transform: translate(-50%, -50%) !important; }
 
 /* «Fjern alle»: asks first, and only deletes when «ja jeg vil slette» is typed */
-.stars-panel__confirm { display: flex; flex-direction: column; gap: 6px; padding: 8px; border: 1px solid #FF0000; background: #fff; }
+.stars-panel__confirm { display: flex; flex-direction: column; gap: 6px; padding: 8px; border: 1px solid #FF69C4; background: #fff; }
 .stars-panel__confirm p { margin: 0; font-size: 13px; line-height: 1.35; }
 .stars-panel__confirm input { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid #000; border-radius: 0; }
 .stars-panel__confirm-row { display: flex; gap: 6px; flex-wrap: wrap; }
-.btn--danger:not(:disabled) { background: #FF0000; color: #fff; border-color: #FF0000; }
+.btn--danger:not(:disabled) { background: #FF69C4; color: #fff; border-color: #FF69C4; }
 .btn--danger:disabled { opacity: 0.35; cursor: not-allowed; }
 
 /* PDFs: the first page with a small «PDF ↗» tag; a click opens the PDF in a new window */
 .asset-pdf { position: relative; display: flex; align-items: center; justify-content: center; }
 .asset-pdf .asset-media { max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15); }
 .pdf-card { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; min-height: 3em; padding: 0.6em; background: #fff; border: 1px solid #000; font-family: 'Geist', sans-serif; font-size: 0.9em; text-align: center; }
-.pdf-badge { position: absolute; left: 4px; bottom: 4px; padding: 1px 5px; background: #FF0000; color: #fff; font-size: 10px; letter-spacing: 0.04em; pointer-events: none; }
+.pdf-badge { position: absolute; left: 4px; bottom: 4px; padding: 1px 5px; background: #FF69C4; color: #fff; font-size: 10px; letter-spacing: 0.04em; pointer-events: none; }
 .post--pdf { position: relative; }
 .post--pdf .pdf-badge { left: 8px; top: 8px; bottom: auto; z-index: 2; }
 .post--pdf .pdf-card { aspect-ratio: 3 / 4; }
