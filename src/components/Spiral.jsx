@@ -8,6 +8,7 @@ import { FilmControls } from './Film.jsx';
 import ThemeButtons from './ThemeButtons.jsx';
 import StarIcon from './StarIcon.jsx';
 import DraftingGrid from './DraftingGrid.jsx';
+import Copyright from './Copyright.jsx';
 
 /**
  * Golden spiral  r = s · e^(bθ),  b = ln φ / (π/2)  → the radius grows ×φ (1.618…) every quarter turn.
@@ -789,6 +790,7 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
       }}
     >
       <DraftingGrid variant="spiral" fit={gridFit} />
+      {active && <Copyright lang={lang} />}
 
       <svg className="spiral-guides" width={w} height={h} viewBox={`0 0 ${w} ${h}`} aria-hidden="true">
         <path d={mainPath} fill={COLORS.stroke} fillOpacity="0.75" />

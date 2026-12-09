@@ -56,9 +56,9 @@ nøkkelord: street haunting, walk*, vandr*, sti, stien, stier, path*, desire pat
 nøkkelord: oslo, byen, city, fortau*, sidewalk, pavement, asfalt, kumlokk*, klistremerk*, sticker*, graff*, grafitti*, plakat*, poster*, skilt*, benk*, bench*, tøyen*, piler, lapp, gate, gater, quotidian, extraordinary, superfunction, fraheleoslo
 
 # 3 | Nystalgi | Newstalgia
-Lengsel etter nåtiden mens den fortsatt skjer. Jeg samler fordi jeg er redd for å la øyeblikk passere uten å bli registrert. Byen blir en kollektiv stamfar, og indeksen et brev til ettertiden.
+Lengsel etter nåtiden mens den fortsatt skjer. Byen blir en kollektiv stamfar, og indeksen et brev til ettertiden.
 --- EN ---
-A longing for the present while it is still happening. I collect because I fear letting moments pass unrecorded. The city becomes a collective ancestor, and the index a letter to posterity.
+A longing for the present while it is still happening. The city becomes a collective ancestor, and the index a letter to posterity.
 
 ## 3.1 | Nystalgi | Newstalgia
 nøkkelord: nystalgi*, newstalgi*, nostalgi*, minne*, memory, memoria, ancest*, besteforeld*, bestefar

@@ -2699,6 +2699,19 @@ html.theme-dark .dict-link__word { text-decoration-color: #00FF00; }
 html.theme-dark .dict-link__pop { border-color: #00FF00; }
 
 /* copyright line: fixed just above the footer, on the left, every page */
-.copyright { position: fixed; left: 16px; bottom: calc(var(--footer-h) + 6px); z-index: 45; margin: 0; pointer-events: none;
+.copyright { position: fixed; left: 16px; bottom: calc(var(--footer-h) + 6px); margin: 0; pointer-events: none;
   font-family: Geist, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 300; letter-spacing: .01em; line-height: 1.3; color: #9a9a9a; }
 html.theme-dark .copyright { color: #777; }
+
+/* the copyright line lies behind the page's elements (it comes before them, with no z-index) */
+.subpage__inner { z-index: 1; }
+/* colophon colours with what each stands for */
+.swatches .swatch__text { display: block; margin-top: 3px; font-family: Geist, Helvetica, Arial, sans-serif; font-size: 12px; line-height: 1.35; font-weight: 300; text-transform: none; letter-spacing: 0; }
+/* the source line under the gifs and the essay note: smaller */
+.info-about__note, .info-about__credit { font-size: 11px !important; }
+/* «8 kapitler» and «Slik navigerer du»: two columns, a little larger */
+.subpage--info .info-small { zoom: 0.84; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+/* «Mitt stjernesystem»: the side panel is only as tall as its text */
+.story-nav.stars-panel { bottom: auto !important; max-height: calc(100vh - var(--footer-h, 56px) - 40px); overflow-y: auto; }
+/* the email address is long: give it the whole width of the contact box */
+.info-side .meta > div:has(a[href^="mailto:"]) { grid-column: 1 / -1; }

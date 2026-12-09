@@ -1,6 +1,7 @@
 import { t, tx } from '../i18n.js';
 import DraftingGrid from './DraftingGrid.jsx';
 import ThemeButtons from './ThemeButtons.jsx';
+import Copyright from './Copyright.jsx';
 
 /** Interface 4 — shared scrollable layout for the four sub-pages. */
 export default function SubPage({ content, lang, wide = false, className = '', titleLogo = null, titleExtra = null, children }) {
@@ -10,6 +11,7 @@ export default function SubPage({ content, lang, wide = false, className = '', t
       <div className="subpage__grid" aria-hidden="true">
         <DraftingGrid variant="page" />
       </div>
+      <Copyright lang={lang} />
       <div className={`subpage__inner ${wide ? 'subpage__inner--wide' : ''}`}>
         <a className="btn back-btn" href="#/spiral">
           {t('backToSpiral', lang)}

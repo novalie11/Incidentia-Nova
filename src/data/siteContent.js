@@ -64,7 +64,7 @@ export const information = {
   howTo: {
     title: { no: 'Slik navigerer du', en: 'How to navigate' },
     items: [
-      { no: 'Rull med musehjulet (eller sveip på mobil) for å reise gjennom spiralen, kapittel for kapittel.', en: 'Scroll the mouse wheel (or swipe on a phone) to travel through the spiral, chapter by chapter.' },
+      { no: 'Rull nedover med mus eller styreflate (eller sveip på mobil) for å reise gjennom spiralen, kapittel for kapittel.', en: 'Scroll with a mouse or trackpad (or swipe on a phone) to travel through the spiral, chapter by chapter.' },
       { no: 'Piltastene → og ← går til neste og forrige element.', en: 'The arrow keys → and ← go to the next and previous element.' },
       { no: 'Hold musen over et element for å se det større.', en: 'Hover over an element to see it larger.' },
       { no: 'Klikk på et element for å åpne det i sidepanelet.', en: 'Click an element to open it in the side panel.' },
@@ -78,6 +78,7 @@ export const information = {
     lines: [
       { label: { no: 'Instagram', en: 'Instagram' }, value: '@nova.lie.11' },
       { label: { no: 'Are.na', en: 'Are.na' }, value: 'nova-lie', href: 'https://www.are.na/nova-lie' },
+      { label: { no: 'E-post', en: 'Email' }, value: 'novamarialie11@gmail.com' },
       { label: { no: 'Sted', en: 'Location' }, value: 'Oslo, Norge' },
     ],
   },

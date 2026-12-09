@@ -33,10 +33,6 @@ export default function Footer({ current, lang, setLang, starCount = 0 }) {
   );
   return (
     <>
-    {/* the copyright line: fixed just above the footer, on the left, on every page */}
-    <p className="copyright">{lang === 'no'
-      ? '© 2026 Nova Lie. Alle rettigheter forbeholdt, alle sammentreff tilfeldige.'
-      : '© 2026 Nova Lie. All rights reserved, all coincidences accidental.'}</p>
     <footer className="footer">
       <nav className="footer__nav" aria-label="INCIDENTIA NOVA">
         {LEFT.map(link)}

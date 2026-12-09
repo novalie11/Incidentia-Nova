@@ -1,12 +1,10 @@
 import { information as c } from '../data/siteContent.js';
 import { chapters } from '../data/loadContent.js';
-import ContactForm from '../components/ContactForm.jsx';
 import DictText, { useDictSplit } from '../components/DictLinks.jsx';
 import { useState } from 'react';
 import nancyGif1 from '../../content/blog/Gif 1.gif?url';
 import nancyGif2 from '../../content/blog/Gif 2.gif?url';
 import novaDrewLogo from '../../content/spiral/05 rød - Design/nova drew.png?url';
-import { archiveItems, BANDS } from '../data/archiveItems.js';
 
 /** What each colour on the spiral stands for (keyed by the colour of its folder in content/spiral). */
 const BAND_TEXT = {
@@ -21,13 +19,13 @@ import SubPage from '../components/SubPage.jsx';
 
 /* the colophon's colours: the colours the elements carry (their frames and bands), plus the paper */
 const SWATCHES = [
-  ['Visuelt bevis / Visual evidence', '#FF69C4'],
-  ['Hverdagslig romtid / Everyday space-time', '#00FF00'],
-  ['Tekstlig bevis / Textual evidence', '#000000'],
-  ['Ordboken / The dictionary', '#0011FF'],
-  ['Design', '#FF8DE4'],
-  ['Blogg / Blog', '#FFB3DF'],
-  ['Papir / Paper', '#FFFFFF'],
+  ['Visuelt bevis / Visual evidence', '#FF69C4', BAND_TEXT.pink],
+  ['Hverdagslig romtid / Everyday space-time', '#00FF00', BAND_TEXT.green],
+  ['Tekstlig bevis / Textual evidence', '#000000', { no: 'Tekster og referanser som bærer prosjektet, og kortene som åpner de åtte kapitlene.', en: 'Texts and references that carry the project, and the cards that open the eight chapters.' }],
+  ['Ordboken / The dictionary', '#0011FF', BAND_TEXT.blue],
+  ['Design', '#FF8DE4', BAND_TEXT.red],
+  ['Blogg / Blog', '#FFB3DF', { no: 'Bloggen og footeren.', en: 'The blog and the footer.' }],
+  ['Papir / Paper', '#FFFFFF', { no: 'Bakgrunnen alt ligger på.', en: 'The ground everything lies on.' }],
 ];
 
 export default function Information({ lang }) {
@@ -83,20 +81,20 @@ export default function Information({ lang }) {
                 </div>
               ))}
             </dl>
-            <ContactForm lang={lang} />
           </div>
 
           <div className="panel">
             <h2 className="section-label">{tx(c.colophon.title, lang)}</h2>
             <p className="colophon-text">{tx(c.colophon.text, lang)}</p>
             <ul className="swatches">
-              {SWATCHES.map(([name, hex]) => (
+              {SWATCHES.map(([name, hex, text]) => (
                 <li key={hex}>
                   <span className="swatch" style={{ background: hex }} />
                   <span className="mono">
                     {name}
                     <br />
                     {hex}
+                    {text && <span className="swatch__text">{tx(text, lang)}</span>}
                   </span>
                 </li>
               ))}
@@ -127,39 +125,6 @@ export default function Information({ lang }) {
           </ol>
         </>
       )}
-
-      </div>
-      <div className="info-small__col">
-      <h2 className="section-label">{lang === 'no' ? 'Fargene i spiralen' : 'The colours of the spiral'}</h2>
-      <ul className="bands">
-        {Object.entries(BANDS)
-          .filter(([key]) => key !== 'kapittel')
-          .map(([key, b]) => {
-            const n = archiveItems.filter((i) => i.band === key && !i.isChapter).length;
-            if (!n) return null;
-            return (
-              <li key={key} className="band-key">
-                <span className="band-key__swatch" style={{ background: b.color }} aria-hidden="true" />
-                <span className="band-key__body">
-                  <span className="band-key__label">{tx(b.label, lang)}</span>
-                  <span className="band-key__meta mono">
-                    {b.color} · {n} {lang === 'no' ? 'elementer' : 'elements'}
-                  </span>
-                  {BAND_TEXT[key] && <span className="band-key__text">{tx(BAND_TEXT[key], lang)}</span>}
-                </span>
-              </li>
-            );
-          })}
-        <li className="band-key">
-          <span className="band-key__swatch" style={{ background: '#000000' }} aria-hidden="true" />
-          <span className="band-key__body">
-            <span className="band-key__label">{lang === 'no' ? 'Kapittelkort' : 'Chapter cards'}</span>
-            <span className="band-key__text">
-              {lang === 'no' ? 'De svarte kortene åpner hvert av de åtte kapitlene.' : 'The black cards open each of the eight chapters.'}
-            </span>
-          </span>
-        </li>
-      </ul>
 
       </div>
       <div className="info-small__col">
