@@ -2728,3 +2728,8 @@ html.theme-dark .subpage--blog .copyright { background: rgba(0, 0, 0, 0.8); }
 /* «Tilbakestill rekkefølgen» and «Skjul» moved so they never cover the copyright line */
 .reset-order--float { left: auto !important; right: 26px; bottom: calc(var(--footer-h) + 30px) !important; }
 .story-toggle.is-compact { bottom: calc(var(--footer-h, 58px) + 30px) !important; }
+
+/* the light/dark buttons hide while a picture is enlarged (blog lightbox, the side panel, the big gif) */
+body:has(.lightbox) .theme-btns,
+body:has(.gif-big) .theme-btns,
+body:has(.inspector.is-open) .theme-btns { visibility: hidden; }
