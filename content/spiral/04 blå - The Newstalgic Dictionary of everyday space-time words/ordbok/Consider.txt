@@ -6,7 +6,7 @@ class: verb
 kapittel: 4.2
 type: ord
 
-Det engelske «consider» kommer fra latin con-sidus – med stjernene. Å tenke grundig over noe er, ved roten av ordet, å ta det inn under himmelen og sitte med det lenge nok til at lyset er nok til å lese i. Å betrakte er å drive en tålmodig astronomi av problemet.
+Det engelske «consider» kommer fra latin con-sidus, «med stjernene». Å betrakte noe er, ved roten av ordet, å se på det slik man ser på stjernehimmelen: lenge, tålmodig og med åpne øyne.
 
 --- EN ---
-From the Latin con-sidus — with-the stars. To think carefully about something is, at the root of the word, to bring it under the sky, to sit with it long enough that the available light is sufficient to read by. To consider is to practice a patient astronomy of the problem.
+The English «consider» comes from Latin con-sidus, «with the stars». To consider something is, at the root of the word, to look at it the way you look at the starry sky: for a long time, patiently and with open eyes.

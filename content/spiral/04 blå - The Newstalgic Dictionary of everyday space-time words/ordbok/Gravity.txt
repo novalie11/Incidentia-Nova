@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.3
 type: ord
 
-Kraften som trekker ting mot hverandre. I et bilde er det det som drar blikket: en mørk flate i et hjørne, eller en ensom form omgitt av luft.
+Kraften som trekker ting mot hverandre. I et bilde er det det som trekker blikket til seg: en mørk flate i et hjørne, eller en ensom form omgitt av luft.
 
 --- EN ---
-The force that pulls things towards each other. In a picture it is what pulls the eye: a dark area in a corner, or a lone shape surrounded by air.
+The force that pulls things towards each other. In a picture it is what draws the eye: a dark area in a corner, or a lone shape surrounded by air.

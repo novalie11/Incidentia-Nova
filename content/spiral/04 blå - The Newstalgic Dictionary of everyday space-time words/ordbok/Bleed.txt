@@ -6,7 +6,7 @@ class: noun / verb
 kapittel: 7.1
 type: ord
 
-Når noe går ut over kanten. Et bilde som går helt ut til papirkanten, eller lyset fra en stjerne som flyter ut uten en skarp omkrets. Å nekte rammen å være siste ord.
+Når noe går ut over kanten. Et bilde som går helt ut til papirkanten, eller lyset fra en stjerne som flyter ut uten en skarp omkrets. Å ikke la rammen få siste ord.
 
 --- EN ---
-When something runs over the edge. An image that goes all the way to the edge of the page, or a star's light spreading out without a sharp outline. Refusing to let the frame have the last word.
+When something runs over the edge. An image that goes all the way to the edge of the page, or a star's light spreading out without a sharp outline. Not letting the frame have the last word.

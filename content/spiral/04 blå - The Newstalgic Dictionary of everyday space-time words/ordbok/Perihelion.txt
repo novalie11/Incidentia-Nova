@@ -6,7 +6,7 @@ class: noun
 kapittel: 5.2
 type: ord
 
-Punktet der en planet eller komet er nærmest sola og farer raskest. Øyeblikket med størst nærhet – det går fort over og kan ikke holdes fast.
+Punktet der en planet eller komet er nærmest sola og beveger seg raskest. Øyeblikket med størst nærhet – det går fort over og kan ikke holdes fast.
 
 --- EN ---
 The point where a planet or comet is closest to the sun and moving fastest. The moment of greatest closeness – it passes quickly and cannot be held on to.

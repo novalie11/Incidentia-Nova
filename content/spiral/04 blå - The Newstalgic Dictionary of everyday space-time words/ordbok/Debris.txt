@@ -6,7 +6,7 @@ class: noun
 kapittel: 1.5
 type: ord
 
-Rusk, rester og bruddstykker etter noe som har gått i stykker.
+Rester og bruddstykker etter noe som har gått i stykker – det som blir liggende igjen.
 
 --- EN ---
-Scattered remains and fragments of something broken.
+Remains and fragments of something that has broken – what is left lying around.

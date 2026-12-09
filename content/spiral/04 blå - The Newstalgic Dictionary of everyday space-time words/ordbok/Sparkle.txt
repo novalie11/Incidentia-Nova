@@ -6,7 +6,7 @@ class: noun
 kapittel: 6.1
 type: ord
 
-Korte, skarpe glimt av lys. Kontrasten og glansen som trekker blikket dit det skal lande.
+Korte, skarpe glimt av lys. Glansen som fanger blikket og viser det hvor det skal lande.
 
 --- EN ---
 Brief, sharp flashes of light. The contrast and shine that pull the eye to where it should land.

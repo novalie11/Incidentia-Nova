@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.2
 type: ord
 
-Latin for «ny». En stjerne som plutselig lyser opp mange ganger sterkere og så falmer igjen – før trodde man det var en ny stjerne på himmelen. Tycho Brahe kalte boken sin om en slik stjerne De nova stella (1573).
+Latin for «ny». En stjerne som plutselig lyser mange ganger sterkere og så falmer igjen – tidligere trodde man at det var en ny stjerne på himmelen. Tycho Brahe kalte boken sin om en slik stjerne De nova stella (1573).
 
 --- EN ---
 Latin for 'new'. A star that suddenly flares up many times brighter and then fades again – once believed to be a new star in the sky. Tycho Brahe called his book about such a star De nova stella (1573).

@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.2
 type: ord
 
-Når et himmellegeme går inn i skyggen av et annet, eller dekker lyset fra det. Det som skjules, tegnes av kanten på det som skjuler.
+Når et himmellegeme går inn i skyggen av et annet, eller dekker lyset fra det. Kanten på det som skjuler, tegner omrisset av det som blir borte.
 
 --- EN ---
-When a celestial body moves into the shadow of another, or blocks its light. What is hidden is drawn by the edge of what hides it.
+When a celestial body moves into the shadow of another, or blocks its light. The edge of what hides draws the outline of what disappears.

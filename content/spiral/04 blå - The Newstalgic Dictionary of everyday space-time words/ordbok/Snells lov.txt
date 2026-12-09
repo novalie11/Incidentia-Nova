@@ -6,7 +6,7 @@ class: noun
 kapittel: 5.1
 type: ord
 
-Loven om hvordan lys bøyer av når det går fra ett stoff til et annet, for eksempel fra luft til vann eller glass. Jo større forskjell det er på stoffene, jo mer bøyer lyset av. Den er oppkalt etter den nederlandske matematikeren Willebrord Snellius (1621). Det er derfor sugerøret ser knekt ut i glasset, og derfor regnbuen finnes.
+Loven om hvordan lys bøyer av når det går fra ett stoff til et annet, for eksempel fra luft til vann eller glass. Jo større forskjell det er på stoffene, jo mer bøyer lyset av. Den er oppkalt etter den nederlandske matematikeren Willebrord Snellius (1621). Loven forklarer hvorfor sugerøret ser knekt ut i glasset, og er en del av forklaringen på regnbuen.
 
 --- EN ---
-The law of how light bends when it passes from one substance into another, for example from air into water or glass. The greater the difference between the substances, the more the light bends. It is named after the Dutch mathematician Willebrord Snellius (1621). It is why a straw looks broken in a glass, and why rainbows exist.
+The law of how light bends when it passes from one substance into another, for example from air into water or glass. The greater the difference between the substances, the more the light bends. It is named after the Dutch mathematician Willebrord Snellius (1621). The law explains why a straw looks broken in a glass, and is part of the explanation of the rainbow.

@@ -6,7 +6,7 @@ class: noun
 kapittel: 2.3
 type: ord
 
-Astronomens teknikk: å vende blikket litt bort fra det svake objektet, slik at den mer følsomme ytterkanten av netthinnen kan fange det direkte oppmerksomhet ikke kan. En måte å lese verden på – tålmodig, i halvskyggen, fra siden.
+Astronomens triks: å se litt ved siden av et svakt objekt, fordi kanten av netthinnen er mer lysfølsom enn midten. Da dukker det opp det du ikke ser når du stirrer rett på det. En måte å lese verden på – tålmodig og fra siden.
 
 --- EN ---
-The astronomer's technique of turning the eye slightly away from a faint object, so that the more sensitive periphery of the retina can register what direct attention can't. A way of reading the world — patiently, in the penumbra, from the side.
+The astronomer's trick: looking slightly to the side of a faint object, because the edge of the retina is more sensitive to light than the centre. Then what you cannot see when you stare straight at it appears. A way of reading the world – patiently and from the side.

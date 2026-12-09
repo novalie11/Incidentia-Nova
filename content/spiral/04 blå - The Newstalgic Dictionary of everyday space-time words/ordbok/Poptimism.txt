@@ -6,7 +6,7 @@ class: noun
 kapittel: 6.3
 type: ord
 
-Holdningen at populærkultur fortjener like seriøs oppmerksomhet som høykultur. Glamour, glitter og pop som gyldige former for kunnskap.
+Holdningen om at populærkultur fortjener like seriøs oppmerksomhet som høykultur. Glamour, glitter og pop som gyldige former for kunnskap.
 
 --- EN ---
 The stance that popular culture deserves the same serious attention as high culture. Glamour, glitter and pop as valid forms of knowledge.

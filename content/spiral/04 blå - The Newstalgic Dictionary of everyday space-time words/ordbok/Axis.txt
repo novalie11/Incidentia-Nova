@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.3
 type: ord
 
-Den usynlige linjen et legeme organiserer rotasjonen sin rundt, og som retningen måles fra. Den er aldri direkte synlig – bare utledet av hvordan alt som kretser rundt den, oppfører seg.
+Den tenkte linjen noe roterer rundt, som jordaksen. Den kan ikke ses, bare forstås ut fra hvordan alt rundt den beveger seg.
 
 --- EN ---
-The invisible line around which a body organises its rotation and from which its orientation is measured. It is never directly visible — only inferred from the behaviour of everything revolving around it.
+The imaginary line something rotates around, like the Earth's axis. It cannot be seen, only understood from how everything around it moves.

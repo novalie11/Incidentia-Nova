@@ -6,7 +6,7 @@ class: noun
 kapittel: 4.3
 type: ord
 
-Bakgrunnen som alt annet trer fram fra. Før det første merket er flaten bare grunn – og alt som blir tegnet på den, trenger den.
+Bakgrunnen som alt annet trer fram fra. Før det første merket er flaten bare grunn, og alt som tegnes på den, er avhengig av den.
 
 --- EN ---
-The background everything else comes forward from. Before the first mark the surface is only ground – and everything drawn on it needs it.
+The background everything else comes forward from. Before the first mark the surface is only ground, and everything drawn on it depends on it.

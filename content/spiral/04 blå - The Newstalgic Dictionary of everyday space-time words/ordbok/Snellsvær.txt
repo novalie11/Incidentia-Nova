@@ -6,9 +6,9 @@ class: noun
 kapittel: 5.1
 type: ord
 
-Nyord: vær der man kan se lyset brytes i vann – regn i motlys, dis, dugg, rim, dråper på et bussvindu. Av Snells lov, som beskriver hvordan lyset endrer retning når det går fra luft til vann, og vær. Det er lyset som gjør det til snellsvær, ikke nedbøren: en grå dag med regn er ikke snellsvær, men en morgen med rim kan være det.
+Nyord: vær der man kan se lyset brytes i vann – regn i motlys, dis, dugg, rim, dråper på et bussvindu. Ordet er satt sammen av Snells lov, som beskriver hvordan lyset endrer retning når det går fra luft til vann, og vær. Det er lyset som gjør det til snellsvær, ikke nedbøren: en grå regnværsdag er ikke snellsvær, men en morgen med rim kan være det.
 
-Overført: et øyeblikk der verden er den samme, men ligger litt forskjøvet, fordi man har sett den gjennom et annet medium. Det eldre ordet snell betyr også «skarp, bitende» – snellsvær er klar luft og høyt lys som kjennes på huden.
+Overført: et øyeblikk der verden er den samme, men litt forskjøvet, fordi man har sett den gjennom et annet medium. Ordet snell betyr også «skarp, bitende» om vær – snellsvær er klar luft og høyt lys som kjennes på huden.
 
 --- EN ---
 Neologism: weather in which you can see light being refracted through water – rain against the light, mist, dew, frost, droplets on a bus window. From Snell's law, which describes how light changes direction as it passes from air into water, and weather (in Norwegian: snellsvær). It is the light that makes it Snell's weather, not the rain: a grey day of rain is not Snell's weather, but a frosty morning can be.
