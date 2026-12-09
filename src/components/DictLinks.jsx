@@ -65,8 +65,13 @@ export function useDictSplit(texts, lang) {
 }
 
 /** One text split by useDictSplit, with the dictionary words underlined. */
+/** _Title_ in the text is set in italics (book and journal titles). */
+function Styled({ text }) {
+  return text.split(/_([^_]+)_/).map((part, i) => (i % 2 ? <em key={i}>{part}</em> : <Fragment key={i}>{part}</Fragment>));
+}
+
 export default function DictText({ pieces, lang }) {
   return pieces.map((p, k) => (typeof p === 'string'
-    ? <Fragment key={k}>{p}</Fragment>
+    ? <Styled key={k} text={p} />
     : <DictWord key={k} text={p.word} item={p.item} lang={lang} />));
 }

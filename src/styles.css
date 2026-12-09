@@ -2714,8 +2714,10 @@ html.theme-dark .copyright { color: #777; }
 /* «Mitt stjernesystem»: the side panel is only as tall as its text */
 .story-nav.stars-panel { bottom: auto !important; max-height: calc(100vh - var(--footer-h, 56px) - 40px); overflow-y: auto; }
 /* the email address is long: give it the whole width of the contact box */
-.info-side .meta > div:has(a[href^="mailto:"]) { grid-column: 1 / -1; }
+.info-side .meta > div:nth-child(3) { grid-column: 1 / -1; } /* the email line: the whole width */
 
 /* the star system's own copyright note, small and light grey like the one above the footer */
 .stars-panel .stars-panel__copyright { margin: 2px 0 0; font-size: 11px !important; font-weight: 300; line-height: 1.3; color: #9a9a9a; }
 html.theme-dark .stars-panel .stars-panel__copyright { color: #777; }
+/* book and journal titles in the running text: italic */
+.subpage--info .info-about p em { font-style: italic !important; font-synthesis: style; }

@@ -62,8 +62,6 @@ export default function Information({ lang }) {
                   <dd>
                     {line.href ? (
                       <a href={line.href} target="_blank" rel="noopener noreferrer">{line.value} ↗</a>
-                    ) : /@/.test(line.value) && line.value.includes('.') && !line.value.startsWith('@') ? (
-                      <a href={`mailto:${line.value}`}>{line.value}</a>
                     ) : line.value.startsWith('@') ? (
                       <a href={`https://www.instagram.com/${line.value.slice(1)}/`} target="_blank" rel="noopener noreferrer">{line.value}</a>
                     ) : (

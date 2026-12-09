@@ -38,8 +38,8 @@ export const information = {
       en: 'I see myself as a visual detective, a chrono-flâneuse walking through the city gathering evidence: cracks in the asphalt, rust, stickers on traffic signs, water damage.',
     },
     {
-      no: 'Hvis design er en slags teater, så tilhører det meste av det vi kaller design den lille dramaturgien. Her følger jeg Marianne Van Kerkhovens teori om liten og stor dramaturgi, slik den tas opp i essayet «The rock, the butterfly, the moon and the cloud: Notes on dramaturgy in an ecological age» i Compromised by Magic (2019). Den lille dramaturgien er det teatralske i menneskelig skala som vi er vant til: scenen og det som skjer på den.',
-      en: 'If design is a kind of theatre, then most of what we call design belongs to the small dramaturgy. Here I follow Marianne Van Kerkhoven’s theory of small and large dramaturgy, as taken up in the essay «The rock, the butterfly, the moon and the cloud: Notes on dramaturgy in an ecological age» in Compromised by Magic (2019). The small dramaturgy is the theatrical on a human scale that we are used to: the stage and what happens on it.',
+      no: 'Hvis design er en slags teater, så tilhører det meste av det vi kaller design den lille dramaturgien. Her følger jeg Marianne Van Kerkhovens teori om liten og stor dramaturgi, slik den tas opp i essayet «The rock, the butterfly, the moon and the cloud: Notes on dramaturgy in an ecological age» i _Compromised by Magic_ (2019). Den lille dramaturgien er det teatralske i menneskelig skala som vi er vant til: scenen og det som skjer på den.',
+      en: 'If design is a kind of theatre, then most of what we call design belongs to the small dramaturgy. Here I follow Marianne Van Kerkhoven’s theory of small and large dramaturgy, as taken up in the essay «The rock, the butterfly, the moon and the cloud: Notes on dramaturgy in an ecological age» in _Compromised by Magic_ (2019). The small dramaturgy is the theatrical on a human scale that we are used to: the stage and what happens on it.',
     },
     {
       kind: 'quote',
