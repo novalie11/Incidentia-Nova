@@ -97,9 +97,9 @@ function FolderPosts({ lang }) {
               {p.pdf && <span className="pdf-badge mono">PDF ↗</span>}
               {star(p)}
               {p.kind === 'video' ? (
-                <video src={p.src} muted loop autoPlay playsInline />
+                <video src={p.src} muted loop autoPlay playsInline width={p.size?.[0]} height={p.size?.[1]} style={p.size ? { aspectRatio: `${p.size[0]} / ${p.size[1]}` } : undefined} />
               ) : (
-                p.pdf && !p.thumb ? <span className="pdf-card">PDF{p.title ? ` · ${tx(p.title, lang)}` : ''}</span> : <img src={p.thumb || p.src} onLoad={markArt} alt={p.title ? tx(p.title, lang) : ''} loading="lazy" decoding="async" />
+                p.pdf && !p.thumb ? <span className="pdf-card">PDF{p.title ? ` · ${tx(p.title, lang)}` : ''}</span> : <img src={p.thumb || p.src} onLoad={markArt} alt={p.title ? tx(p.title, lang) : ''} loading="lazy" decoding="async" width={p.size?.[0]} height={p.size?.[1]} style={p.size ? { aspectRatio: `${p.size[0]} / ${p.size[1]}` } : undefined} />
               )}
               {(p.title || p.text || p.coords || p.year || p.credit || p.link) && (
                 <figcaption>

@@ -30,7 +30,7 @@ export default function Memorabilia({ lang }) {
                 {e.kind === 'video' ? (
                   <video src={e.src} muted loop autoPlay playsInline />
                 ) : (
-                  <img src={e.thumb || e.src} alt={e.title ? tx(e.title, lang) : ''} loading="lazy" decoding="async" />
+                  <img src={e.thumb || e.src} alt={e.title ? tx(e.title, lang) : ''} loading="lazy" decoding="async" width={e.size?.[0]} height={e.size?.[1]} style={e.size ? { aspectRatio: `${e.size[0]} / ${e.size[1]}` } : undefined} />
                 )}
                 {(e.title || e.text || e.coords || e.year || e.credit || e.link) && (
                   <figcaption>

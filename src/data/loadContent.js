@@ -31,6 +31,10 @@ const spiralMedia = import.meta.glob('/content/spiral/**/*.{jpg,jpeg,png,gif,web
 // The spiral, the blog and Memorabilia show these; the inspector shows the full file.
 const thumbFiles = import.meta.glob('/content/_thumbs/**/*.webp', { eager: true, query: '?url', import: 'default' });
 const thumbMap = Object.fromEntries(Object.entries(thumbFiles).map(([k, v]) => [k.normalize('NFC'), v]));
+// width × height of every blog and Memorabilia picture (made by Claude's optimise step), so the
+// page can hold each picture's place before it has loaded – the blog then no longer jumps while scrolling
+import mediaSizes from './mediaSizes.json';
+const sizeFor = (path) => (path ? mediaSizes[path.normalize('NFC')] : undefined);
 const thumbFor = (path) =>
   path && !/\.gif$/i.test(path) ? thumbMap[path.normalize('NFC').replace(/^\/content\//, '/content/_thumbs/').replace(/\.[^./]+$/, '.webp')] : undefined;
 
@@ -534,6 +538,7 @@ function loadMemorabilia() {
         pdf: Boolean(media && /\.pdf$/i.test(media.file)),
         src: media?.value,
         thumb: thumbFor(media?.path),
+        size: sizeFor(media?.path),
         title: both(meta.title_no, meta.title_en),
         text: both(no, en),
         year: meta.year,
@@ -563,6 +568,7 @@ function loadBlog() {
         pdf: Boolean(media && /\.pdf$/i.test(media.file)),
         src: media?.value,
         thumb: thumbFor(media?.path),
+        size: sizeFor(media?.path),
         title,
         text: both(no, en),
         coords: parseCoords(meta.coords) || undefined,
@@ -615,6 +621,7 @@ export const blogAsItems = blogItems.map((p, i) => {
     type: p.pdf ? 'pdf' : isMedia ? p.kind : 'text',
     src: p.src,
     thumb: p.thumb,
+    size: p.size,
     band: 'blog',
     title: p.title || label,
     untitled: !p.title, // a post without a title shows no heading in the side panel (only «◆ Blogg» above)
