@@ -2,9 +2,7 @@
 export default function Copyright({ lang }) {
   return (
     <p className="copyright" aria-label="Copyright">
-      {lang === 'no'
-        ? '© 2026 Nova Lie. Alle rettigheter forbeholdt, alle sammentreff tilfeldige.'
-        : '© 2026 Nova Lie. All rights reserved, all coincidences accidental.'}
+      © Nova Lie 2026
     </p>
   );
 }
