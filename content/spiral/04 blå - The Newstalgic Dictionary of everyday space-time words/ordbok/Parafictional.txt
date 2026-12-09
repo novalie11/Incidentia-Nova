@@ -1,0 +1,13 @@
+tittel: Parafiksjonell
+title: Parafictional
+norsk: Parafiksjonell
+ordklasse: adjektiv
+class: adjective
+kapittel: 7.3
+type: ord
+kilde: Pedro Bernstein, Commentary on Approximations to the Object: An Inquiry into Designed Literature, Set Margins', 2025
+
+Nyord av Pedro Bernstein i Commentary on Approximations to the Object (2025). Om noe som ligger ved siden av fiksjonen: verken helt oppdiktet eller helt virkelig. Gjenstander, dokumenter og design som oppfører seg som om de hørte hjemme i en fortelling, og som får fortellingen til å lekke ut i verden.
+
+--- EN ---
+Neologism by Pedro Bernstein in Commentary on Approximations to the Object (2025). Of something that lies alongside fiction: neither wholly made up nor wholly real. Objects, documents and designs that behave as if they belonged to a story, and that let the story leak out into the world.
