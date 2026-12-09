@@ -131,7 +131,6 @@ Linjer som starter med # leses ikke.
 4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0600 ordbok [44164498]
 4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/0770 ordbok [44164503]
 4.2 | 04 blå - The Newstalgic Dictionary of everyday space-time words/1110 ordbok [20188874]
-4.2 | 05 rød - Design/A Multilayered Diorama
 4.2 | 05 rød - Design/Moon@2x
 
 # 4.3
