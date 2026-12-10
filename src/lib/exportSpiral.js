@@ -85,16 +85,21 @@ function drawTextBox(ctx, el, ox, oy) {
   const cs = getComputedStyle(el);
   const x = r.left - ox;
   const y = r.top - oy;
-  if (cs.backgroundColor && cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && cs.backgroundColor !== 'transparent') {
-    ctx.fillStyle = cs.backgroundColor;
-    ctx.fillRect(x, y, r.width, r.height);
-  }
-  const bw = parseFloat(cs.borderTopWidth) || 0;
-  if (bw > 0 && cs.borderTopStyle !== 'none') {
-    ctx.strokeStyle = cs.borderTopColor;
-    ctx.lineWidth = bw;
-    ctx.strokeRect(x + bw / 2, y + bw / 2, r.width - bw, r.height - bw);
-  }
+  // every text box gets a solid background, so the text can be read on any picture behind it
+  // (also in the PNG without background): its own colour, or the paper's when it has none
+  const bg = cs.backgroundColor && cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && cs.backgroundColor !== 'transparent'
+    ? cs.backgroundColor.replace(/rgba\(([^,]+),([^,]+),([^,]+),[^)]+\)/, 'rgb($1,$2,$3)')
+    : isDark() ? '#000000' : '#ffffff';
+  ctx.fillStyle = bg;
+  ctx.fillRect(x, y, r.width, r.height);
+  // the colour band and frame: each side with its own width and colour (dictionary cards have a thick top band)
+  const side = (name) => ({ w: parseFloat(cs[`border${name}Width`]) || 0, c: cs[`border${name}Color`], s: cs[`border${name}Style`] });
+  const t = side('Top'), rgt = side('Right'), btm = side('Bottom'), lft = side('Left');
+  const fill = (b, rx, ry, rw, rh) => { if (b.w > 0 && b.s !== 'none' && b.s !== 'hidden') { ctx.fillStyle = b.c; ctx.fillRect(rx, ry, rw, rh); } };
+  fill(t, x, y, r.width, t.w);
+  fill(btm, x, y + r.height - btm.w, r.width, btm.w);
+  fill(lft, x, y, lft.w, r.height);
+  fill(rgt, x + r.width - rgt.w, y, rgt.w, r.height);
   // each span inside is drawn with its own font and colour
   const parts = el.querySelectorAll('span');
   const nodes = parts.length ? [...parts] : [el];
@@ -221,7 +226,7 @@ async function draw(stage, { withBackground = true, type = 'image/jpeg', longSid
           ctx.drawImage(light ? inverted(src, r.width * scale, r.height * scale) : src, r.left - x0, r.top - y0, r.width, r.height);
         }
       } else {
-        const box = el.querySelector('.asset-text') || el.querySelector('.asset');
+        const box = el.querySelector('.asset-dictcard') || el.querySelector('.asset-text') || el.querySelector('.asset');
         if (box) drawTextBox(ctx, box, x0, y0);
       }
       const badge = el.querySelector('.asset__star img');

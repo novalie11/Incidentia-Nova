@@ -6,7 +6,7 @@ class: noun
 type: ord
 kapittel: 5.2
 
-Store figurer laget i landskapet, som bare kan sees i sin helhet ovenfra – som Nazca-linjene i Peru.
+Tegn skrevet i landskapet og omgivelsene. De store er Nazca-linjene i Peru, som bare kan sees i sin helhet ovenfra; de små finnes overalt: arboglyfer skåret i bark, tegn fingre har tegnet på et dugget vindu, spor i sand og snø. Skrift som verden lager når noen – eller noe – har vært der.
 
 --- EN ---
-Large figures made in the landscape, visible as a whole only from above – like the Nazca Lines in Peru.
+Signs written into the landscape and our surroundings. The large ones are the Nazca Lines in Peru, visible as a whole only from above; the small ones are everywhere: arboglyphs carved in bark, marks drawn by fingers on a fogged-up window, tracks in sand and snow. Writing the world makes when someone – or something – has been there.
