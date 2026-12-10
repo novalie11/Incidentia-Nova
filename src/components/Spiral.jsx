@@ -48,6 +48,7 @@ export const SPIRAL = {
   bandStrokeMax: 2.6, // coloured band segments under the items, at the outer end (px)
   wheelSpeed: 0.0016, // φ per wheel pixel
   swipeSpeed: 0.006, // φ per swiped pixel (touch)
+  autoSpeed: 0.07, // φ per second when the play button glides through the spiral
   ease: 0.14, // smoothing toward the target φ
   friction: 0.93, // inertia decay after a swipe
   initialPhi: -0.8, // start with chapter I in full view at the outer end
@@ -265,7 +266,10 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
     live.current = { phi: SPIRAL.initialPhi, target: SPIRAL.initialPhi, vel: 0, fit: { ...f }, swipe: null };
   }
   const opts = useRef({});
-  opts.current = { vp, inspectorOpen, bounds: null, navHidden };
+  // ▶ the play button: a slow, automatic journey through the spiral (pauses while an element is open)
+  const [autoplay, setAutoplay] = useState(false);
+  useEffect(() => { if (!active) setAutoplay(false); }, [active]);
+  opts.current = { vp, inspectorOpen, bounds: null, navHidden, autoplay: autoplay && !inspectorOpen };
 
   const [frame, setFrame] = useState(() => ({ phi: live.current.phi, fit: { ...live.current.fit } }));
 
@@ -332,8 +336,13 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
   useEffect(() => {
     if (!active) return undefined;
     let raf;
+    let last = performance.now();
     const tick = () => {
       const s = live.current;
+      const now = performance.now();
+      const dt = Math.min(0.25, (now - last) / 1000); // seconds since the last frame (capped after a pause)
+      last = now;
+      if (opts.current.autoplay && !s.swipe) s.target += SPIRAL.autoSpeed * dt;
       const { vp: v, inspectorOpen: open } = opts.current;
       const target = fitSpiral(v.w, v.h, open, opts.current.navHidden);
       if (!s.swipe) {
@@ -913,6 +922,16 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
 
       <aside className="hud hud--readout mono">
         <ThemeButtons lang={lang} />
+        <button
+          type="button"
+          className={`autoplay-btn ${autoplay ? 'is-on' : ''}`}
+          onClick={() => setAutoplay((v) => !v)}
+          onPointerDown={(e) => e.stopPropagation()}
+          aria-pressed={autoplay}
+          title={autoplay ? (lang === 'no' ? 'Pause' : 'Pause') : lang === 'no' ? 'Reis sakte gjennom spiralen' : 'Travel slowly through the spiral'}
+        >
+          {autoplay ? (lang === 'no' ? '❚❚ Pause' : '❚❚ Pause') : lang === 'no' ? '▶ Spill av' : '▶ Play'}
+        </button>
         <span>r = s·e<sup>bθ</sup></span>
         <span>b = ln φ / ½π = {b.toFixed(4)}</span>
         <span>×φ = 1.618 per ¼ turn</span>

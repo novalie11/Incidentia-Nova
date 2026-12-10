@@ -2733,3 +2733,13 @@ html.theme-dark .subpage--blog .copyright, html.theme-dark .subpage--dict .copyr
 body:has(.lightbox) .theme-btns,
 body:has(.gif-big) .theme-btns,
 body:has(.inspector.is-open) .theme-btns { visibility: hidden; }
+
+/* ▶ the play button under the moon and the star: a slow automatic journey through the spiral */
+.hud .autoplay-btn {
+  align-self: flex-end; margin: 0 0 8px; padding: 3px 9px; border: 1px solid #000; background: #fff; color: #000;
+  font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; letter-spacing: 0.02em;
+  font-variant-caps: normal; text-transform: none; cursor: pointer; pointer-events: auto;
+}
+.hud .autoplay-btn:hover, .hud .autoplay-btn.is-on { background: #FF69C4; border-color: #FF69C4; color: #fff; }
+html.theme-dark .hud .autoplay-btn { background: #000; color: #fff; border-color: #fff; }
+html.theme-dark .hud .autoplay-btn:hover, html.theme-dark .hud .autoplay-btn.is-on { background: #FF69C4; border-color: #FF69C4; }
