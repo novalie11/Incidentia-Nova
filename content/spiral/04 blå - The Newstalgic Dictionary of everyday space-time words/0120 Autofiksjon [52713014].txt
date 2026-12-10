@@ -6,7 +6,7 @@ class: noun
 type: ord
 kapittel: 7.1
 
-Litteratur hvor forfatteren skriver om sitt eget liv, men lar det gli over i fiksjon – halvt selvbiografi, halvt dikt.
+Litteratur der forfatteren skriver om sitt eget liv, men lar det gli over i fiksjon – halvt selvbiografi, halvt dikt.
 
 --- EN ---
 Autofiction: writing in which authors tell their own lives but let them slide into fiction – half autobiography, half invention.
