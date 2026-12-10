@@ -30,7 +30,7 @@ export const information = {
       en: 'Incidentia is, etymologically, an event: something falling into your hands. It is also the term for light that strikes a material and is changed on its way through it, as in Snell’s law.',
     },
     {
-      no: 'Alle nye incidenter er av interesse i denne betraktningen av illustrasjon og grafisk design i en bredere forstand. Sammentreff møtes i virkeligheten og i drømmeverdenen. En lengsel etter fortiden og nåtiden fører meg inn i nystalgiens verden. Alt dette skjer i et multitemporalt teater, synlig i en parallakse med alle ting. Kvantefysikkens kvaliteter spiller inn: i det vi ser noe, har vi endret det og satt igjen usynlige spor.',
+      no: 'Alle nye incidenter er av interesse i denne betraktningen av illustrasjon og grafisk design i en bredere forstand. Sammentreff møtes i virkeligheten og i drømmeverdenen. En lengsel etter fortiden og nåtiden fører meg inn i nystalgiens verden. Alt dette skjer i et multitemporalt teater, synlig i en parallakse med alle ting. Kvantefysikkens kvaliteter spiller inn: idet vi ser noe, har vi endret det og satt igjen usynlige spor.',
       en: 'Every new incident is of interest in this consideration of illustration and graphic design in a wider sense. Coincidences meet in reality and in the dream world. A longing for the past and the present leads me into the world of newstalgia. All of this takes place in a multitemporal theatre, visible in a parallax with all things. The qualities of quantum physics come into play: the moment we see something, we have changed it and left invisible traces.',
     },
     {
