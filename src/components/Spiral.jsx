@@ -48,7 +48,7 @@ export const SPIRAL = {
   bandStrokeMax: 2.6, // coloured band segments under the items, at the outer end (px)
   wheelSpeed: 0.0016, // φ per wheel pixel
   swipeSpeed: 0.006, // φ per swiped pixel (touch)
-  autoSpeed: 0.07, // φ per second when the play button glides through the spiral
+  autoSpeed: 0.035, // φ per second when the play button glides through the spiral
   ease: 0.14, // smoothing toward the target φ
   friction: 0.93, // inertia decay after a swipe
   initialPhi: -0.8, // start with chapter I in full view at the outer end
@@ -920,18 +920,26 @@ export default function Spiral({ active, inspectorOpen, selectedId, onSelect, la
           : `◂ ${lang === 'no' ? 'Skjul' : 'Hide'}`}
       </button>
 
-      <aside className="hud hud--readout mono">
-        <ThemeButtons lang={lang} />
+      {/* ▶ / ❚❚ just above the language buttons, in front of the pictures */}
+      {active && (
         <button
           type="button"
           className={`autoplay-btn ${autoplay ? 'is-on' : ''}`}
           onClick={() => setAutoplay((v) => !v)}
           onPointerDown={(e) => e.stopPropagation()}
           aria-pressed={autoplay}
-          title={autoplay ? (lang === 'no' ? 'Pause' : 'Pause') : lang === 'no' ? 'Reis sakte gjennom spiralen' : 'Travel slowly through the spiral'}
+          aria-label={autoplay ? 'Pause' : lang === 'no' ? 'Spill av' : 'Play'}
+          title={autoplay ? 'Pause' : lang === 'no' ? 'Reis sakte gjennom spiralen' : 'Travel slowly through the spiral'}
         >
-          {autoplay ? (lang === 'no' ? '❚❚ Pause' : '❚❚ Pause') : lang === 'no' ? '▶ Spill av' : '▶ Play'}
+          {autoplay ? (
+            <svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" /><rect x="7.4" y="1.5" width="2.6" height="9" /></svg>
+          ) : (
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 L10.5 6 L3 10.5 Z" /></svg>
+          )}
         </button>
+      )}
+      <aside className="hud hud--readout mono">
+        <ThemeButtons lang={lang} />
         <span>r = s·e<sup>bθ</sup></span>
         <span>b = ln φ / ½π = {b.toFixed(4)}</span>
         <span>×φ = 1.618 per ¼ turn</span>
